@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Unity Scene on X - 2026-12-01 (火)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP",
+                 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    max-width: 760px;
+    margin: 2.5em auto;
+    padding: 0 1.2em 4em;
+    color: #111;
+    background: #fafafa;
+  }
+  h1 { font-size: 1.7em; border-bottom: 2px solid #111; padding-bottom: 0.3em; margin: 0; }
+  h2 { font-size: 1.3em; border-left: 4px solid #1da1f2; padding-left: 0.5em; margin-top: 2em; }
+  h3 { font-size: 1.1em; margin-top: 1.5em; color: #333; }
+  a { color: #1da1f2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: #eef1f3; padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.92em; }
+  .byline { color: #555; font-size: 0.85em; margin: 0.4em 0 2em; }
+</style>
+</head>
+<body>
+<h1>Unity Scene on X - 2026-12-01 (火)</h1>
+<p class="byline">Written with Grok · Supervised by Keijiro Takahashi</p>
+<h2>全体サマリー</h2>
+<p>この日いちばん大きな話題は、MMD のダンスモーションを Unity 上のアバターで踊らせるツールの公開と、それをきっかけに広がった規約論争でした。無料配布や動画書き出しツールの紹介が拡散する一方で、MMD 配布物を Unity や VRChat で使ってよいのかという指摘が相次ぎ、MMD 側と VRChat 側の文化の違いをめぐる議論がタイムラインを覆いました。</p>
+<p>そのほかは、生成 AI と Unity CLI を組み合わせたワールドやツールづくり、エディタ拡張やアバター改変の日常、Unity 撮影、そして次期メジャー版で予定されている CoreCLR 移行の解説記事など、技術と趣味の両面で幅広い話題が見られました。月初めらしく Qiita のアドベントカレンダー開幕の話題も目立っています。</p>
+<h2>主なトピック・話題のクラスタ</h2>
+<h3>MMD モーションを Unity で踊らせるツールと規約論争</h3>
+<p>MMD のダンスを Unity のアバターで踊らせるツール『ゆにてぃえむえむでぃー』が公開され、期間限定の無料配布やプレゼント企画とともに大きく広がりました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【期間限定無料】ゆにてぃえむえむでぃー　 MMDのダンスをUnityのアバターで踊らせる | reo3 <a href="https://t.co/bDXvzkPLlc">https://t.co/bDXvzkPLlc</a> <a href="https://x.com/hashtag/booth_pm?src=hash&amp;ref_src=twsrc%5Etfw">#booth_pm</a> <br>🎉 公開記念 🎉 12月1日の公開から 24 時間だけ【無料】でお配りします！ 期間が過ぎたあとは 1,200 円になります。<a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://t.co/uBkvh55ylX">pic.twitter.com/uBkvh55ylX</a></p>&mdash; ほたて (VRCID→HoTaTet) (@mimiate_902) <a href="https://x.com/mimiate_902/status/2127517549512536390?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">🎁プレゼント企画🎁<br><br>MMDのダンスをUnityのアバターで踊らせるツール<br>『ゆにてぃえむえむでぃー』公開記念！<br><br>抽選で【3名】に【Boothギフト３０００円分】をプレゼント✨<br><br>📝応募：<a href="https://x.com/reo1003_vrc?ref_src=twsrc%5Etfw">@reo1003_vrc</a> をフォロー＋このポストを引用リポスト+いいね<a href="https://t.co/EimhIP5lYe">https://t.co/EimhIP5lYe</a><a href="https://x.com/hashtag/%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%E4%BC%81%E7%94%BB?src=hash&amp;ref_src=twsrc%5Etfw">#プレゼント企画</a> <a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/MMD?src=hash&amp;ref_src=twsrc%5Etfw">#MMD</a> <a href="https://t.co/Xzev72lM1c">pic.twitter.com/Xzev72lM1c</a></p>&mdash; れお@ギミック作ってます (@reo1003_vrc) <a href="https://x.com/reo1003_vrc/status/2127538166894837880?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<p>同じ流れで、MMD を Unity で踊らせてそのまま動画に書き出せるツールも紹介されています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【24時間無料】MMDをUnityで踊らせてそのまま動画(MP4)にできるツール👀<br><br>もはやぶいちゃに入らず撮影まで終わるの、MMD動画を投稿したいだけならこっちのが楽かも？<br>モーションデータ配布先、導入方法などはリプへ<a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://t.co/dXOYkqrT4l">https://t.co/dXOYkqrT4l</a></p>&mdash; わふまる｜のらメイド (@wahumaru) <a href="https://x.com/wahumaru/status/2127538877640614138?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<p>一方で、MMD のモーションやステージの配布物は明示的な許可がない限り MMD 以外で使うべきではない、という指摘が相次ぎました。自分の認識が甘かったと調べ直す VRChat ユーザーの声も見られます。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">MMDのモーションをUnityで踊らせるのは基本的にNGだと思いますよ。<br>あと、MMDの無料モーション使用しての商用利用は確実に規約違反だと思います。 <a href="https://t.co/1xVOMLsOhJ">https://t.co/1xVOMLsOhJ</a></p>&mdash; dson1975 (@dson1975) <a href="https://x.com/dson1975/status/2127547342987661432?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">俺も今まで「ぶいちゃにMMD持ってくるのってグラデーションあるっしょ」くらいに思ってたけど、ちゃんと調べ直したら認識だいぶ甘かった....<br>俺みたいに勘違いしてる人が少しでも減るように、Q&amp;A方式で整理しとく。<br><br>Q. MMDをVRCに持ってくること自体、全部アウトなの？<br><br>A.…</p>&mdash; sebanne (@sebanne_1225) <a href="https://x.com/sebanne_1225/status/2127684447458001024?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">MMDでお尋ねしたいんですが、MMDのモーションやステージ等配布物は、Unityで使っていいとか「明確に規約で許可」されてない場合は、基本MMD以外での使用はNGと思ってるんですが私の認識合ってますか？<br><br>後、VRM等モデルの作者様に許可取りをしてから、PMX変換をしMMD内で動画作成を完結させる場合↓</p>&mdash; 月熊やみ🐻😈＠Vtuber動画勢！ (@tukikumayami) <a href="https://x.com/tukikumayami/status/2127677188770333012?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<p>議論は MMD 側と Unity・VRChat 側の文化の対立にも広がり、配布データに頼らず自給自足を求める声や、逆方向の持ち込みを皮肉る声も出ています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">いい加減、MMDの配布データに頼らずに自分たちで自給自足してくれませんか？<br>UnityならVTuberが配布してるデータが使えますよね<br>こういくツールが出てくるたびに絡まれますよ <a href="https://t.co/iMLVKf7GCN">https://t.co/iMLVKf7GCN</a></p>&mdash; 🌾🌙🌙月🌙🌙🌾 (@tsuki_gummd) <a href="https://x.com/tsuki_gummd/status/2127604836799791174?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">モーションやらカメラワークやらを規約ガン無視でUnity・VRCに持ってくるぜ！じゃなくて俺の改変した最強のアバターをpmx変換してMMDに持ってきたぜ！！の方向に持っていくんじゃダメなんか？？？？って話をしたい</p>&mdash; 遊萌@VRとお人形垢 (@yume327_vr) <a href="https://x.com/yume327_vr/status/2127638811874320436?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<p>ツールの技術的な便利さと、配布者の意図や規約をどう尊重するかという問題が、同じ日に正面からぶつかった形です。</p>
+<h3>生成 AI と Unity CLI</h3>
+<p>Unity CLI と AI エージェントを組み合わせてワールドやゲーム機能を作らせる試みが引き続き注目を集めています。プラグインを置くだけでは届かない使い込み方を示す動画も共有されました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">おいおい、一発でこのクオリティの<br>ワールド作ってきたんだけど💦<br><br>・Claude Opus5.5<br>・Unity CLI<br>これだけ💦<br><br>Blenderもつかわせたけど💦<br>一発目よ、まだ補正お願いしてないのよ！笑💦<br>しかも１時間未満よ💦<a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/VRC?src=hash&amp;ref_src=twsrc%5Etfw">#VRC</a> <a href="https://t.co/UGZ2zbAuqG">pic.twitter.com/UGZ2zbAuqG</a></p>&mdash; Masarina (@Masarina002) <a href="https://x.com/Masarina002/status/2127436378548179010?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">unity-cli + unity-agent-plugin を使い倒すと、こんな事が出来ますよという動画<br><br>pluginポン出しではこうはいきませんし、人間の(僕の)努力も相当でしたが、ローカルハーネスとgatewayとunity-cliを組み合わせると、ここまで無敵になれますよ<br><br>何をやっているのかというと… <a href="https://t.co/IZeaNzMkUC">pic.twitter.com/IZeaNzMkUC</a></p>&mdash; Izu@ゲームプログラマが語る (@game_pg_izu) <a href="https://x.com/game_pg_izu/status/2127422714650751148?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<h3>アバター改変とエディタ拡張</h3>
+<p>VRChat 向けの改変作業は相変わらず大きな塊です。グレーのエディタをパステルカラーに着せ替えるエディタ拡張が公開され、Quest 対応の苦労が新しい手段であっさり片付いたという驚きの声も上がりました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">改変中の Unity、グレーでさみしくないですか？<br><br>Unity エディタをパステルカラーに着せ替える<br>エディタ拡張を作りました🎀<br><br>✅ ボタンひとつで Unity 全体がかわいく<br>✅ オフにすればいつもの Unity に戻る<br><br>販売記念で48時間だけ 500円 → 200円！<a href="https://t.co/fKWIYDYhu0">https://t.co/fKWIYDYhu0</a><a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/Vl91eyAKT0">pic.twitter.com/Vl91eyAKT0</a></p>&mdash; もちのあ🐈 (@m0ch1noa) <a href="https://x.com/m0ch1noa/status/2127680349866238163?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">は？は？は？ヤバイヤバイヤバイ<br><br>俺の初めてのQuest対応2日間Unity無限牢獄編が「これでええやん」になってて横転しすぎて転げ回ってる<br><br>あまりの凄さに脱帽しすぎて禿げたし、光の速さでカートに入れて購入した <a href="https://t.co/IDglRytvv6">https://t.co/IDglRytvv6</a></p>&mdash; VRコロネ (@koroneVRC) <a href="https://x.com/koroneVRC/status/2127667841415713230?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<p>月初めにプロジェクトをバックアップしようという呼びかけや、ついつい夜更かしして Unity を開いてしまう日常、自作モデルを Unity で確認する投稿など、改変の日常風景も多く流れています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">おはよ！<br><br>今日は月始めなので、unityの大事な改変ファイルを他のドライブに移し替える作業せねば・。・<br>みんなも大事なプロジェクト破損して泣かないようにね！<br>そして、今日も強く生き延びよう😊<a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a><a href="https://x.com/hashtag/Minase3D?src=hash&amp;ref_src=twsrc%5Etfw">#Minase3D</a><a href="https://x.com/hashtag/Minase_3D?src=hash&amp;ref_src=twsrc%5Etfw">#Minase_3D</a> <a href="https://t.co/QZx8gqb0Hl">pic.twitter.com/QZx8gqb0Hl</a></p>&mdash; ぴかちゅう (@pik4chyu6937) <a href="https://x.com/pik4chyu6937/status/2127507968237490523?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">おはようございます！<br><br>昨日は1時にぶいちゃ終わらせて、いつもより1時間早く寝れるぞひゃっはー！って思ってましたが、なぜUnityを起動しちゃったんですかね…🤔<br><br>おかげでいつもと同じ時間に寝たので寝不足ですね！<br><br>さて、今日は火曜日。憂鬱デーですがなんとかのりきりましょー！<a href="https://x.com/hashtag/%E3%82%BE%E3%83%A1%E3%81%A1%E3%82%83%E3%82%93?src=hash&amp;ref_src=twsrc%5Etfw">#ゾメちゃん</a>… <a href="https://t.co/L1WJfusyDg">pic.twitter.com/L1WJfusyDg</a></p>&mdash; ベリアル (@masterberial) <a href="https://x.com/masterberial/status/2127519314618273892?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">これは過去のモデルだけど……Unityに入れて正面顔を見るとこんな感じだフォン！！他のプロトジェンやSynthとは違ってバイザーがびよーんと伸びていないところが特徴的だフォン！ <a href="https://t.co/L4MQ3sbWcw">pic.twitter.com/L4MQ3sbWcw</a></p>&mdash; フォン📱／アカウント乗っ取られてしまい新アカウント開設 (@fonfon_hobby) <a href="https://x.com/fonfon_hobby/status/2127597251644228048?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<h3>Unity 撮影</h3>
+<p>アバターを Unity 上でポーズ付けして撮影する文化も定着しています。ポーズづくりに悩む声や、MMD ではなく Unity で撮ったという作品の共有が見られました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">unity撮影ぽーずわからん部 <a href="https://t.co/qYCAYT5Jh6">pic.twitter.com/qYCAYT5Jh6</a></p>&mdash; りんごです (@VRingo121) <a href="https://x.com/VRingo121/status/2127429525617451451?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ちなみにMMDではなくてUnity撮影です <a href="https://t.co/tYDong3lwS">https://t.co/tYDong3lwS</a></p>&mdash; m1ryu_みりゅう☀️🤍 (@m1ryu_vrc) <a href="https://x.com/m1ryu_vrc/status/2127600973531267236?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<h2>注目すべき個別の動き</h2>
+<p>技術記事や開発中タイトルの紹介にも目を引くものがありました。</p>
+<p>解説記事として、次期メジャー版で予定されている CoreCLR 移行について、細かい仕組みを知らなくても概要とやるべきことがわかる入門記事を公開しました。ドメインリロード無効化の話と混同されやすい点を整理する声も続いています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity 7 の CoreCLR 移行、前提知識が多くてややこしいので、細かい仕組みが分からなくても概要とやるべきことがわかる記事を書きました。まず入口としてどうぞ。<a href="https://t.co/MhIvxM3CwO">https://t.co/MhIvxM3CwO</a></p>&mdash; Haruki Yano / Haruma-K (@harumak_11) <a href="https://x.com/harumak_11/status/2127616992215736735?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<p>Qiita のアドベントカレンダーが開幕し、ゲーム企業もカレンダーを公開しています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">「Qiita Advent Calendar 2026」が開幕。サムザップやQualiArtsなどゲーム企業もカレンダーを公開<a href="https://t.co/bKu6qsmBWV">https://t.co/bKu6qsmBWV</a><br><br>UE、Unity、Houdini、Mayaなどツール別カレンダーも開設。<br>また、Adventarでは「ゲーム制作アドベントカレンダー2026」「ゲーム制作に関わる人」といったカレンダーが作られた <a href="https://t.co/cFTucCedPl">pic.twitter.com/cFTucCedPl</a></p>&mdash; ゲームメーカーズ (@GameMakersJP) <a href="https://x.com/GameMakersJP/status/2127661474680086918?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<p>個人開発では、自己紹介タグに乗せた 立体のアクション RPG の紹介や、NPC と協力する終末サバイバル箱庭ゲームのまとめ動画、電線を自動で引く機能の模索、ワイヤーフレーム風の装備モーションなどが共有されました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/12%E6%9C%88%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E3%83%95%E3%82%A9%E3%83%AD%E3%83%AF%E3%83%BC%E3%81%95%E3%82%93%E3%81%AB%E8%87%AA%E5%B7%B1%E7%B4%B9%E4%BB%8B%E3%81%97%E3%82%88%E3%81%86%E3%81%9C?src=hash&amp;ref_src=twsrc%5Etfw">#12月になったのでフォロワーさんに自己紹介しようぜ</a><br><br>Unityで3DRPGを制作しています。<br><br>3月にステージ突破型のハクスラ系<br>「Rebel Infernal Path」をSteamでリリースしました。<a href="https://t.co/XbAGY7daYE">https://t.co/XbAGY7daYE</a><br><br>MeshyのZ-Axisアワードに参加中<a href="https://t.co/vn7ZzaUejS">https://t.co/vn7ZzaUejS</a>… <a href="https://t.co/MVfkcDONYb">pic.twitter.com/MVfkcDONYb</a></p>&mdash; Lonewolf&amp;Cat / 孤独な狼と猫 (@LoneWolf_Cat) <a href="https://x.com/LoneWolf_Cat/status/2127417386357928233?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">終末世界でNPCキャラたちと協力してサバイバルする箱庭ゲームを作成中です。<br><br>だいぶ完成に近づいてきましたので、何ができるかを簡単にまとめた動画を作りました。<br><br>・NPCが訓練したり生活しているのを眺める。<br><br>・NPCや主人公が生活で使う設備を建築する。… <a href="https://t.co/74jY6DXnPk">pic.twitter.com/74jY6DXnPk</a></p>&mdash; SRPG好き懐古厨 (@gamemaker2024) <a href="https://x.com/gamemaker2024/status/2127708815118442840?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">電柱モデルを販売できるレベルにするために電力会社のHP見ながら自動で電線を引く機能を模索してる<br>昔こんなのBlenderでも作ったな～<br>なぜか電線を張る仕事から転職して絵描きになった後輩が会社にいたので教えてもらいながら作ってた<a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/8YbwavlGXo">pic.twitter.com/8YbwavlGXo</a></p>&mdash; かたらな Unity3Dアセット販売中 (@c_cata_lana) <a href="https://x.com/c_cata_lana/status/2127726164445978943?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">凄くカッコイイのができたぞ！<br>装備の出し入れのモーションを改良しました、サイバー感を出すためにワイヤーフレーム風にしてみることに。<br>結構かっこよくできたんじゃないかな？<a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB3D%E3%83%A2%E3%83%87%E3%83%AB?src=hash&amp;ref_src=twsrc%5Etfw">#オリジナル3Dモデル</a> <a href="https://x.com/hashtag/blender?src=hash&amp;ref_src=twsrc%5Etfw">#blender</a> <a href="https://t.co/yWIxG5aLV2">pic.twitter.com/yWIxG5aLV2</a></p>&mdash; うがみ@VRCアバター製作 (@ugatma) <a href="https://x.com/ugatma/status/2127533853095108872?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<p>投資家目線で Unity の株価に触れる投稿も少数ながら見られました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">今日はUnityかFROGが上に走ったら買い増しぐらいかな<br>後はOKTAの決算跨ぎ回避の決済<br>サイバーセキュリティはマルチプル高くて決算弱い😅<br>でも、そのあと何だかんだで復活している印象<br>CRWDもPANWも。。。</p>&mdash; シロクマ＠米国株&amp;日本ミニ株 (@shirokuma_inv) <a href="https://x.com/shirokuma_inv/status/2127752735974170990?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<h2>バグ・不満・要望の傾向</h2>
+<p>不具合や不満は、日常的なクラッシュやデータ周りのトラブルが中心でした。</p>
+<ul>
+<li><strong>クラッシュ・データ消失</strong>：長時間の作業後にエディタが落ちる、改変データが消えて再現できないといった嘆きが多く見られました。</li>
+<li><strong>保存・バックアップ</strong>：配置データが大きすぎてバックアップでエラーになるなど、データ管理の悩みも共有されています。</li>
+<li><strong>ライティングベイク</strong>：ベイクが終わらないという声と、ベイク用アセットの導入を検討する声がありました。</li>
+</ul>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">地味なUnityの話<br><br>バックアップしようとしたら<br>作業中だった部屋の配置データが2MB越えててエラーでちゃった＊後述１<br><br>他の部屋とか、類似データ（プレハブ）は普段50KBくらいなのに！？<br><br>■調査した<br>どうやらエフェクトがプレハブ内にベタ置きだと容量増えやすいらしい<br><br>知らなかった...!!<br>＊後述２ <a href="https://t.co/Sfv284eocV">pic.twitter.com/Sfv284eocV</a></p>&mdash; りりり ゲームス（個人開発）＠横スクの探索アクションホラゲ（コワクナイ）作ってます (@lililiGames) <a href="https://x.com/lililiGames/status/2127539169090277551?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">クソッ、1時間作業した後にエラーで落ちるなんて、あのUnityマジでバカげてるわ。</p>&mdash; 南南 (@nannan_vrc) <a href="https://x.com/nannan_vrc/status/2127686269425828248?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">おっはよー！きょうは火曜日！！<br>Unityのライティングベイク一生終わらなくて<br>萎えてきた！！ベーカリー？ってそんないいのか....？<br>いま50％セールきてるから悩む.... <a href="https://t.co/L4egPQ5Nsr">pic.twitter.com/L4egPQ5Nsr</a></p>&mdash; KinakoMochi0 (@KinakoMochi_crv) <a href="https://x.com/KinakoMochi_crv/status/2127507974965055974?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<h2>学習・チュートリアル・コミュニティ活動</h2>
+<p>学習やコミュニティの面では、エンジン選びの相談と、教える側の人材探しが目立ちました。</p>
+<p>ビルド速度などを理由に Godot を選ぶ開発者の意見や、Unity と Godot のどちらが自分のゲームに向いているかを悩む学生の投稿が、エンジン比較の議論を呼んでいます。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">自分のゲームはGodotで作ってるんだけど<br><br>理由は3つで<br>1. ビルド速度が高速すぎるから。Unityは本当に毎回のビルド時間遅くてストレス<br>2. Godot製のゲームでBUCKSHOT ROULETTE、Slay the Spire 2があるのを知ったから<br>3. オープンソースだから欲しい機能あっても最悪自作できるだろと思ったから <a href="https://t.co/n23mseVwgo">https://t.co/n23mseVwgo</a> <a href="https://t.co/S1Pjpwa3lT">pic.twitter.com/S1Pjpwa3lT</a></p>&mdash; かぶとむし (@QuestionAcount) <a href="https://x.com/QuestionAcount/status/2127653895015149920?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ワイのやつと似てて安心した……やっぱUnityの方が向いてるじゃねぇか！　原神とかゼンゼロUnityだぞ！！！<br><br>3Dアクションバトルがバチバチにあるゲーム作るって言ってんのにGodotオススメしてきたフレネミーAIは後で裁判所に問答無用で来てもらうからな！！！ <a href="https://t.co/1ZikC4WPga">https://t.co/1ZikC4WPga</a></p>&mdash; メダマン (@GMstudent016) <a href="https://x.com/GMstudent016/status/2127464803275010486?ref_src=twsrc%5Etfw">2026年11月30日</a></blockquote>
+<p>専門学校で Blender や Unity、特にアバター制作を教えられる講師を探す声もありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">専門学校での講師業に興味のあるblenderやUnityが得意な人(特にアバター)を知りたい</p>&mdash; ちも＊￤バーチャルピューロアンバサダー (@chimonimochi) <a href="https://x.com/chimonimochi/status/2127733206929801242?ref_src=twsrc%5Etfw">2026年12月1日</a></blockquote>
+<h2>商用/インディー/VRChat 別の動き</h2>
+<p><strong>商用</strong>：商用ではアドベントカレンダーへのゲーム企業の参加や、次期メジャー版の技術移行に備える記事が中心で、大きな発表は見られませんでした。</p>
+<p><strong>インディー</strong>：インディーでは 立体のアクション RPG やサバイバル箱庭ゲーム、生成 AI を組み込んだ開発進捗など、制作中タイトルの紹介が続きました。エンジン選びをめぐる比較の議論も活発です。</p>
+<p><strong>VRChat</strong>：VRChat まわりは MMD モーション利用ツールと規約論争一色に近い一日でした。並行して、エディタ拡張の公開や改変・撮影の日常投稿も大きな塊を作っています。</p>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
