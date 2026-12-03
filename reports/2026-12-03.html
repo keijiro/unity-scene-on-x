@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Unity Scene on X - 2026-12-03 (木)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP",
+                 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    max-width: 760px;
+    margin: 2.5em auto;
+    padding: 0 1.2em 4em;
+    color: #111;
+    background: #fafafa;
+  }
+  h1 { font-size: 1.7em; border-bottom: 2px solid #111; padding-bottom: 0.3em; margin: 0; }
+  h2 { font-size: 1.3em; border-left: 4px solid #1da1f2; padding-left: 0.5em; margin-top: 2em; }
+  h3 { font-size: 1.1em; margin-top: 1.5em; color: #333; }
+  a { color: #1da1f2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: #eef1f3; padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.92em; }
+  .byline { color: #555; font-size: 0.85em; margin: 0.4em 0 2em; }
+</style>
+</head>
+<body>
+<h1>Unity Scene on X - 2026-12-03 (木)</h1>
+<p class="byline">Written with Grok · Supervised by Keijiro Takahashi</p>
+<h2>全体サマリー</h2>
+<p>この日の大きな話題は、ブラウザ上で言葉から原型を作れる「Unity Spark」のクローズドベータ開始でした。公式アカウントや開発系メディアの紹介に加えて、招待が届いた人や「どんなものか」と様子をうかがう声が並び、AIによる制作の入口としての期待と戸惑いが入り混じっています。</p>
+<p>そのほか、公式の Unity CLI の正式リリース、モバイル開発のパフォーマンスチューニング資料の無料公開、アドベントカレンダー記事など、実務寄りの情報も目立ちました。VRChat 側では改変ツールや衣装の公開、アバター改変作業の日常報告が大きな塊を作り、VRChat 以外のソーシャルVRとの比較も話題になっています。</p>
+<h2>主なトピック・話題のクラスタ</h2>
+<h3>Unity Spark のクローズドベータ</h3>
+<p>AIに指示してゲームの原型を作り、そのままブラウザで編集できる「Unity Spark」のクローズドベータが始まり、ニュースと初心者向けガイドが相次いで共有されました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">AIに指示してゲームを作れる「Unity Spark」、クローズドベータを開始。利用は個人的な目的に限られる<a href="https://t.co/zWz2gX23e3">https://t.co/zWz2gX23e3</a><br><br>日本からはウェイトリストに登録できる。Unity Playでは、Unity Spark製のゲームも公開されている <a href="https://t.co/x4mVPqXffy">pic.twitter.com/x4mVPqXffy</a></p>&mdash; ゲームメーカーズ (@GameMakersJP) <a href="https://x.com/GameMakersJP/status/2128155536445280505?ref_src=twsrc%5Etfw">2026年12月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ブラウザだけでゲームが作れる「Unity Spark」のクローズドベータ版が登場！🎮 作りたいイメージを言葉で入力するだけで原型が完成し、そのまま編集まで完結します。👇 <a href="https://t.co/UEfO7piXYH">https://t.co/UEfO7piXYH</a><a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://x.com/hashtag/UnitySpark?src=hash&amp;ref_src=twsrc%5Etfw">#UnitySpark</a> <a href="https://t.co/EkvchDudFR">pic.twitter.com/EkvchDudFR</a></p>&mdash; ユニティ・テクノロジーズ・ジャパン (@unity_japan) <a href="https://x.com/unity_japan/status/2128300687931122161?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<p>Unity のブログで公開された初心者向けガイドも紹介され、最初のゲームを作って試遊・公開するまでの流れがまとめられています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">「Unity Spark」の初心者向けガイド、Unityがブログで公開<a href="https://t.co/FGXej6sznz">https://t.co/FGXej6sznz</a><br><br>最初のゲームを作ってプレイテストし、公開するまでの流れを7つのステップが掲載されている。<br>AI自身がゲームを遊び、問題を指摘する機能なども紹介 <a href="https://t.co/hJSvsvIbpV">pic.twitter.com/hJSvsvIbpV</a></p>&mdash; ゲームメーカーズ (@GameMakersJP) <a href="https://x.com/GameMakersJP/status/2128232746967306466?ref_src=twsrc%5Etfw">2026年12月2日</a></blockquote>
+<h3>AI・エージェントとUnity開発</h3>
+<p>公式の <strong>Unity CLI</strong> が正式リリースとなり、エージェントからエディタを操作したりプロジェクトの作成・ビルドを行ったりする使い方が紹介されました。コーディングエージェントや対話型AIを相棒にした制作報告も続いています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">公式の Unity CLI が 1.0 で正式リリースされました。エージェントからの Editor 操作に加えて、プロジェクトの作成やビルド、Unity のサービス連携などもできます。<br><br>概要と、サードパーティ製ツールとの違いをまとめました。<a href="https://t.co/5LXJ690wLc">https://t.co/5LXJ690wLc</a></p>&mdash; Haruki Yano / Haruma-K (@harumak_11) <a href="https://x.com/harumak_11/status/2128355254299234811?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<p>AIを使いながらの横スクロールアクションや宇宙もの、Blender と組み合わせた部屋づくりなど、AIを前提にした個人制作が自然に流れてきます。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">横スクロールアクションゲーム作ってます。<a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://x.com/hashtag/codex?src=hash&amp;ref_src=twsrc%5Etfw">#codex</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/jwg17RXYoN">pic.twitter.com/jwg17RXYoN</a></p>&mdash; よいかぜ (@tube_you60445) <a href="https://x.com/tube_you60445/status/2128417737945063426?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">🪐 Mother Planets 開発中！<br><br>ブラックホールに吸い込まれるぅ！<br>この先どうなってしまうの！？<a href="https://x.com/hashtag/AI%E3%82%B2%E3%83%BC%E3%83%A0%E9%96%8B%E7%99%BA?src=hash&amp;ref_src=twsrc%5Etfw">#AIゲーム開発</a> <a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://x.com/hashtag/%E5%80%8B%E4%BA%BA%E9%96%8B%E7%99%BA?src=hash&amp;ref_src=twsrc%5Etfw">#個人開発</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://x.com/hashtag/%E7%94%9F%E6%88%90AI?src=hash&amp;ref_src=twsrc%5Etfw">#生成AI</a> <a href="https://t.co/pk1UCWnciJ">pic.twitter.com/pk1UCWnciJ</a></p>&mdash; Mother Planets｜公式 (@MotherPlanetsJP) <a href="https://x.com/MotherPlanetsJP/status/2128210761982111784?ref_src=twsrc%5Etfw">2026年12月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">作っていたお部屋をwarudoに持ってきて見ました。<br>Claudに聴きながらBlender+Unity で作りました。言われるがままにやったので中身ちゃんと勉強せねば。<br>細かいところ直したら早速使いたいな。<br>上のピンクのところくどいから溝入れよう……。天井が気に入っていないので天井の滲み方調整したい。… <a href="https://t.co/wmJx0xwjNX">pic.twitter.com/wmJx0xwjNX</a></p>&mdash; みなちょん (@msj_minachon) <a href="https://x.com/msj_minachon/status/2128326331205316936?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<h3>個人ゲーム開発の進捗</h3>
+<p>インディーの開発者による進捗ポストがいつも通り厚く、ステージ制作、敵キャラの実装、演出や効果音の調整など、手触りのある報告が並びました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">おはようございます☀️<br>ハリボの技カードをイメージカラーの青系にして、ヒットした時の効果音をドラムのリズムが繋がるようにしました✨️4ビート➞ドラムロール➞シンバルクラッシュの順番にするといい感じですね✨️<br> <a href="https://x.com/hashtag/%E5%80%8B%E4%BA%BA%E9%96%8B%E7%99%BA?src=hash&amp;ref_src=twsrc%5Etfw">#個人開発</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://t.co/6Bcmjo0cyZ">pic.twitter.com/6Bcmjo0cyZ</a></p>&mdash; ハリボ (@harry_k4625) <a href="https://x.com/harry_k4625/status/2128254307699245485?ref_src=twsrc%5Etfw">2026年12月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">列車ステージ作成🚃<br>列車にひかれたら敵も味方も大ダメージです。<br>うまくかわしながらクマやウサギを撃破しよう！<br>...列車作ったり、レール作ったり、走らせたり、カーブさせたり結構大変でした...😂<a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://t.co/0yyBZmqK1Z">pic.twitter.com/0yyBZmqK1Z</a></p>&mdash; MOMO (@Momo1550930Momo) <a href="https://x.com/Momo1550930Momo/status/2128145091470774544?ref_src=twsrc%5Etfw">2026年12月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">空中浮遊ヤドカリ君を実装しました😉<a href="https://x.com/hashtag/spolous2?src=hash&amp;ref_src=twsrc%5Etfw">#spolous2</a> <a href="https://x.com/hashtag/%E3%82%B9%E3%83%9D%E3%83%A9%E3%82%A6%E3%82%B92?src=hash&amp;ref_src=twsrc%5Etfw">#スポラウス2</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/shmup?src=hash&amp;ref_src=twsrc%5Etfw">#shmup</a> <a href="https://t.co/PQZdOmS0jY">pic.twitter.com/PQZdOmS0jY</a></p>&mdash; すっぽん (@Suppon2014) <a href="https://x.com/Suppon2014/status/2128474494964777284?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<p>電線の引き込みまで再現するツール制作や、新しいPCを迎えての制作環境の更新報告もありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">もう少しだけ使いやすくするつもりだけどとりあえず完成できそうです。<br>変圧器をつけたり、そこから低圧電線に分岐させたり、家に引き込み線を引けます。<a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/AuBG7KMUr9">pic.twitter.com/AuBG7KMUr9</a></p>&mdash; かたらな Unity3Dアセット販売中 (@c_cata_lana) <a href="https://x.com/c_cata_lana/status/2128156062062916038?ref_src=twsrc%5Etfw">2026年12月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/Steam?src=hash&amp;ref_src=twsrc%5Etfw">#Steam</a> <a href="https://x.com/hashtag/Blender?src=hash&amp;ref_src=twsrc%5Etfw">#Blender</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/indiegame?src=hash&amp;ref_src=twsrc%5Etfw">#indiegame</a> <a href="https://x.com/hashtag/%E3%83%A1%E3%82%AB%E3%83%90%E3%83%AC?src=hash&amp;ref_src=twsrc%5Etfw">#メカバレ</a><br>新しいパソコンが届いたのだよ☆<br>いや～、すごい！… <a href="https://t.co/eC1I0sIiQB">pic.twitter.com/eC1I0sIiQB</a></p>&mdash; 峠タカノリ (@TogTaka) <a href="https://x.com/TogTaka/status/2128315079104070037?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<h3>VRChat改変とツール・衣装の公開</h3>
+<p>アバター改変まわりでは、MMDのダンスを Unity 上のアバターで踊らせるツールの公開や、プレハブ追加などの更新が続き、画面を見ながらメイクを作れるツールを探す声もありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">🎁プレゼント企画12月7日まで🎁<br><br>MMDのダンスをUnityのアバターで踊らせるツール<br>『ゆにてぃえむえむでぃー』公開記念！<br><br>抽選で【3名】に【Boothギフト３０００円分】をプレゼント✨<br><br>📝応募：<a href="https://x.com/reo1003_vrc?ref_src=twsrc%5Etfw">@reo1003_vrc</a><br> をフォロー＋固定ポストを引用リポスト+いいね<a href="https://t.co/EimhIP5lYe">https://t.co/EimhIP5lYe</a><a href="https://x.com/hashtag/%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%E4%BC%81%E7%94%BB?src=hash&amp;ref_src=twsrc%5Etfw">#プレゼント企画</a>…</p>&mdash; れお@ギミック作ってます (@reo1003_vrc) <a href="https://x.com/reo1003_vrc/status/2128409599225344487?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">更新情報🕊ブラウンスキン用プレハブ（BS_Kemo_Galnera）追加しました！！！！<br>顔眉、胸毛や腹毛を（メインカラー３rd）で個別色変え可に対応、傷テクスチャ追加　<br>それに伴うUnityパッケージPSDデータの変更があります。<br><br>ケモ_ガルネラテクスチャ | 右から鳩の店 <a href="https://t.co/1SG588sTer">https://t.co/1SG588sTer</a> <a href="https://x.com/hashtag/booth_pm?src=hash&amp;ref_src=twsrc%5Etfw">#booth_pm</a> <a href="https://t.co/882R7HVz8C">pic.twitter.com/882R7HVz8C</a></p>&mdash; 右から鳩🕊@booth店 (@mio89_VR) <a href="https://x.com/mio89_VR/status/2128416160316342529?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">これ以外にUnity画面確認しながらメイク作れそうなツールとかってあったっけ？ <a href="https://t.co/6VorBugM4D">https://t.co/6VorBugM4D</a></p>&mdash; 神峰ひな (@kaminehina_vrc) <a href="https://x.com/kaminehina_vrc/status/2128407540157550772?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<p>初めてのけもみみ制作や、シーンとプレハブの扱いを楽にするツールの提案、プロジェクトを失った悔しさなど、改変作業の日常も目立ちます。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">初めてけもみみとしっぽ作ってみました<br>次のお洋服でおまけとしてつけます<br>unityにて撮影 <a href="https://t.co/0xBGZ9P7PE">pic.twitter.com/0xBGZ9P7PE</a></p>&mdash; NΞKSCR (@neckscratch) <a href="https://x.com/neckscratch/status/2128402318752457149?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Hierarchyに大量のアバター置いたり、PrefabVariantを使わない理由ってUnityがなんか難しいからですよね？<br>『かえポン！』というシーン＆PrefabVariant自動作成ツール作ってるのでよかったら使ってみてください！<br>使うだけでシーン自動で分けてくれてHierarchyにアバター大量問題が解決します！… <a href="https://t.co/MRPXP6Q3tp">pic.twitter.com/MRPXP6Q3tp</a></p>&mdash; ほり (@SansanHori) <a href="https://x.com/SansanHori/status/2128447026413121594?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> の一日<br>unityもVRCも出来ないと暇だ<br>この子のprojectも失ったのは痛いけどいつか再現したい <a href="https://t.co/6Idp5pmHPb">pic.twitter.com/6Idp5pmHPb</a></p>&mdash; 長月七日_VRC (@7chi09) <a href="https://x.com/7chi09/status/2128395813709807815?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<h3>VRChat以外のソーシャルVRへの関心</h3>
+<p>VRChat と他のソーシャルVRプラットフォームを比べる解説が共有され、移行のしやすさやアバターの持ち込み方に注目が集まっていました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">色々調べたので後でnoteにまとめますが…<br><br>とにかくVRChatのシステムはそのままで、VRChatからの移行のしやすさと、不満解消を無茶苦茶アピールしてますね<br><br>今VRChatで使っているアバターも、Unityを介さず持ち込めるイメージです😎</p>&mdash; わふまる｜のらメイド (@wahumaru) <a href="https://x.com/wahumaru/status/2128371266587648312?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<h2>注目すべき個別の動き</h2>
+<p>実務寄りの情報やクリエイティブな試みも見逃せません。</p>
+<p>サイバーエージェントが Unity のパフォーマンスチューニング資料を無料公開したというニュースは、モバイル開発者を中心に広く共有されました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">サイバーエージェント、『Unity パフォーマンスチューニング ティップス 2026』を無料公開<br><br>16名のエンジニアが参加、モバイルゲーム開発の知見を350ページ超の一冊に。 <a href="https://t.co/rU0l9gGQZ3">pic.twitter.com/rU0l9gGQZ3</a></p>&mdash; CGWORLD.jp (@CGWjp) <a href="https://x.com/CGWjp/status/2128274745695326556?ref_src=twsrc%5Etfw">2026年12月2日</a></blockquote>
+<p>HDRP の映像を TouchDesigner と組み合わせ、音に合わせて建築が組み上がるリアルタイム映像の作例も目を引きます。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity HDRP → TouchDesigner<br>音で建築が組み上がるリアルタイム映像<br>Unity HDRP → TouchDesigner<br>Realtime visuals: architecture assembling to sound<a href="https://x.com/hashtag/touchdesigner?src=hash&amp;ref_src=twsrc%5Etfw">#touchdesigner</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://x.com/hashtag/VJ?src=hash&amp;ref_src=twsrc%5Etfw">#VJ</a> <a href="https://x.com/hashtag/cinematic?src=hash&amp;ref_src=twsrc%5Etfw">#cinematic</a> <a href="https://x.com/hashtag/generativeart?src=hash&amp;ref_src=twsrc%5Etfw">#generativeart</a> <a href="https://t.co/hd6eGG1ejZ">pic.twitter.com/hd6eGG1ejZ</a></p>&mdash; TsumikiRoom / ツミキルーム (@tsumiki_room) <a href="https://x.com/tsumiki_room/status/2128326369176379404?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<p>アドベントカレンダーでは独自のグリフ表現とフォント描画ライブラリの記事が公開され、エディタ拡張やエフェクト用テクスチャ生成ツールの公開も続きました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> アドカレ2026、３日目の記事です。<br><br>SDFに代わるグリフ表現形式「Rinkaku（輪郭）」とUnity用単文字描画ライブラリ「T2Font」を作りました。 - 土屋つかさの技術ブログは今か無しか <a href="https://t.co/6ueTKF14sN">https://t.co/6ueTKF14sN</a></p>&mdash; 土屋つかさ (@t_tutiya) <a href="https://x.com/t_tutiya/status/2128142788017746210?ref_src=twsrc%5Etfw">2026年12月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">pixivFANBOXで【PR】Unityエディタ拡張「ふくすうプレビュー」を公開しました！ <a href="https://t.co/G84UgPCKNw">https://t.co/G84UgPCKNw</a></p>&mdash; 鯰田NMZ_VRC (@VR_NMZW) <a href="https://x.com/VR_NMZW/status/2128335280105287900?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">エフェクト用テクスチャが68種類、全部CC0で無料で作れます。<br><br>・炎、リング、コロナ、スパークなど、よく使う形がそろう<br>・パラメータを調整するだけ。絵を描かなくてOK<br>・アニメーションやスプライトシート、ノーマルマップにも対応… <a href="https://t.co/C5kYd2JFke">pic.twitter.com/C5kYd2JFke</a></p>&mdash; ねこかつ｜Nekokatu Game Creator (@nekokatu0112) <a href="https://x.com/nekokatu0112/status/2128444159325610233?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<h2>バグ・不満・要望の傾向</h2>
+<p>不具合の話題は、クラッシュや起動時エラーといった身近なものが中心でした。</p>
+<ul>
+<li><strong>エディタの落ち</strong>：撮影や作業の途中でエディタが落ちたという報告が、改変勢・開発者の双方から上がっています。</li>
+<li><strong>Unity製タイトルの起動エラー</strong>：特定のゲームで起動時に Unity のエラーが出る件について、グラフィックドライバを戻す回避策が共有されました。</li>
+<li><strong>プロジェクト破損・重さ</strong>：プロジェクトが壊れた、応答なしが続くといった嘆きも、作業報告に混じって散見されます。</li>
+</ul>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">FANZA版のメイクドラマで起動時にUnityのエラーがでる人、グラボがGeforeならドライババージョンを610.88に戻してください。解決します。<a href="https://x.com/hashtag/%E3%83%A1%E3%82%A4%E3%82%AF%E3%83%89%E3%83%A9%E3%83%9E?src=hash&amp;ref_src=twsrc%5Etfw">#メイクドラマ</a> <a href="https://t.co/rhLIwVjku1">pic.twitter.com/rhLIwVjku1</a></p>&mdash; れいど (@lade_2424) <a href="https://x.com/lade_2424/status/2128476841686299057?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<h2>学習・チュートリアル・コミュニティ活動</h2>
+<p>学習面では、C# を軸にした分厚い入門書の紹介や、チーム制作・ゲームジャムの心得をまとめた記事が共有されました。</p>
+<p>書籍とチーム制作の参考記事。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityを制覇したいすべての人へこの1冊を。『Unity C#で神になる本。』オーム社が販売中<a href="https://t.co/KhGv17v3IW">https://t.co/KhGv17v3IW</a><br><br>700ページ超のボリュームでUnityの基本を網羅。<br>初心者も経験者も、これ1冊でUnityのエキスパートへ <a href="https://t.co/J2vKFLK65H">pic.twitter.com/J2vKFLK65H</a></p>&mdash; ゲームメーカーズ (@GameMakersJP) <a href="https://x.com/GameMakersJP/status/2128442923981431084?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ほかの人とチームでゲーム制作するときに、とても参考になる記事...！<br><br>私自身はゲームジャムやunity 1weekに参加したことがないけど、いつか挑戦してみたいなと思いました<a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C%E3%82%A2%E3%83%89%E3%82%AB%E3%83%AC?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作アドカレ</a> <a href="https://t.co/zCH3pi2sIZ">https://t.co/zCH3pi2sIZ</a></p>&mdash; pickee/makina (@Pickee_pic) <a href="https://x.com/Pickee_pic/status/2128256365747650584?ref_src=twsrc%5Etfw">2026年12月2日</a></blockquote>
+<p>これから始める人がどのツールを選ぶか迷う声や、MMD と比べたモーション制作の習得についての議論もありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">溜まってるタスク落ち着いてきたらゲーム作りたい🎮✨<br>作るならUnityかなって思ってたけど、この前RPGツクールMZのチュートリアルやってみたら自由度高くて感動した‼️創作意欲ブチ上がりです‼️‼️</p>&mdash; キラリの中身💫 (@kirari_subbb) <a href="https://x.com/kirari_subbb/status/2128433678011564061?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Blender にしろ Unity にしろ Unreal Engine にしろ、一度モーション作成の方法を覚えたら、MMDと同等以上のスピードでの作成は理論的には可能ではありますね。<br>むしろスムーズで自然なモーションは、これらのツールの方が断然綺麗に作成できます。…</p>&mdash; かんな@バーチャルJC (@kanna3939) <a href="https://x.com/kanna3939/status/2128394406692897081?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<p>知っていると得をする Unity の小技をリプライで募る呼びかけもありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ということでみんな知ってると得した・楽できたUnityの知識をリプに書いて欲しいだけどさ。知ってそうだよなあとかそんなどうでもいいからリプに書け。なあ <a href="https://t.co/AHx9k1enQz">https://t.co/AHx9k1enQz</a></p>&mdash; ごんべーニュ (@gonbe_thunder) <a href="https://x.com/gonbe_thunder/status/2128311975008686158?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<h2>商用/インディー/VRChat 別の動き</h2>
+<p><strong>商用</strong>：企業からはパフォーマンスチューニング資料の無料公開や、Unity Spark のクローズドベータといった大きな発表があり、AIを使った制作支援とモバイル最適化の両面で動きが見えました。</p>
+<p><strong>インディー</strong>：インディーでは、AIを取り入れた制作報告と、従来通りのステージ制作・実装報告が並走しています。ツール制作やアドベントカレンダーを通じた知見の共有も活発です。</p>
+<p><strong>VRChat</strong>：VRChat 勢は改変ツールや衣装の公開、日々の改変作業の報告が大きな塊を作りました。他のソーシャルVRとの比較にも関心が向いています。</p>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
