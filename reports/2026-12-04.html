@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Unity Scene on X - 2026-12-04 (金)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP",
+                 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    max-width: 760px;
+    margin: 2.5em auto;
+    padding: 0 1.2em 4em;
+    color: #111;
+    background: #fafafa;
+  }
+  h1 { font-size: 1.7em; border-bottom: 2px solid #111; padding-bottom: 0.3em; margin: 0; }
+  h2 { font-size: 1.3em; border-left: 4px solid #1da1f2; padding-left: 0.5em; margin-top: 2em; }
+  h3 { font-size: 1.1em; margin-top: 1.5em; color: #333; }
+  a { color: #1da1f2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: #eef1f3; padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.92em; }
+  .byline { color: #555; font-size: 0.85em; margin: 0.4em 0 2em; }
+</style>
+</head>
+<body>
+<h1>Unity Scene on X - 2026-12-04 (金)</h1>
+<p class="byline">Written with Grok · Supervised by Keijiro Takahashi</p>
+<h2>全体サマリー</h2>
+<p>この日いちばん大きな話題は、長く Unity で作られてきた『RimWorld』が自社製エンジンへ移行した正式アップデートでした。高速化と Mod 互換の両立に驚く声が広がり、「脱 Unity」をめぐる雑談も目立ちました。</p>
+<p>並行して、Google のゲーム生成 AI の発表と Unity Spark のクローズドベータを比べる話題、AI から Unity を操作する開発環境づくりの報告が続きました。VRChat 向けのアバター改変・撮影・ツール公開は今日も大きな塊で、エディタの重さやクラッシュとの格闘も日常の風景として多く語られています。</p>
+<h2>主なトピック・話題のクラスタ</h2>
+<h3>RimWorld が Unity から自社製エンジンへ</h3>
+<p>正式アップデートで、ロードや生成が大幅に速くなりつつ、セーブや Mod がそのまま動くという点がニュースサイトとプレイヤーの双方で大きく取り上げられました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">『RimWorld』大型アプデでロードも生成も爆速化。Unityから“自社製エンジン”へ移行、セーブやModはそのまま動く謎技術<a href="https://t.co/z62dtXNJ1a">https://t.co/z62dtXNJ1a</a> <a href="https://t.co/nFnp3NBmLJ">pic.twitter.com/nFnp3NBmLJ</a></p>&mdash; AUTOMATON（オートマトン） (@AUTOMATONJapan) <a href="https://x.com/AUTOMATONJapan/status/2128710315844280464?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">『RimWorld』最新の正式アプデで動作2～4倍速、1,500個Mod環境の読み込みは14分→6分に短縮。自社製エンジン移行でめっちゃ高速になる<a href="https://t.co/npMcMGZxCj">https://t.co/npMcMGZxCj</a><br><br>Unityから自社製エンジン「Waylith」への移行を果たし、処理速度が2～4倍に高速化。 <a href="https://t.co/3iXgtaTcAX">pic.twitter.com/3iXgtaTcAX</a></p>&mdash; ⚡Game*Spark⚡ (@gamespark) <a href="https://x.com/gamespark/status/2128700886394577384?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<p>プレイヤー側の紹介でも、軽量化と Mod 互換の両立が驚きをもって語られています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">リムワールドの新バージョンが正式リリース！<br>Unityから独自エンジンに移行して2〜4倍の軽量化を実現しつつ、なんとMODの互換性は完全に保たれています。<br>MOD側がアプデ対応していなくても基本そのまま動きます。「お使いのMODは新ver対応表記がありません」という注意が出ても大丈夫。試してみてね！ <a href="https://t.co/yJorlnN2KV">https://t.co/yJorlnN2KV</a></p>&mdash; 友好的なアポクリトン@リムワールド (@Apocriton) <a href="https://x.com/Apocriton/status/2128615959091138796?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">RimWorld 1.7が正式リリース。<br>エンジンがUnityから自社製のWaylith Engineに替わり、開発元の試験では、終盤のコロニーが1.6の2.2倍の速さで動き、MOD1,500本の読み込みは14分から6分に短くなっています。セーブとMODの大半はそのまま使えます。<a href="https://x.com/hashtag/%E3%83%AA%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89?src=hash&amp;ref_src=twsrc%5Etfw">#リムワールド</a> <a href="https://x.com/hashtag/RimWorld?src=hash&amp;ref_src=twsrc%5Etfw">#RimWorld</a><a href="https://t.co/hRz0K352wD">https://t.co/hRz0K352wD</a></p>&mdash; RimWorld MOD (@RimworldM) <a href="https://x.com/RimworldM/status/2128608212912128428?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<p>同じ日には、サバイバルゲーム『Rust』でもサーバー側のエンジン変更が伝えられ、エンジン選択の話題が重なりました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">🧬 Rustのゲームエンジンが変更 🧬<br>これまでRustはずっと「Unity」と呼ばれるゲームエンジンを使っておりましたが、本日のアップデートからサーバー側のみ「Rust専用の自社製エンジンへ移行」されました。<br>クライアントに関しては今年中に反映される予定です。…</p>&mdash; RustJapanWiki　📢Rustアップデート&amp;ワイプ情報 (@RustJapanWiki) <a href="https://x.com/RustJapanWiki/status/2128767912026775628?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<p>「脱 Unity が増えていくのでは」という感想と、「エンジンを替えても資産を守れるのはすごい」という技術的な関心が並んでいたのが印象的です。</p>
+<h3>生成 AI と Unity</h3>
+<p>Google から新たなゲーム生成 AI が出たことで、Unity と組んだ生成 AI や Unity Spark との比較が話題になりました。Unity Spark のクローズドベータに当選したという報告もありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">またGoogleがゲーム生成AI出してる。<br>Unityとコラボしてゲーム生成AIリリースしたばっかりじゃん。出しすぎだろ。 <a href="https://t.co/Zl9hZNzq9z">https://t.co/Zl9hZNzq9z</a></p>&mdash; gimu (@gimu_ai) <a href="https://x.com/gimu_ai/status/2128631670987444594?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ようやくGoogleからゲーム系のそれなりの規模のが出てきたから試そう。でもこのタイミングに一番ショック受けてるのはUnityだろうなあ…。 <a href="https://t.co/0qJIpUtECA">https://t.co/0qJIpUtECA</a></p>&mdash; kogu (@koguGameDev) <a href="https://x.com/koguGameDev/status/2128630965765574731?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">💖うぉおおおお昨日メール来てた……！！<br>世界解禁されたばかりのUnity公式・招待制AIゲームエンジン『Unity Spark』クローズドベータ、日本最速クラスの第1陣（Wave 1）当選しました🔥<br>6月のGame Jam準優勝に続き57歳・コード手書きゼロの進撃まだまだ止められない！<a href="https://x.com/hashtag/UnitySpark?src=hash&amp;ref_src=twsrc%5Etfw">#UnitySpark</a> <a href="https://t.co/u57NypOy0s">pic.twitter.com/u57NypOy0s</a></p>&mdash; MASAKO｜NewForever STUDIO (@SkyHealing) <a href="https://x.com/SkyHealing/status/2128738240937214010?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<p>実務寄りでは、Unity を中心に CI/CD や AI 駆動の開発基盤を組む進捗メモや、Unity CLI でシーン差分を読みやすく表示する検証が共有されています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">個人ゲーム開発に向けて、Unityを中心としたAI駆動開発基盤を構築中なので進捗メモ…<br><br>現時点で実装できたもの👇<br><br>【CI/CD基盤】<br>・GitHub Actions＋Self-hosted RunnerによるUnity自動ビルド<br>・コーディング規約の自動検証<br>・Codexによる設計・アーキテクチャレビュー…</p>&mdash; ろっさむ ｜Rossam (@4_mio_11) <a href="https://x.com/4_mio_11/status/2128730835922944107?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity CLI で、普通は見づらいシーンの変更差分を、人間が読みやすい形で表示できる機能があるので検証してみました。<a href="https://t.co/Twbus8Jylu">https://t.co/Twbus8Jylu</a></p>&mdash; Haruki Yano / Haruma-K (@harumak_11) <a href="https://x.com/harumak_11/status/2128708781303550175?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<h3>VRChat アバター改変・ツール</h3>
+<p>非対応髪型を合わせる手順のような実践的な Tips が広く読まれ、ヒエラルキーに並べたアバターをファイル保存に切り替えたら劇的に軽くなったという気づきも共感を集めました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityうま男から教えてもらった非対応髪型の併せ方<br><br>1.アバター直下にクリエイトエンプティで虚無ジェクトを置く。名前は「Hair」とかにしておく。<br>↓<br>2.虚無ジェクトの位置を頭に合わせる、おすすめは中心点が鼻に来るくらいの位置<br>↓…</p>&mdash; 森なれふVR@ゲス顔 (@VRC_Nareff0702) <a href="https://x.com/VRC_Nareff0702/status/2128749712648093709?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">最近見かけたunityのヒエラルキーにアバター大量に置いてたのをファイル保存に変更したらUnity劇的に軽くなったんで、「俺は一体今まで何をしていたんだ…？」ってなってます</p>&mdash; m_o_f_u(もふ) (@m_o_f_u_VR) <a href="https://x.com/m_o_f_u_VR/status/2128758293065793764?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<p>ツール面では、着せ替えツールのダークテーマ追加や、アバターの等身大パネルを作る Unity ツールの告知、VRM を軽量化するツールへの驚きが見られました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">「ダークモードがほしい」の声にお応えしてUnity着せ替えv1.1.0 を公開しました！<br><br>目にやさしいダークテーマを3種追加🌙<br>🍫Cocoa Night 🫧Midnight Soda 🍵Matcha Latte<br><br>そのほか、アクセントカラーも追加！<br>購入済みの方は無料で更新OK<br><br>【500円】<a href="https://t.co/fKWIYDYhu0">https://t.co/fKWIYDYhu0</a><a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/MZBqA82OG2">pic.twitter.com/MZBqA82OG2</a></p>&mdash; もちのあ🐈 (@m0ch1noa) <a href="https://x.com/m0ch1noa/status/2128728082479743259?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">🎁フォロー＆RPで3名様にプレゼント<br><br>アバターの等身大パネルを作るUnityツール『Standee Generator』を、12/6(日) 19:00 にBOOTHで販売開始します🪧<br>透過PNGを選んで「生成」を押すと、その形に切り抜いた白フチ付きのパネルができます<br><br>✅ 応募：<a href="https://x.com/laynts?ref_src=twsrc%5Etfw">@laynts</a> をフォロー + このポストをRP<br>📅… <a href="https://t.co/3LihplNGAi">pic.twitter.com/3LihplNGAi</a></p>&mdash; れいんつ (@laynts) <a href="https://x.com/laynts/status/2128791434861891755?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">VRMかんたんにいじるやつ凄すぎる<br>120MBのVRC衣装着たモデルが<br>70MBまで軽くなってしかも…表情が壊れたり<br>全体的に見た目が劣化してない。<br>unityやblenderより圧倒的に楽。愛した。<br>テクスチャサイズ変更無しでもこの威力か…</p>&mdash; 出口貞夫🐺🔌名前と声にギャップのあるVtuber (@DeguchiSadao) <a href="https://x.com/DeguchiSadao/status/2128513023585448275?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<p>VRoid Studio 向けの新アイテム公開も、改変まわりの話題として流れていました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">⁺‧┈┈┈┈┈┈┈┈┈┈┈┈‧⁺<br>🦖VRoid Studioアイテム🦕<br>恐竜しっぽ＆てぶくろ公開❕️<br>⁺‧┈┈┈┈┈┈┈┈┈┈┈┈‧⁺<br><br>VRoid「着せ替え機能」は<br>フルスクラッチ衣装もインポート🆗👗<br><br>️VRoid、Unity、Blender⋯<br>広がる3D創作の世界を楽しもう🌍<br><br>▼ DLはこちら<br>￤<a href="https://t.co/v9g7O0mw1b">https://t.co/v9g7O0mw1b</a> <a href="https://t.co/VmvwfCBPsK">pic.twitter.com/VmvwfCBPsK</a></p>&mdash; VRoid Project 公式 (@vroid_pixiv) <a href="https://x.com/vroid_pixiv/status/2128791573332934984?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<h2>注目すべき個別の動き</h2>
+<p>個人・チームの開発報告や、エンジンの方向性を扱う記事など、個別の動きも多彩でした。</p>
+<p>Unity の今後の進化の方向性を解説する記事と、レンダーパイプライン移行を支援する Project Auditor の紹介。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">今後のUnityの進化の方向性を解説する記事を書きました。また、VIPへの独占インタビューも行っています<br>Unity7ではグラフィックスをURPをメインしていき、ECSを開発者に負担をかけない形で自動対応化していく方針となるようです<br>AI対応については図解で整理しています<a href="https://t.co/Iy3FEgCJt5">https://t.co/Iy3FEgCJt5</a></p>&mdash; 西川善司 (@zenjinishikawa) <a href="https://x.com/zenjinishikawa/status/2128524360789143750?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://t.co/Y8gkC95akT">https://t.co/Y8gkC95akT</a><br><br>Unity 6.7のProject Auditorに、Built-inからUniversal Render Pipelineへの移行を支援するウィザードと、CoreCLR互換性、Fast Enter Playmodeへの対応や、Unityの各バージョンへのアップグレードのサポートが入った。</p>&mdash; ゆっち〜 (Yuichiro MUKAI) (@yucchiy_) <a href="https://x.com/yucchiy_/status/2128635856735097023?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<p>現実の道路網をもとに Unity で建物を生成する都市マップや、プロシージャルな山道を滑走するゲームの開発紹介。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">都市マップはすべて現実世界をベースにレンダリング。<br>OpenStreetMapでリアルな道路網を再現し、Unityエンジンで建物を生成。<br>今後は地球上の任意の都市を自由に選択して踏み潰せるようになります。<a href="https://x.com/513573467?ref_src=twsrc%5Etfw">@513573467</a> さんが制作中のゲームとの連動も予定しています。<a href="https://x.com/hashtag/%E5%B7%A8%E5%A4%A7%E5%A8%98?src=hash&amp;ref_src=twsrc%5Etfw">#巨大娘</a> <a href="https://t.co/czfX6N74SD">pic.twitter.com/czfX6N74SD</a></p>&mdash; weeazn (@weeazns) <a href="https://x.com/weeazns/status/2128727438549270648?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Neat-Employ1455氏が、プロシージャル生成された山道をインラインスケートで高速滑走するゲームをUnityで開発中。<br><br>山道の自動生成に加え、プロシージャルアニメーションや身体のバランス調整に取り組み、リアルな重心移動と臨場感のあるダウンヒル体験を目指しています。 <a href="https://t.co/3Ct5mH2Pbu">pic.twitter.com/3Ct5mH2Pbu</a></p>&mdash; Crunio | CGメディア (@Botan_cr) <a href="https://x.com/Botan_cr/status/2128619761999426013?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<p>流体シミュレーションと変形武器のアクションゲームの制作初期を振り返る投稿、Unity 開発を含むクリエイター募集。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">流体シミュレーションの状態変化と、変形武器の探索アクションゲーム🍋<br>スタイリッシュな戦闘もお見せしよう。<br><br>先日プチバズしたので、ここらでシトロン製作初期、Unity初心者の約4年前…流体と状態変化を入れようと試行錯誤していたものもお見せしましょう。… <a href="https://t.co/cMoFdgIZYy">pic.twitter.com/cMoFdgIZYy</a></p>&mdash; 都築テトラ@シトロンワールド (@tetra_citron) <a href="https://x.com/tetra_citron/status/2128632876157604240?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">◆第2回 クリエイター・スタッフ募集◆<br><br>共に『異常を原作する仲間』を募集します。<br><br>シナリオ・イラスト、Unity開発、演出実装、商品企画など全17分野。<br>作品URLや担当経験の短い説明でご応募いただけます。<br><br>締切：2027年1月4日（月）23:59<a href="https://t.co/092KjxRiqt">https://t.co/092KjxRiqt</a> <a href="https://t.co/OUcQAwHchH">pic.twitter.com/OUcQAwHchH</a></p>&mdash; Acacia_official (@Acacia_offical_) <a href="https://x.com/Acacia_offical_/status/2128807806342140221?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<h2>バグ・不満・要望の傾向</h2>
+<p>不満の多くは、エディタの重さ・フリーズ・クラッシュでデータを失ったという体験談と、それを「Unity と喧嘩」「和解できない」と言い表す冗談まじりの投稿でした。</p>
+<ul>
+<li><strong>重さとクラッシュ</strong>：古い HDD や内蔵 GPU のみの環境でもっさりする、保存前にクラッシュして作り直しになった、という声が繰り返し見られました。</li>
+<li><strong>アニメーション周り</strong>：Animator の組み立てが性に合わない、アニメーション機能が難しいという声があり、その部分だけ AI に任せる工夫も語られています。</li>
+<li><strong>シェイプキーと移行</strong>：シェイプキーが反映されない、インポートした服が紫になる、といった改変初心者のつまずきも目立ちました。</li>
+</ul>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">unityのanimator周りの組み立て作業<br>とにかく性に合わないので　個人的に休日がこの作業に吸いこまれるの不快通り越して無だけど<br><br>cloudeにここだけいっぺんに全部同じ事してくれとか<br>俺がちまちま組み立てるより正確だぞってツール作らせると<br>爆楽　あまりにも　涙が出る</p>&mdash; かいばつ2mm (@kaibatu2mm) <a href="https://x.com/kaibatu2mm/status/2128759020727263720?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">自分の実装力のなさが悔しすぎる…！😭<br>ゲーム開発未経験から理想のRPGを作り始めたけど、頭の中にあるイメージを実現できないのが本当に悔しい。<br>2.5D表現に詳しい方、知恵を貸してくださいーー！😭<br>現在、戦闘背景を改善しています。… <a href="https://t.co/DjNyA8LT6D">pic.twitter.com/DjNyA8LT6D</a></p>&mdash; Lumenゲーム個人開発 (@LumenGameDev) <a href="https://x.com/LumenGameDev/status/2128680690573066559?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<h2>学習・チュートリアル・コミュニティ活動</h2>
+<p>学びの面では、作品レビューから得たポーズ処理の注意点や、MMD と Unity・VRoid・VRChat の違いを整理する議論が広く読まれました。</p>
+<p>ポーズ中にメニューのアニメーションまで止まってしまう問題への指摘と、MMD との比較で情報の散らばりを説明する投稿。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ゲーム開発志望者の作品をレビューしていると、ポーズボタンを押した際に、敵や弾だけでなく、メニューのアニメーションまで止まってしまう作品を見かけることがあります。市販のゲームをよく観察すると、ポーズ中でもメニューが滑らかに表示されたり、選択中の項目が点滅したりしていますよね。…</p>&mdash; いっちー|ゲームプログラマー・プロデューサー出身のSS事業責任者&amp;EM @辰巳電子工業 (@itchie_tatsumi) <a href="https://x.com/itchie_tatsumi/status/2128691611916009947?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">私もまだまだ勉強中でわかっていない部分も多いのですが、超簡単にまとめると<br>「MMDに比べて歴史が浅く、情報がまとまってないから」<br>になるかと思います。… <a href="https://t.co/ARBVSuGqc8">https://t.co/ARBVSuGqc8</a></p>&mdash; ふぇーりねる_3Dとか現実でなんか作るマン (@felineru) <a href="https://x.com/felineru/status/2128716293339828567?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<p>ツールごとの役割の違いや、フルトラッキングを Unity 経由でモーションにする方法についての補足。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">あと、Vroid（VRM）とUnityとVRChatを一緒くたにしてMMDとの違いなどを話している方もいらっしゃいますが、全部それぞれ別のツールと環境、目的です。…</p>&mdash; かんな@バーチャルJC (@kanna3939) <a href="https://x.com/kanna3939/status/2128716670424478135?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">だからそもそもVRC民にCG制作の能力を持っている人が少ない。<br>だからモーションは作れない。<br><br>フルトラをUnity経由でVMDにする方法もあるし何とでもなる。それなのに作らないのはそういうこと。<br>作る大変さも知らないから使えるのが当たり前、規約変えろ とか言う人がいる。</p>&mdash; うるりや (@Ururiya393939) <a href="https://x.com/Ururiya393939/status/2128756374129779112?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<p>網羅的な Unity 書籍の紹介や、一週間分の撮影成果をまとめた投稿、テクスチャのテスター募集など、撮影まわりの交流も活発です。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityで神になる本出てたんだ！！<a href="https://t.co/tUQuz8HGYZ">https://t.co/tUQuz8HGYZ</a><br>他の市販Unity書籍とは全く異なるテイストと網羅性で広く面白く書かれてた前作で感動したのを思い出します。<br><br>早速ポチりました。<br>読むのが楽しみ！</p>&mdash; ばこ@Unity入門の森 (@bako_XRgame) <a href="https://x.com/bako_XRgame/status/2128640208954610053?ref_src=twsrc%5Etfw">2026年12月3日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">今日もみんなお疲れ様です！<br>今週はアルエのunity撮影がんばったから、まとめて見て！！ <a href="https://t.co/vwhyMkvY2T">pic.twitter.com/vwhyMkvY2T</a></p>&mdash; にゃすい (@buicha80) <a href="https://x.com/buicha80/status/2128801234790285489?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Lapwingのメイクとアイテクスチャ作ったからテスター緩募～<br>Unityで4K透過撮影できる人リプかDMください^ᴗ ᴗ^♩ <a href="https://t.co/cvE5tT7USA">pic.twitter.com/cvE5tT7USA</a></p>&mdash; るるです (@lux2ya) <a href="https://x.com/lux2ya/status/2128778136993300733?ref_src=twsrc%5Etfw">2026年12月4日</a></blockquote>
+<h2>商用/インディー/VRChat 別の動き</h2>
+<p><strong>商用</strong>：商用では、RimWorld や Rust のエンジン変更が業界ニュースとして扱われ、Google と Unity の生成 AI をめぐる比較、クリエイター募集の告知が目立ちました。</p>
+<p><strong>インディー</strong>：インディーでは、AI 駆動の開発基盤づくりや Unity CLI の検証、アクションゲームや都市生成の制作報告が並び、実装力の壁に悔しさをにじませる声もありました。</p>
+<p><strong>VRChat</strong>：VRChat では、髪型合わせや軽量化の Tips、着せ替え・撮影ツールの公開と告知が中心で、エディタとの格闘を笑いに変える投稿が日常的に流れていました。</p>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
