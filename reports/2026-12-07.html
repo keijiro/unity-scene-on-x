@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Unity Scene on X - 2026-12-07 (月)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP",
+                 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    max-width: 760px;
+    margin: 2.5em auto;
+    padding: 0 1.2em 4em;
+    color: #111;
+    background: #fafafa;
+  }
+  h1 { font-size: 1.7em; border-bottom: 2px solid #111; padding-bottom: 0.3em; margin: 0; }
+  h2 { font-size: 1.3em; border-left: 4px solid #1da1f2; padding-left: 0.5em; margin-top: 2em; }
+  h3 { font-size: 1.1em; margin-top: 1.5em; color: #333; }
+  a { color: #1da1f2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: #eef1f3; padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.92em; }
+  .byline { color: #555; font-size: 0.85em; margin: 0.4em 0 2em; }
+</style>
+</head>
+<body>
+<h1>Unity Scene on X - 2026-12-07 (月)</h1>
+<p class="byline">Written with Grok · Supervised by Keijiro Takahashi</p>
+<h2>全体サマリー</h2>
+<p>この日は <strong>CoreCLR への移行</strong> をめぐる技術情報と、生成AIを開発フローに組み込む試みが目立った。Unite Tokyo のアーカイブ公開や、アドベントカレンダーの解説記事、週刊まとめが同じ方向を向いていて、次のメジャー版に向けた準備の空気が感じられる。</p>
+<p>VRChat まわりでは、アバターだけでなく Unity プロジェクト自体を軽くするツールや、非破壊の改変スイートのテスター募集など、改変作業を支える道具の話題が続いた。個人開発の進捗報告や、アバター撮影を楽しむ投稿もいつも通り厚い。</p>
+<h2>主なトピック・話題のクラスタ</h2>
+<h3>CoreCLR 移行と次期 Unity への準備</h3>
+<p>Mono から CoreCLR への移行について、公式のアーカイブ動画と開発者による解説記事が並んだ。<a href="https://x.com/ruccho_dev">@ruccho_dev</a> は C# の新しい言語機能をおさらいする記事を公開し、<a href="https://x.com/yucchiy_">@yucchiy_</a> の週刊まとめも新機能の紹介に厚みがある。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">＼ Unite Tokyo 2026 アーカイブ動画公開 ／<br><br>【Unity 7が来る前に：CoreCLR 移行の仕組みと実践】<br>Unity 7でMonoからCoreCLRへ切り替わるC#ランタイムの仕組みを技術的に解説。実際のプロジェクト移行で確認した手順やつまずきポイント、今から着手できる準備の全体像をお伝えします。… <a href="https://t.co/UFV8IRRCRj">pic.twitter.com/UFV8IRRCRj</a></p>&mdash; ユニティ・テクノロジーズ・ジャパン (@unity_japan) <a href="https://x.com/unity_japan/status/2129820731236290713?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">📝 Unity アドカレ 7日目の記事を書きました！<br>Unity：CoreCLR が来るので、C# 14 / .NET 10 までに増えた機能をおさらいする<br> <a href="https://t.co/lLwmIiYbxb">https://t.co/lLwmIiYbxb</a></p>&mdash; るっちょ(技術) (@ruccho_dev) <a href="https://x.com/ruccho_dev/status/2129723562202157489?ref_src=twsrc%5Etfw">2026年12月6日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">2026/12/07週のUnity Weeklyです。<a href="https://t.co/I4Rl1Yn7ph">https://t.co/I4Rl1Yn7ph</a><br><br>Unity 6.7のUpscaling FrameworkとProject Auditor、2D Physics CoreのサンプルBunny Blitz、Platform Toolkit 1.3.0、UVCSのMerge Requests、Advent Calendar 2026記事などを紹介しています。<a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/unity3d?src=hash&amp;ref_src=twsrc%5Etfw">#unity3d</a></p>&mdash; ゆっち〜 (Yuichiro MUKAI) (@yucchiy_) <a href="https://x.com/yucchiy_/status/2129756371977662477?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<p>新しい Asset Library を実際に試し、必要なアセットだけを取り込む使い方を紹介する記事も出ていた。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity の新機能 Asset Library を試した記事です。Asset Store のパッケージを丸ごと全部インポートすると重くなるので、欲しいアセット 1 個だけを参照先のメッシュやマテリアルなどの諸々と共にインポートできる機能です。便利！<a href="https://t.co/WOj8FPVTbO">https://t.co/WOj8FPVTbO</a></p>&mdash; Haruki Yano / Haruma-K (@harumak_11) <a href="https://x.com/harumak_11/status/2129791988408926399?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<h3>生成AIと Unity 開発</h3>
+<p>AIに街づくりを頼むときの指示の出し方や、Google Antigravity と Unity CLI を組み合わせる記事など、AIエージェントを Unity 作業に組み込む実践が広く共有された。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">実はOpus 5.5でUnityの街を作るのは、頼み方が９割！！<br>海外のクリエイターが「Opus 5.5とBlenderとUnityがあれば十分」と添えて公開した港町がこれ。<a href="https://t.co/ZWQ01CRkVn">pic.twitter.com/ZWQ01CRkVn</a><br>崖の上の城、木組みの家、帆船が並ぶ桟橋。作者はOpus 5.5をUnityにつなぐ手順と頼み方を、講座記事で公開してる。… <a href="https://t.co/UMmUb0hp40">https://t.co/UMmUb0hp40</a></p>&mdash; Claude Code Studio (@ClaudeCode_love) <a href="https://x.com/ClaudeCode_love/status/2129783961010524284?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Google Antigravity ＋ Unity CLI 〜スキル導入編〜 <br>by <a href="https://x.com/kerimeka?ref_src=twsrc%5Etfw">@kerimeka</a><a href="https://t.co/IKz1Yab34T">https://t.co/IKz1Yab34T</a></p>&mdash; Qiita_Unity2 (@Qiita_Unity2) <a href="https://x.com/Qiita_Unity2/status/2129701265256927534?ref_src=twsrc%5Etfw">2026年12月6日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">現在マップを大刷新中。画像は主人公が目覚める始まりの森です。<br>めっちゃくちゃ素敵なマップになりそう…！<br>こちらブラウザで動かせる試作品で、Codexで作成しています。これでOK出たらUnityに実装、という感じでやってます。<a href="https://x.com/hashtag/%E6%B5%81%E8%BB%A2%E3%81%AE%E3%82%B8%E3%82%A7%E3%83%9F%E3%83%8B?src=hash&amp;ref_src=twsrc%5Etfw">#流転のジェミニ</a><a href="https://x.com/hashtag/%E5%80%8B%E4%BA%BA%E9%96%8B%E7%99%BA?src=hash&amp;ref_src=twsrc%5Etfw">#個人開発</a><a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://t.co/2p7YPlIotW">pic.twitter.com/2p7YPlIotW</a></p>&mdash; よもがみ(kanae)@ゲーム制作 (@salmonDance_k) <a href="https://x.com/salmonDance_k/status/2129887752544243932?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<p>ローカルで動くゲーム素材生成ツールの公開も話題になった。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">VRAM 16GBでゲーム素材の制作環境が丸ごと手に入る。<br><br>「Game Asset Studio」がMITライセンスで公開。<br><br>キャラの多方向生成、歩行・攻撃アニメ、背景タイル、ドット絵、効果音、BGMまでローカル生成。…</p>&mdash; まぷて (@mapte_fireball) <a href="https://x.com/mapte_fireball/status/2129768349618024493?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<p>一方で、AIで並列に開発を進めるほど Unity のエディタやライセンスが重荷になる、人がエディタを触る頻度が減っていく、という冷静な見方も出ている。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">AIで並列開発を進めるほどにUnityが邪魔になる（ライセンスがたくさん必要、デカい、重い）ので、GodotとかHTML+JSでええやんになりがち。<br><br>HTML+JSは何といってもツールチェーンが発達しまくっててイテレーションが爆速だし、今だと表現力が凄まじく上がってて大抵のことはできる。</p>&mdash; su10@ハイパーカジュアルゲーム開発 (@su10_dev) <a href="https://x.com/su10_dev/status/2129925799201661152?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">オワコンとは思わないんだけど、新規採用する価値がどんどん目減りしてる。UEでもBlenderでもそうなんだけど、Unity Editorを人が操作する頻度が減れば減るほど、Unityでなければならない価値がガンガン削られてく。… <a href="https://t.co/e8uZDMPwQm">https://t.co/e8uZDMPwQm</a></p>&mdash; kogu (@koguGameDev) <a href="https://x.com/koguGameDev/status/2129763893388181682?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<h3>VRChat 改変を支えるツール</h3>
+<p><a href="https://x.com/galerazer">@galerazer</a> は Unity プロジェクトそのものを軽くするツールの販売と、影表現のギミックの制作中報告を投稿。<a href="https://x.com/ll_ff_o">@ll_ff_o</a> は元データを書き換えない改変スイートのテスターを募集していた。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">vrchatユーザー向けUnity軽量化ツール【fuwaedit】を販売開始しました！<br>アバター軽量化をした次はunity軽量化しませんか？<br><br>BOOTH：<a href="https://t.co/nJgBQWQGKC">https://t.co/nJgBQWQGKC</a><br><br>fuwaedit（ふわエディット）は、アバター改変の作業で重くなりがちな Unity エディタそのものを軽くする、VRChatユーザー向けのツールです。…</p>&mdash; しょうじょ🐶🥗 (@galerazer) <a href="https://x.com/galerazer/status/2129607133939507601?ref_src=twsrc%5Etfw">2026年12月6日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">wip<br>Avatar軽量化・unity軽量化した次はアバターの質感を上げてみませんか？<br>vrchatAvatar向けの新しい影ギミック【ATERIAL】を制作中です。<br>liltoon・poiyomi・lil＆poi混合でも使用でき軽量です。<br>プレビューウィンドウで質感を確認しながら細かくお好みに調整できます。… <a href="https://t.co/Pe4oIUBibQ">pic.twitter.com/Pe4oIUBibQ</a></p>&mdash; しょうじょ🐶🥗 (@galerazer) <a href="https://x.com/galerazer/status/2129880218764751231?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【ツールテスターの募集】<br>元データを一切書き換えない、完全非破壊のVRChatアバター改変スイート『AVENIX STUDIO』のテスターを募集します！🎨✨<br><br>✅ クリックだけで直感的な色替え・カラバリ作成<br>✅ 非破壊での軽量化・Exメニュー編集<br>✅ 衣装合わせから表情・撮影まで全15種の拡張機能… <a href="https://t.co/Qglkw6mPR0">pic.twitter.com/Qglkw6mPR0</a></p>&mdash; なの (@ll_ff_o) <a href="https://x.com/ll_ff_o/status/2129846231921053733?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<p>エフェクト開発向けに、メッシュの複雑さや負荷を解析するツールを作っている例もある。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">VRChatのエフェクト開発用に、Unityのメッシュ複雑度と負荷の解析ツールを制作中。エフェクトは見た目だけでなく最適化も重要で、プレイヤーの環境で動くかも考えず闇雲に盛るべきではないと思います。<a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/Warudo?src=hash&amp;ref_src=twsrc%5Etfw">#Warudo</a> <a href="https://x.com/hashtag/VFX?src=hash&amp;ref_src=twsrc%5Etfw">#VFX</a> <a href="https://t.co/0GJhAQBfjJ">pic.twitter.com/0GJhAQBfjJ</a></p>&mdash; 謙巽很努力 (@AE1686656626) <a href="https://x.com/AE1686656626/status/2129626873911214251?ref_src=twsrc%5Etfw">2026年12月6日</a></blockquote>
+<p>葉の形や色を集めてアクセサリーに仕立てるワールドの公開もあった。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">🍀 VRChatワールド「Atelier Clover」公開しました！<br><br>葉の枚数も、色も、大きさも、形もさまざま。お気に入りを見つけて、アクセサリーや雑貨に仕立ててみませんか？<br><br>unityに身に着けられます！<br>お友達やお砂糖さんとおそろいにもどうぞ<br><br>すべて無料です！<a href="https://x.com/hashtag/VRC?src=hash&amp;ref_src=twsrc%5Etfw">#VRC</a> <a href="https://x.com/hashtag/VRChat_World%E7%B4%B9%E4%BB%8B?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat_World紹介</a> <a href="https://x.com/hashtag/Atelier_Clover?src=hash&amp;ref_src=twsrc%5Etfw">#Atelier_Clover</a> <a href="https://t.co/rOVIBX7X2B">pic.twitter.com/rOVIBX7X2B</a></p>&mdash; たきゅ / sio (@taque_0409) <a href="https://x.com/taque_0409/status/2129890304241398240?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<h2>注目すべき個別の動き</h2>
+<p>個人開発の現場からは、リリースや実機確認、表現の作り込みの報告が届いた。</p>
+<p>鉄道系の作品で Android 版がリリースされ、画面の端に UI を寄せるなど操作性への配慮が語られた。折りたたみスマホでの画面切り替えを検証している開発者もいる。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Android版リリースしました！<br>UI等はなるべく画面端に寄せて、操作の邪魔にならないように最大限配慮しました。<br><br>最適化頑張りましたが、unityの限界と開発初期の頃はスマホ対応考えてなかったので必要スペックが結構高くなってしまい、RAM8GBのミドルハイエンドスマホ以上での動作となります。… <a href="https://t.co/J2kXCaj6Uk">https://t.co/J2kXCaj6Uk</a> <a href="https://t.co/XYi0lOBw49">pic.twitter.com/XYi0lOBw49</a></p>&mdash; わたゆき@青葉鉄道 (@watayuki_334BM) <a href="https://x.com/watayuki_334BM/status/2129779375591821366?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">折りたたみスマホ実機で動作確認中<br>開いた状態の大画面で遊べるのは確認できました<br>プレイ中の「閉じる⇔開く」の画面切り替え対応は必須なのかな<a href="https://x.com/hashtag/Pixel11ProFold?src=hash&amp;ref_src=twsrc%5Etfw">#Pixel11ProFold</a> <a href="https://x.com/hashtag/%E3%83%94%E3%82%AF%E3%82%BB%E3%83%AB%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AB%E3%83%8911?src=hash&amp;ref_src=twsrc%5Etfw">#ピクセルフォールド11</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://x.com/hashtag/%E5%80%8B%E4%BA%BA%E9%96%8B%E7%99%BA?src=hash&amp;ref_src=twsrc%5Etfw">#個人開発</a> <a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E9%96%8B%E7%99%BA?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム開発</a> <a href="https://t.co/gWxCSaPGoC">pic.twitter.com/gWxCSaPGoC</a></p>&mdash; SUGIKAMI@KUMAGAMES (@sugikami1982) <a href="https://x.com/sugikami1982/status/2129594031353352682?ref_src=twsrc%5Etfw">2026年12月6日</a></blockquote>
+<p>LED 映像を擬似的な GI のように反映する URP 向けサンプルなど、描画まわりの公開物も目立った。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">LEDの映像がリアルタイムにGIぽく動くサンプルを Unity URP 向けに公開しました！<a href="https://t.co/Qo9CLYfxAI">https://t.co/Qo9CLYfxAI</a><br>・映像 → タイル平均色<br>・焼いた重み × タイル色 → L1 球面調和のボリューム<br>・パネルごとのシャドウマップで遮蔽<br>・フォグ… <a href="https://t.co/9rzwhukf6F">https://t.co/9rzwhukf6F</a></p>&mdash; Yothuba(よつば) (@Yothuba_3) <a href="https://x.com/Yothuba_3/status/2129638249841017140?ref_src=twsrc%5Etfw">2026年12月6日</a></blockquote>
+<p>宇宙戦艦ヤマトを題材にした特別企画の公開も、多くの反応を集めていた。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">特別企画『既知との邂逅』を公開しました。 <br>ボイジャー君がついに1光日を超えたのでね(遅い)...<a href="https://x.com/hashtag/%E3%83%A4%E3%83%9E%E3%83%88Unity?src=hash&amp;ref_src=twsrc%5Etfw">#ヤマトUnity</a> <a href="https://x.com/hashtag/%E5%AE%87%E5%AE%99%E6%88%A6%E8%89%A6%E3%83%A4%E3%83%9E%E3%83%88?src=hash&amp;ref_src=twsrc%5Etfw">#宇宙戦艦ヤマト</a><br>（YouTube）👇 <a href="https://t.co/Lk528QbJuH">pic.twitter.com/Lk528QbJuH</a></p>&mdash; eightman (@eightman999) <a href="https://x.com/eightman999/status/2129819473700163952?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<p>ほかにも、各地の個人開発者がそれぞれの作品の進捗を共有していた。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ルートAでは、出番がなかったレーザー発射中型機の調整を行っています。参照UVテクスチャーが変わったせいで、機体の色目が変わってしまいましたが、これはこれでアリかなと😄<a href="https://x.com/hashtag/spolous2?src=hash&amp;ref_src=twsrc%5Etfw">#spolous2</a> <a href="https://x.com/hashtag/%E3%82%B9%E3%83%9D%E3%83%A9%E3%82%A6%E3%82%B92?src=hash&amp;ref_src=twsrc%5Etfw">#スポラウス2</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/shmup?src=hash&amp;ref_src=twsrc%5Etfw">#shmup</a> <a href="https://t.co/UMhCLptuDn">pic.twitter.com/UMhCLptuDn</a></p>&mdash; すっぽん (@Suppon2014) <a href="https://x.com/Suppon2014/status/2129882216763453758?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <br>何とか壁ジャンプ実装出来ないかなぁって思って色々と試してたら、想像以上に形が出来ちゃってビックリ。<br>これに見合うステージや敵を作らなきゃいけないという課題点は出るが、それはそれで面白くなりそう。サイバーパンク感出すのも良いかなって <a href="https://t.co/op1tt4heNb">pic.twitter.com/op1tt4heNb</a></p>&mdash; くげお@C109水 東7 Q42-b (@kugen) <a href="https://x.com/kugen/status/2129597850896207978?ref_src=twsrc%5Etfw">2026年12月6日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">個人ゲーム開発進捗<br>時間の変化を作りました！<br><br>フィールドのモデルは山口の東後畑棚田です<a href="https://x.com/hashtag/blender?src=hash&amp;ref_src=twsrc%5Etfw">#blender</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/gamedev?src=hash&amp;ref_src=twsrc%5Etfw">#gamedev</a> <a href="https://x.com/hashtag/%E5%80%8B%E4%BA%BA%E9%96%8B%E7%99%BA?src=hash&amp;ref_src=twsrc%5Etfw">#個人開発</a>　<a href="https://x.com/hashtag/%E8%AA%89%E3%82%8C%E3%81%AF%E6%B5%9C%E3%81%A7%E6%AD%BB%E3%81%AB%E3%81%BE%E3%81%97%E3%81%9F?src=hash&amp;ref_src=twsrc%5Etfw">#誉れは浜で死にました</a> <a href="https://t.co/rAL5Uitm2i">pic.twitter.com/rAL5Uitm2i</a></p>&mdash; ゴトウシュウヘイ (@gf_t97) <a href="https://x.com/gf_t97/status/2129799269121184188?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/%E3%81%82%E3%82%93%E3%81%9A%E3%81%A8Unity?src=hash&amp;ref_src=twsrc%5Etfw">#あんずとUnity</a><br>ワールドマップ画面やら戦闘画面やら、いろいろ仮置きだけどかなり整ってきた！<br>今週末は進捗めちゃ出てgood！<a href="https://x.com/hashtag/IndieDev?src=hash&amp;ref_src=twsrc%5Etfw">#IndieDev</a> <a href="https://x.com/hashtag/GameDev?src=hash&amp;ref_src=twsrc%5Etfw">#GameDev</a> <a href="https://t.co/iHI4xUyPKi">pic.twitter.com/iHI4xUyPKi</a></p>&mdash; AnzuTekno (@AnzuTekno) <a href="https://x.com/AnzuTekno/status/2129678365091303488?ref_src=twsrc%5Etfw">2026年12月6日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">( ノﾟДﾟ)おそようございます( ノﾟДﾟ)<br>【東方恋華録：開発ログ】<br>★★★東方恋華録イベント実装★★★<br>「ファインダーの、こちら側」実装完了！！<br>①テスト前の神頼みパートではゲストキャラクター登場<br>参拝のお礼にちょっとした贈り物があります！！<br>②射命丸文と試験対策とテスト… <a href="https://t.co/Eyb0wtTT3H">pic.twitter.com/Eyb0wtTT3H</a></p>&mdash; 2ams_Artworks (@2amsArtworks) <a href="https://x.com/2amsArtworks/status/2129759892860993685?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<h2>バグ・不満・要望の傾向</h2>
+<p>大きな不具合の話題は少なく、日常的なつまずきが中心だった。</p>
+<ul>
+<li><strong>データ消失</strong>：プロジェクトのデータが飛んで作り直した、という報告がいくつか見られた。作り直してかえって良くなったという前向きな声もある。</li>
+<li><strong>重さ・ライセンス</strong>：AI主導の開発ではエディタの重さやライセンスの数が負担になる、という指摘があった。</li>
+<li><strong>VR作業の姿勢</strong>：VR を被ったまま Unity を操作する方法に悩む声が続いている。</li>
+</ul>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityデータ全部飛んだから作り直したんだけど…<br>あれ、この子、消える前よりかわいくない？💞<br><br>さらにちょっと調整したので、お披露目し直し🖤<br><br>あ、おはこんっ！🦊✨<a href="https://x.com/hashtag/Milltina3D?src=hash&amp;ref_src=twsrc%5Etfw">#Milltina3D</a> <a href="https://t.co/uuCfOiTqNL">pic.twitter.com/uuCfOiTqNL</a></p>&mdash; 駄狐 こん (@psk_esk) <a href="https://x.com/psk_esk/status/2129693477843952043?ref_src=twsrc%5Etfw">2026年12月6日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">VR被りながらUnityやってる人どうやって作業してるんだって長年思ってたんですけど、もしかして単純にPCの前に座って裏画面でUnity見ながら手元のマウスで作業してるだけなんすか<br><br>なんで気づかなかったんすか自分</p>&mdash; 🟩みどりら (@midori_Liner) <a href="https://x.com/midori_Liner/status/2129814112570065001?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<h2>学習・チュートリアル・コミュニティ活動</h2>
+<p>Qiita やアドベントカレンダーの記事が継続して流れ、学び直しを宣言する投稿もあった。</p>
+<p>広告運用によるユーザー獲得のノウハウをまとめた電子書籍が Unity から無料公開されたという紹介もあった。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ユーザー獲得のための広告運用ノウハウをまとめた電子書籍をUnityが無料公開<a href="https://t.co/7USIWijgXk">https://t.co/7USIWijgXk</a><br><br>ゲームの収益モデルや目的に応じた広告の選び方、予算の決め方、運用開始後の改善方針などを60ページ以上にわたって説明 <a href="https://t.co/mClhNCgRGR">pic.twitter.com/mClhNCgRGR</a></p>&mdash; ゲームメーカーズ (@GameMakersJP) <a href="https://x.com/GameMakersJP/status/2129916333425054114?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<p>Unity を猛勉強中という報告や、アバター撮影を楽しむ投稿も多い。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">最近Ci-enの更新ができていなくてごめんなさい<br>いまUnityを猛勉強しているんです</p>&mdash; ぬこそふと🔞同棲SLG制作中！ (@nukosoft_168) <a href="https://x.com/nukosoft_168/status/2129852253158985916?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">お顔が好きすぎてunityで永遠に写真を生産している。<br>AvaPoでお手軽に写真が撮れるというのもある。<a href="https://x.com/hashtag/%E8%A0%B1%E6%83%91%E3%81%AE%E3%83%9F%E3%83%80%E3%83%AA%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw">#蠱惑のミダリス</a> <a href="https://t.co/8War05RAPa">https://t.co/8War05RAPa</a> <a href="https://t.co/nok0jn68r1">pic.twitter.com/nok0jn68r1</a></p>&mdash; このかぜ (@moromoro352215) <a href="https://x.com/moromoro352215/status/2129908791835799910?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">←自分でQuest単機から撮影した写真<br>→PCから撮影して貰った写真<br><br>裾の広がり方が全然違う！？なんてこったい…出来れば身体のラインにフィットした感じにしたいんだけどなぜこうなるのか…やはり自力で合わせるのは難しいのかな。<br>またUnityとガチバトルせねば。ましろちゃんに晴れ着も着せてあげたい <a href="https://t.co/WmmHLHrAAo">pic.twitter.com/WmmHLHrAAo</a></p>&mdash; アオ (@aovrc_quest) <a href="https://x.com/aovrc_quest/status/2129734814727282922?ref_src=twsrc%5Etfw">2026年12月7日</a></blockquote>
+<h2>商用/インディー/VRChat 別の動き</h2>
+<p><strong>商用</strong>：Unity からの公式発信は、Unite Tokyo のアーカイブ動画と、広告運用ノウハウの電子書籍が中心だった。次のメジャー版に向けた移行情報が、商用の開発現場でも注目されている。</p>
+<p><strong>インディー</strong>：個人開発では、シューティングの機体調整、壁ジャンプの実装、時間変化の表現、ゲーム内イベントの実装など、着実な進捗報告が並んだ。</p>
+<p><strong>VRChat</strong>：VRChat では、ワールド公開や改変支援ツールの話題が中心。プロジェクトを軽くする、データを壊さないといった作業効率の道具に関心が集まっている。</p>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
