@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Unity Scene on X - 2026-12-13 (日)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP",
+                 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    max-width: 760px;
+    margin: 2.5em auto;
+    padding: 0 1.2em 4em;
+    color: #111;
+    background: #fafafa;
+  }
+  h1 { font-size: 1.7em; border-bottom: 2px solid #111; padding-bottom: 0.3em; margin: 0; }
+  h2 { font-size: 1.3em; border-left: 4px solid #1da1f2; padding-left: 0.5em; margin-top: 2em; }
+  h3 { font-size: 1.1em; margin-top: 1.5em; color: #333; }
+  a { color: #1da1f2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: #eef1f3; padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.92em; }
+  .byline { color: #555; font-size: 0.85em; margin: 0.4em 0 2em; }
+</style>
+</head>
+<body>
+<h1>Unity Scene on X - 2026-12-13 (日)</h1>
+<p class="byline">Written with Grok · Supervised by Keijiro Takahashi</p>
+<h2>全体サマリー</h2>
+<p>この日の日本語圏で最も大きな流れは、VRChat の AI ラベルをめぐる議論が Unity に波及したことでした。「Unity を使っている時点で AI 判定になるのか」という問いがクリエイターの間で広がり、ツール側の AI 利用をどう扱うかが話題の中心になりました。</p>
+<p>一方で、新しい AI モデル Astra に Unity を操作させてシーンや VR 機能を一気に組ませる実験報告も目立ちました。VRChat 向けのアバター改変ツールの公開、個人ゲーム開発の進捗、エディタのクラッシュ報告といったいつもの話題も厚く、Unity の次期メジャー版へつながる長期サポート版の公開ニュースも共有されていました。</p>
+<h2>主なトピック・話題のクラスタ</h2>
+<h3>VRChat の AI ラベル騒動と Unity</h3>
+<p>VRChat の AI タグの運用をめぐり、Unity や lilToon を使うだけで AI 扱いになるのではという懸念が噴き出しました。<a href="https://x.com/shinozaki_subto">@shinozaki_subto</a> の強い反発、<a href="https://x.com/pichikyo">@pichikyo</a> の「言葉通りに読めば Unity を使っている時点で AI」という指摘など、基準の曖昧さを問う声が続きました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">VRChatのAIタグ、Unity使った時点でAI判定されるのヤバすぎだろ。どんだけ過激な反AIに味方してんだVRChat運営は。</p>&mdash; サブアカウント@更新の篠崎 (@shinozaki_subto) <a href="https://x.com/shinozaki_subto/status/2131879800788988135?ref_src=twsrc%5Etfw">2026年12月12日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">公式の詳細なガイドラインや確固たる前提条件がない以上、主観で決めるしかないので、言葉通りに読み取って「Unity使ってるからAI」「liltoon使ってるからAI」「購入アセットの保証ができないからAI」… <a href="https://t.co/5MKK4jlnWR">https://t.co/5MKK4jlnWR</a></p>&mdash; ぴちきょ🥽 往来：XR/VRChat/AI (@pichikyo) <a href="https://x.com/pichikyo/status/2131966062929625151?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<p><a href="https://x.com/NUNUPI_VRC">@NUNUPI_VRC</a> は最新の Unity や Blender 自体に AI が入っていると冷静に受け止め、<a href="https://x.com/cucumberworks">@cucumberworks</a> は自作ワールドの制作ツールと AI 利用の関係を丁寧に説明しました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">AI狩りに関しては、現在のルールであれば9割型AI使用判定になるので特に気にしていない。<br><br>というか、UnityやBlenderだって最新バージョンならAI使って開発してるだろうし、アクセスする電子端末そのものの設計にAIを使っているだろうから、完全なNo AI環境を構築しようとすると<br><br>・HTC VIVE CE…</p>&mdash; NUNUPI@VRCのPC屋さんNuNuPC/株式会社NuNuAI代表取締役 (@NUNUPI_VRC) <a href="https://x.com/NUNUPI_VRC/status/2131933402979066128?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">このワールドは、Blender、Unity、Photoshopのほか、いくつかのツールを使って制作しました。これらのツールのコードにAIが使われているかどうかは、私には確認できません。<br><br>アセットはCC0のもの、またはPoly Haven、BOOTH、Fabなどで個人用または商用ライセンスを購入したものです。FabはEpic… <a href="https://t.co/2LSsWsY9um">https://t.co/2LSsWsY9um</a></p>&mdash; 𝚌𝚞𝚌𝚞𝚖𝚋𝚎𝚛𝚠𝚘𝚛𝚔𝚜 キュウリ爆弾 (@cucumberworks) <a href="https://x.com/cucumberworks/status/2131786265326682557?ref_src=twsrc%5Etfw">2026年12月12日</a></blockquote>
+<p>その一方で、<a href="https://x.com/Yak_HyperTYTY">@Yak_HyperTYTY</a> は Unity と Blender を MCP でつなぐ活用事例をあえて紹介しています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">VRChatでAIの話題がホットだから<br>AI活用事例をネタとして一つ<br><br>まずはUnityとBlenderをMCPで繋いで<br>人間の稼働領域までぐるぐる足を動かすアニメーションを組んでもらう…</p>&mdash; やく / はいぱーつよつよ (@Yak_HyperTYTY) <a href="https://x.com/Yak_HyperTYTY/status/2131972760809144685?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<h3>AI に Unity を操作させる実験</h3>
+<p>新モデル Astra に Unity を触らせる報告が相次ぎました。何もないシーンから VR カメラや移動、メニューまでを短時間で組ませた例や、Unity CLI の Generator にアセット生成を任せたテストが共有されています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">今度はGPT-6.3 Astraでunity使ってVR制作です。<br>まっさらなシーンから1時間でVRカメラ実装、移動（スティック移動＋グリップムーブ）、メニューボード＋ボタン実装と4年前の自分が半年掛かった労力が1時間･･･<br>特にメニューはVRカメラに向き追従するの苦労したのにアッサリ実装。熱くなってきました <a href="https://t.co/FfrRrNo3U0">pic.twitter.com/FfrRrNo3U0</a></p>&mdash; カピバラVR＠unityゲーム制作 (@haribote0073) <a href="https://x.com/haribote0073/status/2131778793962721782?ref_src=twsrc%5Etfw">2026年12月12日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">以前と同じプロンプトで GPT-6.3 Astra のテスト。アセット生成は Unity CLI の Generator が担当。<br><br>6.3 Astra… <a href="https://t.co/alMp4Dw1Ku">pic.twitter.com/alMp4Dw1Ku</a></p>&mdash; Keijiro Takahashi (@_kzr) <a href="https://x.com/_kzr/status/2132026125111230725?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<p><a href="https://x.com/yugen_matuni">@yugen_matuni</a> は AI が自前のゲームエンジン環境まで作ってしまう様子を紹介し、Unity や UE との互換性を保ちながら C++ で世界を作る挑戦を続けています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">なんかもう勝手にゲームエンジン環境つくって命名までしてておもろい。<br><br>VFXでのUnity＋Houdiniに互換性もあり、別になくても流体計算とか動くものが出来上がっている。<br><br>なんかあらゆるエンジンのカンブリア爆発起きてそう。 <a href="https://t.co/fp3VPmfuTz">https://t.co/fp3VPmfuTz</a> <a href="https://t.co/vM0dv7484z">pic.twitter.com/vM0dv7484z</a></p>&mdash; まつにぃ (@yugen_matuni) <a href="https://x.com/yugen_matuni/status/2132005909568401667?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ということでUnityやUEでも動く互換性を担保しながら、爆速でC++で思い通りの世界を作るっていうのを無限チャレンジしている。<br><br>コードのみで1hでもうこれなので、ほええって感嘆が止まらない。 <a href="https://t.co/S7K84J6q8S">https://t.co/S7K84J6q8S</a> <a href="https://t.co/bnFnOHDumB">pic.twitter.com/bnFnOHDumB</a></p>&mdash; まつにぃ (@yugen_matuni) <a href="https://x.com/yugen_matuni/status/2131970387772838079?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<p><a href="https://x.com/itchie_tatsumi">@itchie_tatsumi</a> は、生成AIで動くものはすぐ作れても、その後の改良や保守にこそ手間がかかると指摘しています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ゲームエンジンの開発では、最初に動くものを作ること以上に、その後の改良や保守に多くの工数がかかります。生成AIを活用すれば、描画や入力、サウンドなどの基本機能を備えたタイトル専用エンジンも、短期間で試作できるようになってきました。…</p>&mdash; いっちー|ゲームプログラマー・プロデューサー出身のSS事業責任者&amp;EM @辰巳電子工業 (@itchie_tatsumi) <a href="https://x.com/itchie_tatsumi/status/2131924567207620720?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<h3>アバター改変ツールの公開ラッシュ</h3>
+<p>VRChat 向けの Unity 拡張が次々と公開されました。小物をメッシュに沿わせて変形する Surface Fitter、メイクを非対応アバターの顔に合わせる <a href="https://x.com/Cigarless_VR">@Cigarless_VR</a> の ATAA、髪色のマテリアル切り替えを楽にする <a href="https://x.com/hrktvl">@hrktvl</a> の Material Switcher などです。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">小物などを髪や体のメッシュに合わせて自動で変形してくれるUnity拡張ツール「Surface Fitter」を公開しました！！<br><br>ヘアピンが髪から浮いたり、絆創膏が頬にめり込んだり……そんな改変のお悩みを解消できるかも！！<br><br>▶<a href="https://t.co/0AqsLEZOt3">https://t.co/0AqsLEZOt3</a><a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/booth_pm?src=hash&amp;ref_src=twsrc%5Etfw">#booth_pm</a> <a href="https://t.co/6ESF5zp5aZ">pic.twitter.com/6ESF5zp5aZ</a></p>&mdash; かきぴー (@kakipi_117) <a href="https://x.com/kakipi_117/status/2132090662195769586?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">「このメイク、別の子にも使えたらいいのに…」<br><br>メイクを非対応アバターの顔に合わせて自動で調整するUnityツール、『ATAA（Avatar Texture Auto Adjuster）』を本日よりBOOTHにて販売開始いたしました🎉…</p>&mdash; Cigarless (@Cigarless_VR) <a href="https://x.com/Cigarless_VR/status/2132039007706268125?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">『Material Switcher』<br>Unityで髪色を変更するとき、マテリアルを一つずつ入れ替えるのが面倒だったので、便利なツールを作りました！<br>・矢印ボタンでマテリアルを切り替え<br>・Sceneビューを見ながら色を比較<br>・前髪や横髪など、一部分だけの変更も可能<br><br>❤️と♻️お願いします🫶<br><br>VCC /… <a href="https://t.co/pwz8TMYfyD">pic.twitter.com/pwz8TMYfyD</a></p>&mdash; はること (@hrktvl) <a href="https://x.com/hrktvl/status/2131871153925103667?ref_src=twsrc%5Etfw">2026年12月12日</a></blockquote>
+<p>ギミック系では <a href="https://x.com/aramaa_vr">@aramaa_vr</a> の抱っこギミックのワールド版先行配布、<a href="https://x.com/eukkbi_soft">@eukkbi_soft</a> の別アバターに乗りうつるギミック、<a href="https://x.com/vrctokage">@vrctokage</a> のケーブル生成ツールの更新が目を引きました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">🎁【無料先行配布】だこちてギミック【ワールド版】<br><br>BOOTHでの正式公開に先駆けてギフト配布します！<br><br>あなたのワールドで抱っこや投げ合いを楽しもう💕<br>アバター改変不要！Unityでかんたん導入✨<br><br>▼先行配布はこちら（Discord）<a href="https://t.co/7UO2rXUuhQ">https://t.co/7UO2rXUuhQ</a><a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/booth_pm?src=hash&amp;ref_src=twsrc%5Etfw">#booth_pm</a> <a href="https://t.co/EjdVlWDZEk">pic.twitter.com/EjdVlWDZEk</a></p>&mdash; あらまあ＠だこちて (@aramaa_vr) <a href="https://x.com/aramaa_vr/status/2132061461006709099?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">VRChatの中で、別のアバターに乗りうつれるギミックを作りました👻<br><br>「エピックソウルトランスレーター」<br>BOOTHで公開中です！<a href="https://t.co/raUFKwpQEQ">https://t.co/raUFKwpQEQ</a><br>🎁 10名様へのプレゼント企画もあります<br><br>メニューを押すと、魂がするっと抜けて、<br>目の前にもう1体のアバターが出てきます。… <a href="https://t.co/rXxoU4sOCH">pic.twitter.com/rXxoU4sOCH</a></p>&mdash; うっくび (@eukkbi_soft) <a href="https://x.com/eukkbi_soft/status/2132121097185149134?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【アップデート】<br>ケーブル生成ツールを1.1.0に更新しました✨<br><br>・床や壁にテープで這わせられます！<br>・束ねることもできます！<br>・端子が26種類に増えました！<br>・色とかカールコードも選べます！<br>・自分の機材にも挿せます！<br>・無料です！<a href="https://t.co/Lgl2scPKIS">https://t.co/Lgl2scPKIS</a><a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://x.com/hashtag/VRChat%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89?src=hash&amp;ref_src=twsrc%5Etfw">#VRChatワールド</a> <a href="https://t.co/MOohs9Zkb2">pic.twitter.com/MOohs9Zkb2</a></p>&mdash; とかげ／Tokage (@vrctokage) <a href="https://x.com/vrctokage/status/2132004707627667844?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<h2>注目すべき個別の動き</h2>
+<p>個人開発の現場からは、作り込みの手応えを伝える投稿が並びました。</p>
+<p><a href="https://x.com/lanlanlife">@lanlanlife</a> は槍の突きと斬撃を生かしたアクションのリメイクを Unity で進めています。<a href="https://x.com/TogTaka">@TogTaka</a> は全て破壊できる空港を制作中です。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">おはよ～！<br>サイバーなスピア、驟雨！槍ならではの突きと斬撃でのパーティクルや回転動作させて弾を防ぐことも！チャージ必殺技ももちろんありますよ～！リメイクでUnity上での色変えにも対応してます！<a href="https://x.com/hashtag/StellaQuartz?src=hash&amp;ref_src=twsrc%5Etfw">#StellaQuartz</a><a href="https://x.com/hashtag/PR?src=hash&amp;ref_src=twsrc%5Etfw">#PR</a> <a href="https://t.co/x04I7wWxxJ">https://t.co/x04I7wWxxJ</a> <a href="https://t.co/8KIriaCfqH">pic.twitter.com/8KIriaCfqH</a></p>&mdash; Ceeper (@lanlanlife) <a href="https://x.com/lanlanlife/status/2131886826767995258?ref_src=twsrc%5Etfw">2026年12月12日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/Steam?src=hash&amp;ref_src=twsrc%5Etfw">#Steam</a> <a href="https://x.com/hashtag/Blender?src=hash&amp;ref_src=twsrc%5Etfw">#Blender</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/indiegame?src=hash&amp;ref_src=twsrc%5Etfw">#indiegame</a> <a href="https://x.com/hashtag/%E3%83%A1%E3%82%AB%E3%83%90%E3%83%AC?src=hash&amp;ref_src=twsrc%5Etfw">#メカバレ</a><br>うぇぇい！<br>今日は千歳空港（脳内）を作ってるぞ☆<br>もちろん全て破壊できます。<br>調整中ちゃんのアレを使えば一撃で薙ぎ払うことができるんだけど、ここはぜひ、機銃掃射で行ってほしい！ <a href="https://t.co/iVQnKGwZ6y">pic.twitter.com/iVQnKGwZ6y</a></p>&mdash; 峠タカノリ (@TogTaka) <a href="https://x.com/TogTaka/status/2131971123491504276?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<p><a href="https://x.com/sanetomo_works">@sanetomo_works</a> は UI と内観モデルの発射管を連動させ、<a href="https://x.com/jmapexlab">@jmapexlab</a> はピクセルアートのシューティングに新しいビームライフルを追加しました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">UIの発射管と内観モデルの発射管を連動。ゲーム用に現実よりかなり早い装填になるから、UIでは気にならなくても内観モデルだと不自然よね。<br>装填訓練を見届けたら、施錠区画までマスターキーを使ってでも点検して巡る仕事熱心な艦長です。<a href="https://x.com/hashtag/%E9%AD%9A%E9%9B%B7%E6%88%A6%E7%94%A8%E6%84%8F?src=hash&amp;ref_src=twsrc%5Etfw">#魚雷戦用意</a> <a href="https://x.com/hashtag/BattleStationsTorpedo?src=hash&amp;ref_src=twsrc%5Etfw">#BattleStationsTorpedo</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://t.co/o0dRnHY0kf">pic.twitter.com/o0dRnHY0kf</a></p>&mdash; SanetomoWorks (@sanetomo_works) <a href="https://x.com/sanetomo_works/status/2131975947821961460?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">新たにビームライフルを作成✨<br><br>撃つ時の隙はかなり大きいですが<br>かなりの威力があります😆<a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://x.com/hashtag/gamedev?src=hash&amp;ref_src=twsrc%5Etfw">#gamedev</a> <a href="https://x.com/hashtag/Pixel?src=hash&amp;ref_src=twsrc%5Etfw">#Pixel</a> <a href="https://t.co/IGXzd5RXvJ">pic.twitter.com/IGXzd5RXvJ</a></p>&mdash; PixelGorilla@個人ゲーム開発 (@jmapexlab) <a href="https://x.com/jmapexlab/status/2131893107776176561?ref_src=twsrc%5Etfw">2026年12月12日</a></blockquote>
+<p><a href="https://x.com/ababupdownba">@ababupdownba</a> は自作エンジンで大量オブジェクトのデモを公開し、Unity や Godot との比較を呼びかけています。<a href="https://x.com/sign_tyche">@sign_tyche</a> は自作プロジェクトの Unity 移行について記事を書きました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">自作ゲームエンジンで、3,0000オブジェクトのデモを作りました！<br>自分のスマホやPCでfpsいくつでるか教えてね！<br><br>PC版では、Unity, Godotのパフォーマンスを大きく超えました！国産の誇れるゲームエンジンを目指していきます！応援、GitHub starよろしくお願いします！<a href="https://t.co/IKT9JETnxs">https://t.co/IKT9JETnxs</a> <a href="https://t.co/G3T6luguop">pic.twitter.com/G3T6luguop</a></p>&mdash; ABAB↑↓BA (@ababupdownba) <a href="https://x.com/ababupdownba/status/2132056930927657397?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/ShemHa?src=hash&amp;ref_src=twsrc%5Etfw">#ShemHa</a> <a href="https://x.com/hashtag/ShemHa_ToC?src=hash&amp;ref_src=twsrc%5Etfw">#ShemHa_ToC</a><br>ShemHaMephorashのunity移行について簡単に記事を書きました<br>今後とも好き勝手に長く創作を続けていけますよ<br>うに<a href="https://t.co/kTgJChdmgI">https://t.co/kTgJChdmgI</a></p>&mdash; SignTyche (@sign_tyche) <a href="https://x.com/sign_tyche/status/2132046209938551205?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<p><a href="https://x.com/wahumaru">@wahumaru</a> は VRChat で改変したアバターを Somnium Space へ持ち込む手順を英訳付きで公開しました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">VRChatで改変したアバターをSomnium Spaceに持ってくる方法‼️<br>※英訳あり<br>移植に20分、揺れものに＋20分くらいです。<br><br>「VRChat側でUnityPackageにエクスポート→Somnium側でインポート」<br>1週間泣きながらUnityと戦った結果がコレ…😇<a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/%E3%82%BD%E3%83%A0%E3%82%B9%E3%83%9A?src=hash&amp;ref_src=twsrc%5Etfw">#ソムスペ</a> <a href="https://x.com/hashtag/SomniumSpace?src=hash&amp;ref_src=twsrc%5Etfw">#SomniumSpace</a><a href="https://t.co/2g1KdTZRN3">https://t.co/2g1KdTZRN3</a></p>&mdash; わふまる｜のらメイド (@wahumaru) <a href="https://x.com/wahumaru/status/2131982221825478856?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<p><a href="https://x.com/monaneru_Player">@monaneru_Player</a> は走り屋向けのワールドを公開しました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/carx?src=hash&amp;ref_src=twsrc%5Etfw">#carx</a>  <a href="https://x.com/hashtag/%E5%A4%A7%E9%BB%92%E3%81%B5%E9%A0%AD?src=hash&amp;ref_src=twsrc%5Etfw">#大黒ふ頭</a>  <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a><br>【Carx版】大黒ふ頭 公開しました！<br>正直修正ポイントは多いですが疲れたのでもうしません！😂  ̖́-<br>気が向いたらやりますけど多分しないです！🤣🤣<br>自作雨MODをマップに組み込んでます。<a href="https://t.co/sbSI0aLvvU">https://t.co/sbSI0aLvvU</a></p>&mdash; 桜R/MOD制作/もなねる (@monaneru_Player) <a href="https://x.com/monaneru_Player/status/2131846129822343362?ref_src=twsrc%5Etfw">2026年12月12日</a></blockquote>
+<h2>バグ・不満・要望の傾向</h2>
+<p>不具合の話題は、エディタの不安定さと長年の不満が中心でした。</p>
+<ul>
+<li><strong>クラッシュ</strong>：起動後の操作だけで落ちる、フリーズして保存が間に合うか冷や汗といった報告が多く見られました。</li>
+<li><strong>長年の不満</strong>：同じ問題が何年も繰り返されているという声や、日本語環境依存のバグを報告し続けてきた経験談が共有されました。</li>
+<li><strong>移行と軽量化</strong>：古いバージョンへの移行やライトマッパーの切り替えなど、ワールドの安定化に向けた地道な調整も報告されています。</li>
+</ul>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">プロジェクト復活したと思ったら、今度はunity起動後に何かを操作しようとするだけでクラッシュするようになってしまった💀なんだこれ<br>完成間近で全くプロジェクトが使えない状態に……呪われてるのか <a href="https://t.co/ybskZ23X6q">https://t.co/ybskZ23X6q</a></p>&mdash; 迎霧狼慢🪤🐀 (@info_ymcat) <a href="https://x.com/info_ymcat/status/2131921991041216850?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">私が unityを使わない理由がここにあります。何年こんな事を繰り返しているのか… <a href="https://t.co/JKGuBqHFTa">https://t.co/JKGuBqHFTa</a></p>&mdash; 内藤 時浩 (@NAITOTokihiro) <a href="https://x.com/NAITOTokihiro/status/2131972592835744122?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">10年以上Unityに環境依存、日本語環境依存バグレポート送ってきた人生だから、自分は今更あれを自前の環境でも挑戦したいとまだ思わないけど、興味深く思ってます。ライセンス費のメリットは凄くあるから良いと思います。 <a href="https://t.co/TDrEbRgBhG">https://t.co/TDrEbRgBhG</a></p>&mdash; 根菜 (@DEARNA) <a href="https://x.com/DEARNA/status/2131792334367101187?ref_src=twsrc%5Etfw">2026年12月12日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">『小さな裏切り者たち 展』を少しだけ更新しました<br>・Unity 2022への移行<br>・同期改善<br>・Terrainの削除<br>・Hikari Lightmapperへの移行<br>・鏡を少しだけ正しくしました <a href="https://t.co/I14PzsaFqN">https://t.co/I14PzsaFqN</a></p>&mdash; haruki_haru (@haruki_haru_key) <a href="https://x.com/haruki_haru_key/status/2132086042077597884?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<h2>学習・チュートリアル・コミュニティ活動</h2>
+<p>学習面では、VRChat を入口に Unity と格闘する人の投稿が引き続き多く、少しずつ慣れてきたという声も見られました。Unity での撮影や画像編集を学ぶ流れも続いています。</p>
+<p>Unity で撮った写真の編集練習や、画像セットを作ってアバターに入力する工夫が共有されました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">unityで撮った画像編集の勉強ついでにダスカ～！！ <a href="https://t.co/6WH4E4mr1X">pic.twitter.com/6WH4E4mr1X</a></p>&mdash; カルゥ (@KalluuChan) <a href="https://x.com/KalluuChan/status/2131774540674154999?ref_src=twsrc%5Etfw">2026年12月12日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityで画像セット作って入力できるようにしてみた<br>やっぱりｷﾌﾟはlilToonありじゃないとね <a href="https://t.co/UdQ8l7lmBt">pic.twitter.com/UdQ8l7lmBt</a></p>&mdash; みたき (@_mitaki_) <a href="https://x.com/_mitaki_/status/2131774718357446897?ref_src=twsrc%5Etfw">2026年12月12日</a></blockquote>
+<h2>商用/インディー/VRChat 別の動き</h2>
+<p><strong>商用</strong>：商用では、Unity の次期メジャー版への橋渡しとなる長期サポート版の公開ニュースや、次期版の方向性を伝える講演記事が共有されました。</p>
+<p><strong>インディー</strong>：インディーでは、メカやシューティング、破壊表現など作り込みの進捗報告が目立ち、自作エンジンとの比較や Unity への移行の話も見られました。</p>
+<p><strong>VRChat</strong>：VRChat では AI ラベル騒動が最大の話題で、その一方でアバター改変ツールやギミックの公開も活発でした。</p>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
