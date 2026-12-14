@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Unity Scene on X - 2026-12-14 (月)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP",
+                 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    max-width: 760px;
+    margin: 2.5em auto;
+    padding: 0 1.2em 4em;
+    color: #111;
+    background: #fafafa;
+  }
+  h1 { font-size: 1.7em; border-bottom: 2px solid #111; padding-bottom: 0.3em; margin: 0; }
+  h2 { font-size: 1.3em; border-left: 4px solid #1da1f2; padding-left: 0.5em; margin-top: 2em; }
+  h3 { font-size: 1.1em; margin-top: 1.5em; color: #333; }
+  a { color: #1da1f2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: #eef1f3; padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.92em; }
+  .byline { color: #555; font-size: 0.85em; margin: 0.4em 0 2em; }
+</style>
+</head>
+<body>
+<h1>Unity Scene on X - 2026-12-14 (月)</h1>
+<p class="byline">Written with Grok · Supervised by Keijiro Takahashi</p>
+<h2>全体サマリー</h2>
+<p>この日の日本語圏の Unity 界隈は、ChatGPT の新モデル「Astra」を Unity エディタ上で動かして、シーンやモーション、エフェクトを短時間で組み上げる作例の話題が中心でした。作例の共有だけでなく、どういう仕組みで作られているのかを調べる投稿も出ています。</p>
+<p>VRChat 方面では、マルウェア入りの unitypackage が出回った件をきっかけに、パッケージのインポートに伴う権限とリスクを確認する投稿が広がりました。VRChat の AI タグをどこまで付けるべきかという解釈の議論も続いていて、Unity やシェーダー自体が対象になるのかが論点になっています。</p>
+<h2>主なトピック・話題のクラスタ</h2>
+<h3>生成AI「Astra」で Unity 上の制作が加速</h3>
+<p>Blender を使わずに Unity 上だけでシーンを作ったという作例が多く共有され、ワールドの見た目が短時間で大きく変わったという報告が続きました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ChatGPT Astra 6.3<br>10分程でできた...Unity上に (no Blender)<a href="https://x.com/hashtag/ChatGPT?src=hash&amp;ref_src=twsrc%5Etfw">#ChatGPT</a> <a href="https://x.com/hashtag/Astra?src=hash&amp;ref_src=twsrc%5Etfw">#Astra</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/ssLYpn629L">pic.twitter.com/ssLYpn629L</a></p>&mdash; イワケン🕶️｜XR人生研究家 (@iwaken71) <a href="https://x.com/iwaken71/status/2132140057998078306?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">一日でクオリティ爆上がりした。<br>GPT‑6.3 Astra ぱない…<br><br>動画もちろんUnity上でAstraが撮影しているので、VRChat内でワールドに入っても同じです。（ただし動画は若干のカラグレ入れてある）<br><br>全24羽。<br>リアルに呼びたい野鳥をまとめた！<a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://t.co/1eX2iqTWy9">pic.twitter.com/1eX2iqTWy9</a></p>&mdash; ぴちきょ🥽 往来：XR/VRChat/AI (@pichikyo) <a href="https://x.com/pichikyo/status/2132174366201065635?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<p><a href="https://x.com/_kzr">@_kzr</a> はモーションを含む作例の作り方を調べ、IK と FK の組み合わせによる手続き的な仕組みだと解説しています。家一軒を負荷に配慮したマテリアル込みで作らせた例や、トリムシートテクスチャと汚し表現の質に驚く声もありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">GPT-6.3 Astra の作例でモーションを含んだものを多く見かけるので、どう作られているのか調べてみました。結論としては、IK/FK の組み合わせでプロシージャルに（C# コードで）動かしていました。それらしい動きにはなるのですが、数式ベースのぎこちなさはどうしても出てしまいますね。<br><br>Unity… <a href="https://t.co/tNvN3VWaMP">pic.twitter.com/tNvN3VWaMP</a></p>&mdash; Keijiro Takahashi (@_kzr) <a href="https://x.com/_kzr/status/2132469975596343405?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ふぁーー！！<br>平面空間じゃ殺風景なのでAstraに平屋の一軒家作ってとお願いしたら想像以上のものが出来て白目剝いてます。<br>それも負荷掛からないようにマテリアル纏めてたり影を最初から書き込んでたりで動作軽い！<br>unityアセットストアでもここまで動作軽くて品質良いのないですよ。 <a href="https://t.co/mmBW4YLJcW">pic.twitter.com/mmBW4YLJcW</a></p>&mdash; カピバラVR＠unityゲーム制作 (@haribote0073) <a href="https://x.com/haribote0073/status/2132419084809904509?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Astraくん、シーン用のトリムシートテクスチャをめちゃくちゃ綺麗に作ってくれたり、サブスタンスペインターも使わずにすごいクオリティの汚しを入れてくるし、マテリアルの質感調整や、ポストプロセスの調整、果てはシャドウキャスターの選別と最適化まで完璧で完璧で、私がUnityでやることありませー…</p>&mdash; なゆえんじん (@nayuengin) <a href="https://x.com/nayuengin/status/2132187312759132367?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<p>揺れものボーンとウェイトの初期作業を任せるといった実務寄りの使い方や、エフェクト作りが専用ソフトの中だけでは完結しなくなったという見方も出ています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ここまではネタ（半分悩み）で、実際に結構便利と思って使っているのは「揺れものボーンとウェイトの初期作業」の依頼。CodeXのAstraで<br><br>↓以下プロンプト…</p>&mdash; ナカタカナタ (@NktKntArt) <a href="https://x.com/NktKntArt/status/2132312374199882136?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">📝もうね、まつにぃさんの試行錯誤と組み合わせ能力はほんとに勉強になるからメチャ嬉しい！<br>GPT-6.3 Astraちゃんのおかげで、ゲームのエフェクト作りは、専用ソフトの中で完結する作業じゃなくなったのがよく分かる<a href="https://t.co/bwfUXJ4gOl">pic.twitter.com/bwfUXJ4gOl</a><br><br>まつにぃさんは、GPT-6.3… <a href="https://t.co/fZeMaIYMcM">https://t.co/fZeMaIYMcM</a> https://t.co/lrrP1z3UzM</p>&mdash; テツメモ｜AI図解×検証｜Newsletter (@tetumemo) <a href="https://x.com/tetumemo/status/2132268084685942845?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<h3>悪質な unitypackage とインポートの権限</h3>
+<p>VRChat 界隈で、マルウェア入りの unitypackage が配られていた件が大きな話題になりました。<a href="https://x.com/otsune">@otsune</a> は、AI によるマルウェア検出を見越した攻撃のいたちごっこを指摘しています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">マルウェア入りの悪質unitypackageをギガファイル便する<br>↓<br>Unityインポート前にChatGPTかClaudeでマルウェア検出する<br>↓<br>それを見越してAIインジェクションを仕込んでクレデンシャルを送信させられ<br>↓<br>Docker VM内でダウンロードする（orそもそも怪しいファイルは受け取らない） <a href="https://t.co/5mvwd8qfNY">https://t.co/5mvwd8qfNY</a></p>&mdash; otsune （おおつね まさふみ） (@otsune) <a href="https://x.com/otsune/status/2132326428364747100?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<p><a href="https://x.com/dennoko_vrc">@dennoko_vrc</a> は、unitypackage でインストールしたものは Unity エディタと同じ権限で動き、PC 内のファイルやネットワークにアクセスできると注意を呼びかけています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">unitypackageでインストールしたものはUnityエディタそのものが持つ権限で動くので、PC内のファイルやネットワークにアクセスしたり、基本的に管理者権限不要な操作は何でもできると考えていいです<br><br>気を付けましょう <a href="https://t.co/FwiWPrPgzP">https://t.co/FwiWPrPgzP</a></p>&mdash; でんのこ (@dennoko_vrc) <a href="https://x.com/dennoko_vrc/status/2132347149371514979?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<h3>VRChat の AI タグはどこまで付けるべきか</h3>
+<p>VRChat の AI タグの解釈をめぐって、Unity や lilToon の時点で対象とする超広義派から、ワールド制作そのものに限る限定派まで、立場の整理が共有されました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">AIタグ付け解釈問題<br>・超広義派<br>→Unityやliltoonの時点で対象だよ<br>・広義派<br>→使われているアセットやツールも対象だよ<br>・限定解釈派<br>→ワールドを作った人が使うかに限るよ<br>・委任派<br>→解釈はそれぞれだよ<br>・生成AI限定派<br>→生成AIに限るよ<br>・AGI派<br>→現行のAIはAIと呼ぶに値しないから対象外だよ</p>&mdash; あまくだ (@vramakuda) <a href="https://x.com/vramakuda/status/2132304226898653313?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">OSやUnity自体の開発に生成AIを利用してる可能性を否定できないので生成AIを利用して開発したコンテンツの可能性があるとタグ付けします、という理屈、わからんではないけど、そのレベルの利用可能性はそもそも生成AI批判者達ですらほぼ潔白にできない為、それを議論の俎上に載せる意味は…とはなる。</p>&mdash; 月見ねぎとろ＠3Dモデラー/動画・シナリオ屋さん (@tukimi_negitoro) <a href="https://x.com/tukimi_negitoro/status/2132131766492414080?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<p>アセットや AI を上手く使って作業を省き、創作に時間を回すことが素敵なワールドにつながっているという意見や、ツールとして AI を使うことの線引きを考える投稿もありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">そもそもKaroshiで知られる日本人が、素敵なメタバースワールドを作れているのは、アセットやAIを上手く使って「作業」を省略して「創作」に時間を割り振っているみたいな側面も大きいので、「全部一人で作ってこそ創作」みたいな馬鹿げた原理主義を掲げられると「それならUnityからまずAIなしで作って…</p>&mdash; KAGEKIN 吉田影近🧪｜株式会社インベーダーズ (@kagetica) <a href="https://x.com/kagetica/status/2132140610987630596?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">AI関連のお話は避けてて言えなかったお話<br>イラストやモデリング等のAIポン出し提供はあまり好きじゃないがツールとして使うのはアリと思ってるんだけどこの認識は正しいのかな…？<br><br>例えばアタリを作ってもらったりとか、unityで動作チェック用のスクリプト組んでもらったりとか</p>&mdash; コバぽこ (@Koba_Poko3) <a href="https://x.com/Koba_Poko3/status/2132375040209658281?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<h3>アバター改変と衣装制作</h3>
+<p>衣装のギミック調整やヘアーのテスター募集、Unity 画面をパステルカラーにする拡張の告知など、改変を支えるクリエイター側の動きが目立ちました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">あの「でかすぎるハサミ」、実は乗れるんです✂️🖤<br><br>新作ゴシックバニーのギミック「Ride」は、座ったときに自然に見えるよう、高さやポーズを何度も微調整中。<br>今日はUnityでの作業風景をちらっと🔧<br><br>ハサミに腰かけた「うちの子」、ぜひ撮ってほしいです🖤<br><br>📅 12月18日(金) 発売予定… <a href="https://t.co/Jj13wUkFCY">pic.twitter.com/Jj13wUkFCY</a></p>&mdash; EDEN-OASIS エデンオアシス (@edenoasis_jp) <a href="https://x.com/edenoasis_jp/status/2132387616427257919?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">🖤【ヘアー テスター募集】🖤<br><br>この度、初となるヘアーの販売に向けて、テスター様を募集いたします！<br><br>【募集アバター】<br><br>・ルミナ - LUMINA<br>・森羅 - SHINRA<br>・しなの - SHINANO<br>・海咲 - MISAKI<br>・ミルティナ - MILLTINA<br><br>【お願いしたいこと】<br>・Unityでの4K透過撮影（PNG形式）… <a href="https://t.co/oaDu8ZqepF">pic.twitter.com/oaDu8ZqepF</a></p>&mdash; SHEEP (@SHEEP__VRC) <a href="https://x.com/SHEEP__VRC/status/2132400210093511130?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityの画面を、パステルカラーにする拡張を作っています🌸<br>アバター改変で毎日開く画面が、お気に入りの色に。<br>近日、BOOTHで公開予定です!<a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/I39BLnhhyn">pic.twitter.com/I39BLnhhyn</a></p>&mdash; りあとーん (@LiaTone_VRC) <a href="https://x.com/LiaTone_VRC/status/2132372205405433962?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> の一日<br>unityなんもわからん <a href="https://t.co/JEV4MRLTXm">pic.twitter.com/JEV4MRLTXm</a></p>&mdash; 長月七日_VRC (@7chi09) <a href="https://x.com/7chi09/status/2132156692280528950?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/Vmoyou?src=hash&amp;ref_src=twsrc%5Etfw">#Vmoyou</a> <br>トライアルさっそく使用させていただきました！<br><br>Unityのようにマテリアルを1つずつ選んで質感をよりアップさせたり好みの具合に調整できるところが素晴らしすぎました…！<br>ポージングもわかりやすく、ボーンの回転もやりやすかった！<br>リッチな質感でカメラワークも素敵でした！ <a href="https://t.co/YkPJoOXXoC">pic.twitter.com/YkPJoOXXoC</a></p>&mdash; 千草 はな🦊🌼 (@hanachigusa_ch) <a href="https://x.com/hanachigusa_ch/status/2132359106619117981?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<p>一方で、Unity がまだ分からないという VRChat ユーザーのぼやきや、マテリアルを一つずつ調整する Unity 的なワークフローを他のツールで試す投稿も見られます。</p>
+<h2>注目すべき個別の動き</h2>
+<p>個別の開発やツールの動きもいくつかありました。</p>
+<p>MagicaSoft がクロスシミュレーションの次期版でスタイライズドな風の表現をテストしているほか、『学園アイドルマスター』の UI 演出を Unity 拡張の内製ツールで実装したという講演レポートが読まれていました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">MagicaCloth3開発進捗<br>スタイライズドな風のテスト<br>いわゆるアニメ的な一定の周期を持ったS字にしなる動きです<br>おそらくこちらのほうが需要があると予想しています<br>フォトリアル風と併用可能です<a href="https://x.com/hashtag/Unity3d?src=hash&amp;ref_src=twsrc%5Etfw">#Unity3d</a> <a href="https://x.com/hashtag/gamedev?src=hash&amp;ref_src=twsrc%5Etfw">#gamedev</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/R8ssRLuXcx">pic.twitter.com/R8ssRLuXcx</a></p>&mdash; Magica Soft✨MagicaCloth2販売中！ (@MagicaSoft) <a href="https://x.com/MagicaSoft/status/2132312316486271284?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">読んでます<br>『学園アイドルマスター』UI演出はUnity拡張の内製ツールで実装。画面越しでもキャラを間近に見せる技法【CEDEC+KYUSHU 2026】｜ゲームメーカーズ <a href="https://t.co/cM6cUQTHlN">https://t.co/cM6cUQTHlN</a></p>&mdash; izm (@izm) <a href="https://x.com/izm/status/2132321444126409000?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<p>二次元アニメツール「OPTPiX SpriteStudio」の SDK と Player の更新、きまっしスタジオの Optitrack・Unity・OBS 同期の見直しによる映像の改善も報告されています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">UnityやGodotにも対応の2Dアニメツール「OPTPiX SpriteStudio」、SDK・Playerが更新<a href="https://t.co/sXLkejR6Jd">https://t.co/sXLkejR6Jd</a><br><br>SDKのコアを全Playerで共有し、プラットフォームごとの描画の差異を抑制。<br>ティラノビルダーやRen&#39;Pyなどにも新たに対応した <a href="https://t.co/1OZfhbA4ad">pic.twitter.com/1OZfhbA4ad</a></p>&mdash; ゲームメーカーズ (@GameMakersJP) <a href="https://x.com/GameMakersJP/status/2132392862822400163?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">実は、きまっしスタジオのリアルタイム映像が以前よりヌルヌルになりました<br>！<br><br>Optitrack、Unity、OBSの同期周りを見直し、Unityのパフォーマンスの大改修を行った結果、かなりヌルヌルに！<br><br>……しかし、元から割とヌルヌルだったのであまり気づかれることはなく。。</p>&mdash; ノリ✪朝ノ姉妹・ぶいせん運営 (@asano_nori) <a href="https://x.com/asano_nori/status/2132467669106667898?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<p>個人ゲーム開発では、剣を振るアクションや、ダンジョンで使う特殊道具の実装、既存キャラクターを Unity で動かす取り組みなどの進捗が共有されました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">今日は剣を振る練習をしました！<a href="https://x.com/hashtag/madewithunity?src=hash&amp;ref_src=twsrc%5Etfw">#madewithunity</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/indiegamedev?src=hash&amp;ref_src=twsrc%5Etfw">#indiegamedev</a> <a href="https://x.com/hashtag/gamedev?src=hash&amp;ref_src=twsrc%5Etfw">#gamedev</a> <a href="https://x.com/hashtag/indiedev?src=hash&amp;ref_src=twsrc%5Etfw">#indiedev</a> <a href="https://t.co/YqWsrvBEnz">pic.twitter.com/YqWsrvBEnz</a></p>&mdash; のもり (@nomori_nomori) <a href="https://x.com/nomori_nomori/status/2132260187771912496?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ダンジョン内で使える特殊道具を実装<a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://x.com/hashtag/%E3%83%89%E3%83%83%E3%83%88%E7%B5%B5?src=hash&amp;ref_src=twsrc%5Etfw">#ドット絵</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/indiedev?src=hash&amp;ref_src=twsrc%5Etfw">#indiedev</a> <a href="https://x.com/hashtag/pixelart?src=hash&amp;ref_src=twsrc%5Etfw">#pixelart</a> <a href="https://x.com/hashtag/gamedev?src=hash&amp;ref_src=twsrc%5Etfw">#gamedev</a> <a href="https://t.co/VxBesMTglB">pic.twitter.com/VxBesMTglB</a></p>&mdash; ときしげ (@MasakiTokishige) <a href="https://x.com/MasakiTokishige/status/2132180379314655249?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/%E6%9C%88%E6%9B%9C%E5%89%B5%E4%BD%9C%E3%83%80%E3%83%83%E3%82%B7%E3%83%A5%E3%83%87%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw">#月曜創作ダッシュデー</a> <br>ゲーム内の既存の精霊キャラたちをunityで動かせるように制作中です😆<br>元の立ち絵と同じポーズも取れるように頑張っています🥳 <a href="https://t.co/6kRH3ZPHPx">pic.twitter.com/6kRH3ZPHPx</a></p>&mdash; らう ぽたと (@Slave_rau) <a href="https://x.com/Slave_rau/status/2132199287564218801?ref_src=twsrc%5Etfw">2026年12月13日</a></blockquote>
+<h2>バグ・不満・要望の傾向</h2>
+<p>不具合や不満は、ビルド時間、エディタの不安定さ、マシン性能に関するものが中心でした。</p>
+<ul>
+<li><strong>ビルド待ち</strong>：シェーダーのコンパイル待ちでビルドが終わらない問題に対して、開発中は Fast Build という設定で改善できるという情報が共有されました。</li>
+<li><strong>フリーズと作業消失</strong>：強制終了後にプロジェクトが開く前の状態に戻ってしまったという報告がありました。</li>
+<li><strong>性能と最適化</strong>：ノート PC で VR と Unity を同時に使うと重いという声や、Unity Profiler を見ながらファーマテリアルの数値を決めているという話が出ています。</li>
+</ul>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">開発規模が大きくなるとシェーダーのコンパイル待ちでなかなかビルドが終わらなかったりしますが、開発中はひとまずこれを改善できる Fast Build という設定が Unity 6.7 で追加されたので試してみました。<a href="https://t.co/E4qc3JIK8s">https://t.co/E4qc3JIK8s</a></p>&mdash; Haruki Yano / Haruma-K (@harumak_11) <a href="https://x.com/harumak_11/status/2132326914849120403?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">unityフリーズからの強制終了して付けなおしたらプロジェクト開く前の状態に戻ってて泣いた…<br><br>4時間の苦労がないなった💀 <a href="https://t.co/0PvMwNUiu1">pic.twitter.com/0PvMwNUiu1</a></p>&mdash; 🍮トイル@VRChat🐾 (@VRChat_toiru) <a href="https://x.com/VRChat_toiru/status/2132398331842511164?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">あまりにノートパソコン（メインPC）が性能不足すぎて辛い<br>VR被ってUnity開いてソフト開発して画面共有してタブを30個開こうものなら激重<br>メインのノートPCを売っぱらいそれで得た30万を5080にでも突っ込もうか考え中…</p>&mdash; 久令みんとさん🐇　本アカ (@utautauta_utau) <a href="https://x.com/utautauta_utau/status/2132409184561885585?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ファーマテリアルは見た目の好みとUnity Profilerの結果をにらめっこしながら数値を決めてますが、Unity上かつ私の環境のみでのテストなので、場合によっては重さを感じるかもです😣…</p>&mdash; てんぱす.fbx (@tempura_pasta10) <a href="https://x.com/tempura_pasta10/status/2132396961806344301?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<h2>学習・チュートリアル・コミュニティ活動</h2>
+<p>学習面では、Qiita に Unity エディタを複数開けない制約の中でワークツリーを使った並列開発を工夫する記事が投稿されたほか、初心者が教えてくれる人を募る自己紹介も見られました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ワークツリーで並列開発したいけど、Unity エディタは何個も開けない問題をなんとかしたい<br>by mr_ryonk<a href="https://t.co/DRemVDhSGI">https://t.co/DRemVDhSGI</a></p>&mdash; Qiita_Unity2 (@Qiita_Unity2) <a href="https://x.com/Qiita_Unity2/status/2132303413836755114?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<h2>商用/インディー/VRChat 別の動き</h2>
+<p><strong>商用</strong>：商用では、学園アイドルマスターの内製 UI ツールの講演レポートや SpriteStudio の更新など、制作現場のツールに関する話題がありました。</p>
+<p><strong>インディー</strong>：インディーでは、生成 AI を Unity 上の制作に組み込む実験と、アクションやダンジョン要素の実装報告が並びました。</p>
+<p><strong>VRChat</strong>：VRChat では、悪質な unitypackage への警戒と AI タグの解釈が大きな論点になり、並行して衣装やヘアーのテスター募集など改変の経済圏も活発でした。</p>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
