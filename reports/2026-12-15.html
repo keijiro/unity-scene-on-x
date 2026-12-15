@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Unity Scene on X - 2026-12-15 (火)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP",
+                 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    max-width: 760px;
+    margin: 2.5em auto;
+    padding: 0 1.2em 4em;
+    color: #111;
+    background: #fafafa;
+  }
+  h1 { font-size: 1.7em; border-bottom: 2px solid #111; padding-bottom: 0.3em; margin: 0; }
+  h2 { font-size: 1.3em; border-left: 4px solid #1da1f2; padding-left: 0.5em; margin-top: 2em; }
+  h3 { font-size: 1.1em; margin-top: 1.5em; color: #333; }
+  a { color: #1da1f2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: #eef1f3; padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.92em; }
+  .byline { color: #555; font-size: 0.85em; margin: 0.4em 0 2em; }
+</style>
+</head>
+<body>
+<h1>Unity Scene on X - 2026-12-15 (火)</h1>
+<p class="byline">Written with Grok · Supervised by Keijiro Takahashi</p>
+<h2>全体サマリー</h2>
+<p>この日のタイムラインは、VRChat 向けの改変ツールや Unity 拡張の公開が大きな塊になりました。動画プレイヤーのローカル再生対応、アバター間でメイクテクスチャを変換するツール、Unity を開かずに UnityPackage の中身を確かめられるツールなど、改変まわりの作業を楽にする道具が続けて話題になっています。</p>
+<p>エンジン本体では、Unity の次期メジャー版のプレビュー公開と、エディタ側の .NET 移行が開発者の関心を集めました。ほかに、生成 AI に Unity を操作させる試み、ゲームを動画プラットフォーム上で遊ばせる個人開発の事例、ライセンスエラーでプロジェクトが開けないという声も目立ちました。</p>
+<h2>主なトピック・話題のクラスタ</h2>
+<h3>VRChat 改変を支えるツールの公開ラッシュ</h3>
+<p>改変・アバター関連は、この日もっとも大きな塊でした。動画の再生問題を受けてローカルファイル再生に対応したプレイヤーや、非対応アバターの顔にメイクを自動で合わせる拡張が注目を集めています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">YamaPlayer v1.5.21 をリリースしました。<br><br>YouTubeを再生できない問題が長引きそうなので、YouTubeに依存しない「ローカルファイル再生」機能を実装しました。<br><br>対応する動画・音声の形式は、リプのUnityドキュメントをご確認ください。<br><br>VCCまたはALCOMから更新できます。<a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/YamaPlayer?src=hash&amp;ref_src=twsrc%5Etfw">#YamaPlayer</a> <a href="https://t.co/TQRECKYJH6">pic.twitter.com/TQRECKYJH6</a></p>&mdash; やま (@kw_vrc) <a href="https://x.com/kw_vrc/status/2132798714226028894?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">異なるアバター間でメイクテクスチャを自動変換できるUnity拡張ツール「Avatar Texture Auto Adjuster（ATAA）」をBOOTHにて販売中です✨<br><br>「お気に入りのメイクを非対応の別のアバターでも使いたい」<br>「手動での位置合わせや微調整に時間がかかる」… <a href="https://t.co/Koy8ekUAAE">pic.twitter.com/Koy8ekUAAE</a></p>&mdash; Cigarless (@Cigarless_VR) <a href="https://x.com/Cigarless_VR/status/2132758350236713362?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<p>Unity を起動せずに UnityPackage を開いて中身や含まれるスクリプトを確認できるツール、エディタの見た目を着せ替えるツールなど、改変作業の周辺を整える道具も公開されました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【お知らせ】<br>立て続けですが、UnityPackageをExplorer風に開けるツールを公開しました！<br>Unityなしに中身の確認・取り出し、スクリプトの有無チェックも出来ます！<br><br>元々自分用に作ってましたがAIに作り直させたら使いやすくなったので…😇<br>AIつよい…<a href="https://t.co/o0TxdQRQKh">https://t.co/o0TxdQRQKh</a><a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/VpxbaZUFm5">pic.twitter.com/VpxbaZUFm5</a></p>&mdash; とかげ／Tokage (@vrctokage) <a href="https://x.com/vrctokage/status/2132761121102639468?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">毎日見る画面、好きな見た目にしませんか？<br><br>Unityエディターの着せ替えツール「エディきせ」を公開しました🎨<br>プリセット170種・背景画像98枚入り。<br><br>🎁ギフト企画🎁<br>条件：フォロー&amp;RP&amp;いいね<br>期限：～12/18 20:00 JST<br>当選数：5+boothスキ100毎に+1<br><br>↓商品ページはツリーへ↓<a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/EdiKise?src=hash&amp;ref_src=twsrc%5Etfw">#EdiKise</a> <a href="https://t.co/xRUQG250h5">pic.twitter.com/xRUQG250h5</a></p>&mdash; CHiMO_PANTRY (@CHiMO_PANTRY) <a href="https://x.com/CHiMO_PANTRY/status/2132764844063613225?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<p>アバター向けの改変セットやギミックの新作も並びました。MIDI キーボードに合わせて鍵盤が動くピアノギミックのような、遊び心のある作品も見られます。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/komano3d?src=hash&amp;ref_src=twsrc%5Etfw">#komano3d</a> <br>ケモ狛乃 　-狛乃ケモノ化セット- | kurekohouse <a href="https://t.co/qG7ei4KglR">https://t.co/qG7ei4KglR</a><br>狛乃くんをケモノにする!!<br><br>ケモテクスチャ＋肉球メッシュ＋マズルシェイプキーのセット販売開始しました🌸<br>色替えもUnityのみでお手軽!マズル長めのケモ狛乃くんをよろしくお願いします!! <a href="https://t.co/aIxy5mJcLQ">pic.twitter.com/aIxy5mJcLQ</a></p>&mdash; kurekohouse(くれこはうす) (@vrc_kurekohouse) <a href="https://x.com/vrc_kurekohouse/status/2132783974334533857?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【VRChatアバターギミック】<br>『Simple MG piano』をリリースしました！<br><br>専用付属ソフトを介することで、MIDIキーボードに対応した鍵盤が動く！光る！ノーツが伸びる！<br><br>案内に従うだけの簡単導入、カスタマイズもunityで完結！シンプルなピアノギミックです！<a href="https://t.co/eHvY26e2QE">https://t.co/eHvY26e2QE</a><a href="https://x.com/hashtag/VRC?src=hash&amp;ref_src=twsrc%5Etfw">#VRC</a> <a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://t.co/zzbkCQObge">pic.twitter.com/zzbkCQObge</a></p>&mdash; jammy (@jammy_OMGjinsei) <a href="https://x.com/jammy_OMGjinsei/status/2132833433319854139?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<p>はみ出た素体や衣装をきれいに削るメッシュ編集ツールの更新や、プロジェクト内の AI 使用を確認するチェッカーの公開もありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【MeshEraser v1.2.0 公開】<br>新機能「なめらかカット」を追加しました！<br><br>四角・円・ブラシの縁に沿って、はみ出た素体や衣装を綺麗にカットできます。<br><br>今回 UI 画面も試しに変更しています。<br>使いづらくなった点などございましたら、ぜひフィードバックください！<br><br>▼… <a href="https://t.co/UgCGwTr73t">pic.twitter.com/UgCGwTr73t</a></p>&mdash; ほり (@SansanHori) <a href="https://x.com/SansanHori/status/2132491523040387410?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【Unity】AI使用チェッカー【VRCSDK対応】<a href="https://t.co/JqSJXNuMZt">https://t.co/JqSJXNuMZt</a><br>なんと！公開しました。<br><br>このツールを使って、必要なAIタグを確認しましょう！！</p>&mdash; GlinT (@GlinTFraulein) <a href="https://x.com/GlinTFraulein/status/2132503714418332023?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<h3>Unity の次期メジャー版プレビュー</h3>
+<p>次期メジャー版のベータ（プレビュー）公開が伝えられ、スクリプトの実行環境が .NET に移る点が話題になりました。エディタのアセンブリ互換レベルも .NET になったことを喜ぶ声が見られます。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">「Unity 7」Beta版（Preview）がリリース<a href="https://t.co/cWibe66gUC">https://t.co/cWibe66gUC</a><br><br>対応プラットフォームではC#スクリプトを.NET 10・C# 14でコンパイル。<br>URPでライトの強度を物理単位で設定でき、Intelのアップスケーリング技術「XeSS Super Resolution」も統合。<br>正式リリースは2027年初頭を予定 <a href="https://t.co/CRLwjhYXXx">pic.twitter.com/CRLwjhYXXx</a></p>&mdash; ゲームメーカーズ (@GameMakersJP) <a href="https://x.com/GameMakersJP/status/2132756295770120308?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">遂に Editor Assemblies Compatibility Level も .NET に！！🎉<a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://x.com/hashtag/Unity7?src=hash&amp;ref_src=twsrc%5Etfw">#Unity7</a> <a href="https://t.co/VVKItzfb69">pic.twitter.com/VVKItzfb69</a></p>&mdash; もんりぃ先生 (@monry) <a href="https://x.com/monry/status/2132624863840141622?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<h3>生成 AI と Unity</h3>
+<p>AI エージェントに Unity 本体とゲームを操作させ、ゼロから島を作らせる動画や、クラウド上のコーディング環境を活用する工夫が共有されました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Claude Code + Unity CLI で、Unity本体とゲーム本編をAIが自由に操作し、ゼロから島を構築する動画を作らせてみました<br>（音入れとか多少の尺調整は、動画編集ソフトで僕が少しいじっています）<br><br>実際の操作は、僕は一切触っていません。全てAIのUnity… <a href="https://t.co/hWbkHxoKu6">pic.twitter.com/hWbkHxoKu6</a></p>&mdash; Izu@ゲームプログラマが語る (@game_pg_izu) <a href="https://x.com/game_pg_izu/status/2132802343217582196?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Claude Duet、毎週$500分のクレジットが貰えるのに、クラウドVMの制約が強くて使いにくいよね？<br>でも、これを使えば最高の羊毛になる<br><br>クラウド上のClaudeから自宅のサーバーやPCを操作できるMCPゲートウェイ「sharkgate」をRustで作った…</p>&mdash; HRSM (@hrs0_0m) <a href="https://x.com/hrs0_0m/status/2132619583425233091?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<p>コンパイルやテスト、ビルドの完了を扱うツールのリリース告知もあり、AI と組み合わせた開発フローへの関心がうかがえます。一方で、作りかけのゲームを AI に任せたほうが早いのではと迷う声もありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://t.co/CgUL6y6zpQ">https://t.co/CgUL6y6zpQ</a><br><br>Unity Pipeline 1.1.0 リリースの告知。<br><br>コンパイル・テスト・ビルド・パッケージ操作の完了を CLI から待機できたり、1.0.0 のコマンドと公開 API は 2.0 まで安定させる方針が示された。<br><br>そのほかに未保存の作業を保護する変更のほか、Editor の状態表示などの機能が入る</p>&mdash; ゆっち〜 (Yuichiro MUKAI) (@yucchiy_) <a href="https://x.com/yucchiy_/status/2132687810838802529?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityで作りかけてたゲームもうやめるか……テンプレじゃなくて最初からAIに作ってもらったほうがよさそうだもんな……来年はHoudini学習再開しようかと思ったがこれもやめだ。リギングも微妙だ……技術的なことは学習しても全部無駄になりそうな感じがしている……</p>&mdash; 𝐌𝐢𝐥𝐩𝐢𝐱™ (@Milpixtwit) <a href="https://x.com/Milpixtwit/status/2132514663179096257?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<h3>個人ゲーム開発</h3>
+<p>動画プラットフォーム上で直接遊べるゲームを投稿して収益を得た個人開発の事例が、驚きとともに広く共有されました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">YouTubeにゲームを6本投稿して、1,000ドル以上稼いだという海外の個人開発者が現れたらしい。<br><br>ゲーム実況ではない。<br>ゲームそのものを投稿しているのだ。<br><br>「YouTube Playables」というサービスを調べてみたら、個人開発者にとってかなり面白いと思う。<br><br>・日本を含む100以上の国と地域で展開…</p>&mdash; わんわん@個人開発ゲームレビュー中 (@gregorysaikai) <a href="https://x.com/gregorysaikai/status/2132612797192421444?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">個人開発のゲームがYouTubeでわずか2か月で1000万プレイを突破。月間収益は20倍に。<br><br>1日で2000ドル（約30万円）の収益を上げた事例も報告されている。<br><br>YouTubeが、個人ゲーム開発者にとって新たな収益化プラットフォームになりつつある。<br><br>■ YouTubeで自作ゲームを公開・収益化… <a href="https://t.co/T00HkccqI7">pic.twitter.com/T00HkccqI7</a></p>&mdash; ゲーマーの備忘録 (@gamer_memo_jp) <a href="https://x.com/gamer_memo_jp/status/2132775673802420663?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<p>制作中のゲームからは、スキルモーションやチューブ状オブジェクトの計算、メカの攻撃演出など、手を動かした成果の共有が続いています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【New】スパイクアーツ<br>凝縮したコアエネルギーを結晶化させて攻撃する。<br>攻撃範囲が非常に広く、ヒットした相手を引き寄せる。<br>コンボに組み込み易く、後方に身を逸らすため緊急回避にも使え汎用性は高いが、その分威力は控えめである<a href="https://x.com/hashtag/%E3%83%A1%E3%82%AB%E3%82%AE%E3%82%A2?src=hash&amp;ref_src=twsrc%5Etfw">#メカギア</a> <a href="https://x.com/hashtag/mechagear?src=hash&amp;ref_src=twsrc%5Etfw">#mechagear</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/gamedev?src=hash&amp;ref_src=twsrc%5Etfw">#gamedev</a> <a href="https://x.com/hashtag/indiedev?src=hash&amp;ref_src=twsrc%5Etfw">#indiedev</a> <a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://t.co/t9w9RQR9Cz">https://t.co/t9w9RQR9Cz</a> <a href="https://t.co/bJeNbgW5Xs">pic.twitter.com/bJeNbgW5Xs</a></p>&mdash; 山吹(ロボゲー自作中) (@yamabuki1234) <a href="https://x.com/yamabuki1234/status/2132777688582557938?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ドラゴンの首のようなクネリをもったチューブ状オブジェクトの各節の座標を計算するプログラムを作りました😊<a href="https://x.com/hashtag/spolous2?src=hash&amp;ref_src=twsrc%5Etfw">#spolous2</a> <a href="https://x.com/hashtag/%E3%82%B9%E3%83%9D%E3%83%A9%E3%82%A6%E3%82%B92?src=hash&amp;ref_src=twsrc%5Etfw">#スポラウス2</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/shmup?src=hash&amp;ref_src=twsrc%5Etfw">#shmup</a> <a href="https://t.co/NnHWhwNwVu">pic.twitter.com/NnHWhwNwVu</a></p>&mdash; すっぽん (@Suppon2014) <a href="https://x.com/Suppon2014/status/2132809025054236951?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/Steam?src=hash&amp;ref_src=twsrc%5Etfw">#Steam</a> <a href="https://x.com/hashtag/Blender?src=hash&amp;ref_src=twsrc%5Etfw">#Blender</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/indiegame?src=hash&amp;ref_src=twsrc%5Etfw">#indiegame</a> <a href="https://x.com/hashtag/%E3%83%A1%E3%82%AB%E3%83%90%E3%83%AC?src=hash&amp;ref_src=twsrc%5Etfw">#メカバレ</a><br>じつは結構こまかく作ってるんだけどね。<br>調整中ちゃんの薙ぎ払い攻撃で、もう、一瞬で消し飛んでしまうのさ☆ <a href="https://t.co/urqFCSvFfD">pic.twitter.com/urqFCSvFfD</a></p>&mdash; 峠タカノリ (@TogTaka) <a href="https://x.com/TogTaka/status/2132852627113488695?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<h2>注目すべき個別の動き</h2>
+<p>個別の動きとして目を引いたものを挙げます。</p>
+<p>VRChat 関連では、ワールドでの違法な UnityPackage の配布をめぐって、関係者による謝罪と説明が出ました。改変データの出所に注意を促す話題として受け止められています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">この度は、ひまり旅館において、りんり様（<a href="https://x.com/junna_cast?ref_src=twsrc%5Etfw">@junna_cast</a>）に関連する違法Unity Packageの配布に関し、ご本人ならびにVRChatユーザーの皆様に多大なるご迷惑をおかけしましたこと、深くお詫び申し上げます。（ツリーに続く↓） <a href="https://t.co/jDnBTdFcxC">https://t.co/jDnBTdFcxC</a></p>&mdash; Pamero (@miuccia8mero) <a href="https://x.com/miuccia8mero/status/2132655015554875649?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<p>企業のエンジニアブログでは、トゥーン調キャラクターの雨天表現（雨粒、水膜、濡れた布）を解説する記事が公開されました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">＼エンジニアブログ更新しました／<br><br>Unityにおけるトゥーン調キャラクターの雨天表現についてご紹介しております。<br>雨粒や水膜、濡れた布の質感など、トゥーン調の見た目になじませるシェーダーの実装を解説しています。<br><br>ぜひご覧ください！<a href="https://t.co/Ti9jcm5GtV">https://t.co/Ti9jcm5GtV</a><a href="https://x.com/hashtag/%E3%82%B5%E3%83%A0%E3%82%B6%E3%83%83%E3%83%97?src=hash&amp;ref_src=twsrc%5Etfw">#サムザップ</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://x.com/hashtag/Shader?src=hash&amp;ref_src=twsrc%5Etfw">#Shader</a> <a href="https://t.co/Vuq4UfkOR5">pic.twitter.com/Vuq4UfkOR5</a></p>&mdash; サムザップ（公式アカウント） (@sumzap2009) <a href="https://x.com/sumzap2009/status/2132675771500220586?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<p>近くで見るとドット絵、離れると滑らかに見えるクリスマスツリーの無料アセットも紹介されています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【🎁新着無料アセット】<br>近くで見るとドット絵、離れて見るとこんなに綺麗🎄✨<br>​<br>7種のマテリアルで着せ替えできるツリーに、プレゼントやお菓子まで<br>レトロでかわいいクリスマス素材が130個も！<br>​<br>イベント物ってあるだけでワクワクするよね🎅<br>​<br>『Christmas Props』(無料)<a href="https://t.co/zZg29EUBEP">https://t.co/zZg29EUBEP</a>… <a href="https://t.co/8F0AKVikqP">pic.twitter.com/8F0AKVikqP</a></p>&mdash; AssetSaleLove @汗人柱 (@AssetLove) <a href="https://x.com/AssetLove/status/2132600219389096010?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<h2>バグ・不満・要望の傾向</h2>
+<p>不満や不具合の話題は、日常的な作業の愚痴に加えて、いくつかの具体的な傾向がありました。</p>
+<ul>
+<li><strong>ライセンスエラー</strong>：プロジェクトが開けなくなったという声があり、Web からログインし直して解決したという報告も共有されました。</li>
+<li><strong>エディタと実機の見た目の差</strong>：Unity 上ではちょうどよかった影やマットキャップが、VRChat のワールドに入ると強く見えるという悩みが挙がっています。</li>
+<li><strong>改変作業の疲れ</strong>：タトゥーなどを試したかったが作業が重くて諦めた、という改変ユーザーの声も見られました。</li>
+</ul>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ライセンスエラーでUnity開けなかったけど、<br>WebからUnityにログイン。<br>からのダウンロードで解決〜</p>&mdash; れいにぃ〜 (@0121_rainydiary) <a href="https://x.com/0121_rainydiary/status/2132728688089460941?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">「Unityではちょうどよかったのに…」<br>ワールドに入ると服の影が濃すぎるし<br>MatCapもちょっと強い。<br>Unityに戻って何度上げ直しましたか？😢<br><br>VRChatで調整してUnityで新しいマテリアルに🎨<a href="https://t.co/VDjr9dH8iA">https://t.co/VDjr9dH8iA</a><br><br>🎁フォロー＆RPで抽選10名様にプレゼント<br>BOOTHの♡100件ごとに＋1名！<br>12/22発表 <a href="https://t.co/bzGQcHjQXJ">pic.twitter.com/bzGQcHjQXJ</a></p>&mdash; Boppul (@boppul_vrc) <a href="https://x.com/boppul_vrc/status/2132568618311553101?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">やっと終わった...<br><br>もうUnity君なんて触らない...<br>タトゥーやらなにやらしてみたかったけどさすがにここ1ヵ月お金使いすぎなので諦めmasu<a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/komano3d?src=hash&amp;ref_src=twsrc%5Etfw">#komano3d</a> <a href="https://t.co/yrw3mY33fr">https://t.co/yrw3mY33fr</a> <a href="https://t.co/u026kvQmzh">pic.twitter.com/u026kvQmzh</a></p>&mdash; あか (@Aka_o_VRC) <a href="https://x.com/Aka_o_VRC/status/2132697250384220534?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<h2>学習・チュートリアル・コミュニティ活動</h2>
+<p>学習やコミュニティの面では、学生向けのゲームジャムの紹介や、久しぶりに Unity を触って操作を忘れていたという声、少しずつ分かってきたという手応えの報告が見られました。</p>
+<p>初心者に優しいことを掲げた学生向けゲームジャムの告知です。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ゲーム制作学園祭を紹介！No.2<br>【初心者に超絶優しい！！】<br><br>対象は学生！初ゲーム制作も多いはず<br><br>このゲームジャムでは<br>・制作ツールUnity・Godotのセットアップ講座を実施<br>・改造しながら作れるテンプレを提供<br>と手厚いサポート！<br><br>応募は以下のリンクから↓<a href="https://t.co/HUR8AJ3Ibb">https://t.co/HUR8AJ3Ibb</a><a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a></p>&mdash; 学生ゲーム制作応援隊 (@gakugeouentai) <a href="https://x.com/gakugeouentai/status/2132760496084508855?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<p>改変ユーザーの学びの過程も共有されています。手繋ぎギミックの設定のコツを紹介する投稿もありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">おはようございます！<br><br>unity久しぶりすぎて触り方忘れてしまった😭<a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://t.co/hJfJvuPe1X">pic.twitter.com/hJfJvuPe1X</a></p>&mdash; 宇宙太（小笠原くぅくぅ） (@ahito04) <a href="https://x.com/ahito04/status/2132576181400879357?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityﾁｮｯﾄﾜｶﾙ <a href="https://t.co/dtlhIxThyK">pic.twitter.com/dtlhIxThyK</a></p>&mdash; てんてい＠VRシンガーソングライター (@vrc_tentei) <a href="https://x.com/vrc_tentei/status/2132596510093176881?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">手繋ぎギミックをV睡で使えたらいいなと思って、昨日使いながら寝たけどめっちゃ良かった。オススメ。<br>Unityで手をパーにしても外れないように設定すればコントローラーから手を離しても大丈夫 <a href="https://t.co/ZmxQiXyRAL">https://t.co/ZmxQiXyRAL</a> <a href="https://t.co/Ouc5HlVJY9">pic.twitter.com/Ouc5HlVJY9</a></p>&mdash; ウメズ (@umez_vr) <a href="https://x.com/umez_vr/status/2132672005984194960?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<p>ゲームプログラマーの評価の目安をめぐる投稿も、議論の種になっていました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">おらがゲームプログラマーを評価する指標を公開しておく。<br><br>・超1流<br>自分でゲームエンジンが作れて、数学的最適化処理がされた3Dリアル衝突判定のオンライン通信対戦3Dゲームを1人で違うジャンルの100種類作れて超1流。<br><br>・1流…</p>&mdash; T&amp;Mとことこさん@純粋種個人開発者 (@tandmbiznew) <a href="https://x.com/tandmbiznew/status/2132625821441605821?ref_src=twsrc%5Etfw">2026年12月14日</a></blockquote>
+<h2>商用/インディー/VRChat 別の動き</h2>
+<p><strong>商用</strong>：商用では、次期メジャー版のプレビュー公開と企業ブログでの表現技術の解説が中心でした。ライセンスまわりのトラブルも業務利用者にとって気になる話題です。</p>
+<p><strong>インディー</strong>：インディーでは、動画プラットフォーム上で遊べるゲームの収益事例が大きく広がり、制作中のゲームの進捗共有や AI を使った開発の試行錯誤が続きました。</p>
+<p><strong>VRChat</strong>：VRChat では、改変支援ツールやギミックの公開が相次いだ一方、違法な UnityPackage の配布をめぐる謝罪が注目され、データの扱いに対する意識が高まっています。</p>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
