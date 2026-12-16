@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Unity Scene on X - 2026-12-16 (水)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP",
+                 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    max-width: 760px;
+    margin: 2.5em auto;
+    padding: 0 1.2em 4em;
+    color: #111;
+    background: #fafafa;
+  }
+  h1 { font-size: 1.7em; border-bottom: 2px solid #111; padding-bottom: 0.3em; margin: 0; }
+  h2 { font-size: 1.3em; border-left: 4px solid #1da1f2; padding-left: 0.5em; margin-top: 2em; }
+  h3 { font-size: 1.1em; margin-top: 1.5em; color: #333; }
+  a { color: #1da1f2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: #eef1f3; padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.92em; }
+  .byline { color: #555; font-size: 0.85em; margin: 0.4em 0 2em; }
+</style>
+</head>
+<body>
+<h1>Unity Scene on X - 2026-12-16 (水)</h1>
+<p class="byline">Written with Grok · Supervised by Keijiro Takahashi</p>
+<h2>全体サマリー</h2>
+<p>この日は VRChat のアバター改変と個人ゲーム開発が引き続き大きな塊で、そこに生成AIを制作に組み込む話題が厚く重なりました。画像からアバターを作る新ツールの公開や、AIエージェントと一緒にワールドやゲームを作る報告が目立ちます。</p>
+<p>技術面では ECS を誰にでも開く新しい流れの解説記事や、Unite Tokyo の講演動画公開、超解像プラグインのオープンソース化など、エンジン側の情報も多く流れました。一方で、エディタ更新後にアバターが消えたように見えるという悲鳴と、それに対する助言のやりとりも話題になりました。</p>
+<h2>主なトピック・話題のクラスタ</h2>
+<h3>VRChat改変・アバター</h3>
+<p>画像一枚から写実的なアバターを生成する PoCoRA の公開が大きく注目されました。改変の振り返りや、メイクを自動で合わせるツールなど、アバター周りの道具と実践が並びます。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">画像1枚から3Dアバターを生成する PoCoRA を公開します！🧑‍🩰<br>(Portable and Super Compatible Realistic Avatars)<br><br>Web、Unity、Unreal Engine、Blender などで動かせます。遊んでみてね！🕺<a href="https://t.co/pVM7HPEwFd">https://t.co/pVM7HPEwFd</a> <a href="https://t.co/CvwGC4F0Z0">pic.twitter.com/CvwGC4F0Z0</a></p>&mdash; Naruya Kondo (@namahoge) <a href="https://x.com/namahoge/status/2133075957997253059?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<p>改変を続けてきた人の振り返りや、アバター向けツールの紹介。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ぶいちゃ初めて㊗️2年！<br>去年は今までの改変を並べてみたけど、今年はたくさんUnity捏ねたから振り返りでもしようかな<br>（ツリーにぶら下げていくよ） <a href="https://t.co/HwJZcYU4Ni">https://t.co/HwJZcYU4Ni</a> <a href="https://t.co/PhYKDN3JIK">pic.twitter.com/PhYKDN3JIK</a></p>&mdash; 蓮乃 (@hasuno2nd) <a href="https://x.com/hasuno2nd/status/2132999661879439691?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">おはどす。<br>Cigarless 様より<br>メイクを非対応アバターの顔に合わせて自動で調整するUnityツール ATAA が発売中です。<br>楽ちん＆早い＆便利。<br>現在セール中です。<br>←使用前　ツール　使用後→<a href="https://x.com/hashtag/Cigarless?src=hash&amp;ref_src=twsrc%5Etfw">#Cigarless</a><a href="https://t.co/aMWiYn5Wxb">https://t.co/aMWiYn5Wxb</a> <a href="https://t.co/uc9jrsXdQC">pic.twitter.com/uc9jrsXdQC</a></p>&mdash; にゃっぺ（VRC垢） (@nyappeVRC) <a href="https://x.com/nyappeVRC/status/2133019776402563472?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">動画投稿しました‼️‼️‼️‼️‼️‼️‼️<br><br>初心者でもUnity改変がラクになる新作ツール5選!!!!【VRChat】 <a href="https://t.co/a6FxakJohL">https://t.co/a6FxakJohL</a> <a href="https://x.com/YouTube?ref_src=twsrc%5Etfw">@YouTube</a>より</p>&mdash; ぬーどる/noodle (@noodle17266630) <a href="https://x.com/noodle17266630/status/2133111424503443775?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<p>Unity 上での撮影も定番になっていて、準備中のワールドの紹介にも使われています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">準備中のVRChatワールドです🐤<br><br>餌を設置して小鳥を集めたり<br>生豆から焙煎したコーヒーや、庭から摘んだカモミールティーを楽しめます。<br><br>撮影もUnityなので透明人間がお茶淹れたりシュールですが是非見てください♪<br><br>GPT‑6.3 Astra 制作<br>ゲームバランス調整中🔥<a href="https://x.com/hashtag/%E5%B0%8F%E9%B3%A5%E3%81%AE%E5%B1%B1%E8%8D%98?src=hash&amp;ref_src=twsrc%5Etfw">#小鳥の山荘</a> <a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://t.co/kzglh6Sop8">pic.twitter.com/kzglh6Sop8</a></p>&mdash; ぴちきょ🥽 往来：XR/VRChat/AI (@pichikyo) <a href="https://x.com/pichikyo/status/2133142189047976205?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity撮影にて <a href="https://t.co/gGE92jiynf">pic.twitter.com/gGE92jiynf</a></p>&mdash; にほんちゃ (@nihonntya) <a href="https://x.com/nihonntya/status/2133159045699919978?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<h3>生成AIとUnity</h3>
+<p>Codex や Claude Code などのエージェントに Unity での作業を任せる報告が増えています。ライティングの重さを AI と相談して解決する話、AIと一緒にドット絵RPGを作る話、頼めば何でも出てくるので逆に進まないという声まで幅があります。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ワールドにAI使うのガチおすすめしてるのが<br>リアルタイムライトをアホ程置くと重いじゃないすか？<br>でもその見た目は欲しいじゃないすか？<br><br>Codex AstraとUnity for MCPをと繋いでから<br>この見た目は必ず達成したい。とゴール地点を用意して<br>後は勝手にやらせると終わる。</p>&mdash; みんたか🐉Mintaka (@Mintaka__) <a href="https://x.com/Mintaka__/status/2133050458747117826?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity × Claude Codeで、ドット絵のRPGを、アシスタントのAI わふくさんと作っています。<br><br>「もっと物語の終わりらしくしてほしい」とお願いしたら、わふくさんが案を3つ出してくれました📜<br><br>ただ、スタッフロールに「プログラム　わふく」と、ちゃっかり自分の名前が😂<a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://x.com/hashtag/%E5%80%8B%E4%BA%BA%E9%96%8B%E7%99%BA?src=hash&amp;ref_src=twsrc%5Etfw">#個人開発</a> <a href="https://t.co/CkrGBGmsNI">pic.twitter.com/CkrGBGmsNI</a></p>&mdash; はりーねずみ@新作レトロゲーム作ってます (@tinyafuro) <a href="https://x.com/tinyafuro/status/2133035636986888553?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Astraと一緒にUnityでVRゲーム制作･･･しているのですが頼めば何でも用意してくれるので楽しくて進みません。<br>ちょっとグラウンド作ってみんなを走らせて！ってお願いしただけでコレが出てくるのほんと楽しい🥳 <a href="https://t.co/vdSg1ZpyBY">pic.twitter.com/vdSg1ZpyBY</a></p>&mdash; カピバラVR＠unityゲーム制作 (@haribote0073) <a href="https://x.com/haribote0073/status/2133197494481981682?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<p>AI前提の新しいゲームエンジンや、新エンジンの資金調達といった業界の動きも合わせて流れました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">新しいゲームエンジン「Talos」が話題です。<br><br>バイブコーディングに特化したエンジンで、最初からAIで作ることを前提としています。<br>Unity や Unreal Engine が段階的にAI機能を展開している最中だったので、このゲームエンジンの登場は大きなインパクトになりそうです。…</p>&mdash; makery, inc. (@makeryinc) <a href="https://x.com/makeryinc/status/2133048672044871774?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">新エンジンImmens、初回投資を確保しエンジニア採用中、2027年アーリーアクセス目標<br><br>Epic GamesやGuerrilla Games出身者が創業した新ゲームエンジンImmensは、2026年12月9日の公式発表で、ゲーム・テック業界の複数パートナーから投資を確保したことと、エンジニア採用中であることを明らかにした。…</p>&mdash; 仕様です。📻深夜ラジオのゲーム開発中 (@shiyoumasayume) <a href="https://x.com/shiyoumasayume/status/2132973188271534504?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<h3>個人ゲーム開発</h3>
+<p>制作中のゲームのモーションやモデルを見せる投稿が多く、#madewithunity のタグで日々の進捗を共有する文化が続いています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">今日は斧～！重そう！！<a href="https://x.com/hashtag/madewithunity?src=hash&amp;ref_src=twsrc%5Etfw">#madewithunity</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/indiegamedev?src=hash&amp;ref_src=twsrc%5Etfw">#indiegamedev</a> <a href="https://x.com/hashtag/gamedev?src=hash&amp;ref_src=twsrc%5Etfw">#gamedev</a> <a href="https://x.com/hashtag/indiedev?src=hash&amp;ref_src=twsrc%5Etfw">#indiedev</a> <a href="https://t.co/XjJjmEff7K">pic.twitter.com/XjJjmEff7K</a></p>&mdash; のもり (@nomori_nomori) <a href="https://x.com/nomori_nomori/status/2132967313892950202?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://x.com/hashtag/Steam?src=hash&amp;ref_src=twsrc%5Etfw">#Steam</a> <a href="https://x.com/hashtag/Blender?src=hash&amp;ref_src=twsrc%5Etfw">#Blender</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/indiegame?src=hash&amp;ref_src=twsrc%5Etfw">#indiegame</a> <a href="https://x.com/hashtag/%E3%83%A1%E3%82%AB%E3%83%90%E3%83%AC?src=hash&amp;ref_src=twsrc%5Etfw">#メカバレ</a><br>はい。本日のおまぬけ映像。<br>調整中ちゃんが減速しないですっぽぬけた☆<br>うわ～、かっこわるい <a href="https://t.co/UgB1ZSXCHZ">pic.twitter.com/UgB1ZSXCHZ</a></p>&mdash; 峠タカノリ (@TogTaka) <a href="https://x.com/TogTaka/status/2133038407861551524?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ゲーム主人公ちゃんのモデル、ひとまずこれで完成…！なのでUnityにお迎えしました。<br>ハンマー振り回すのが大好きな、天界からやってきた新米エージェントちゃんです <a href="https://t.co/j24lHQMyLH">pic.twitter.com/j24lHQMyLH</a></p>&mdash; Metora (@Metorapipe) <a href="https://x.com/Metorapipe/status/2133154251098767551?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<p>unityroom での初めてのゲーム公開や、全編を Unity で作った映像作品も。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">🎹お知らせ🎹<br>「ユカリ・ミュージックラボ」をUnity roomに公開しました。ひとりで初めてゲーム作りました（！）<br><br>縦・横の遷移といったインタラクティブミュージックを体験いただけるポートフォリオで、CRI ADXで実装🎧<br><br>90秒ほどで終わるので、遊んでみてください👾<br>🔗はリプ欄 <a href="https://t.co/POrcVEm36Y">pic.twitter.com/POrcVEm36Y</a></p>&mdash; MURASAKI🎮作曲家 (@yukarinmurasaki) <a href="https://x.com/yukarinmurasaki/status/2133145405462659439?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">今回の映像は全編Unityで作ってみたよ</p>&mdash; シャノン (@shannon_gohan) <a href="https://x.com/shannon_gohan/status/2133182602840523067?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<h2>注目すべき個別の動き</h2>
+<p>エンジンと周辺ツールの具体的な動きを拾います。</p>
+<p>ECS を一般のプロジェクトにも広げる流れについて、背景まで掘り下げた解説記事が反響を集めました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">📝 書きました！<br>Unity 7 の ECS for All とその裏側｜ruccho <a href="https://t.co/ohuHHOXlQK">https://t.co/ohuHHOXlQK</a> <a href="https://x.com/hashtag/zenn?src=hash&amp;ref_src=twsrc%5Etfw">#zenn</a></p>&mdash; るっちょ(技術) (@ruccho_dev) <a href="https://x.com/ruccho_dev/status/2132984801300770850?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<p>Unite Tokyo の講演動画が続々と公開され、超解像技術のプラグインもオープンソースで出ています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">「Unite Tokyo 2026」講演動画が続々公開。CoreCLR移行や「ECS For All」解説など約20本<a href="https://t.co/sE4ufoGWjb">https://t.co/sE4ufoGWjb</a><br><br>約7年以来の東京開催となったUnity開発者向けカンファレンス。<br>Unity CLIを活用した開発フローの解説講演や、GameObjectにECSを統合する「ECS For All」の取り組みを紹介した講演も <a href="https://t.co/CAGo8Htvt1">pic.twitter.com/CAGo8Htvt1</a></p>&mdash; ゲームメーカーズ (@GameMakersJP) <a href="https://x.com/GameMakersJP/status/2133045037143642315?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">AMDの超解像技術「AMD FSR Upscaling」、Unity 2022 LTS向けプラグインが公開。<br>MITライセンスのオープンソースとして<a href="https://t.co/VdCOrzXiMu">https://t.co/VdCOrzXiMu</a><br><br>Unity 6 LTSには今後のアップデートで対応予定としている <a href="https://t.co/2mh7wWFGvw">pic.twitter.com/2mh7wWFGvw</a></p>&mdash; ゲームメーカーズ (@GameMakersJP) <a href="https://x.com/GameMakersJP/status/2133110088412053605?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity 6.7による「XREAL AURA」向けXRゲーム開発を解説。公式電子書籍が無料で公開<a href="https://t.co/KgDLCyvalf">https://t.co/KgDLCyvalf</a><br><br>Android XR搭載デバイスに対応するタイトルの開発やアプリ移植にあたって、ビルド設定やテンプレート活用、描画調整などを学べる。<br>Unity CLIとUnity PipelineパッケージによるAI連携も解説 <a href="https://t.co/6mfv923zY6">pic.twitter.com/6mfv923zY6</a></p>&mdash; ゲームメーカーズ (@GameMakersJP) <a href="https://x.com/GameMakersJP/status/2133093537436885091?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<p>トゥーンシェーダー MingToon のファー対応アップデート、視点操作を他ツールと揃える SameView の公開、物理挙動のケーブルシステムの試作など、ツール作者の発信も活発でした。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【MingToon 0.1.17 アップデート公開】<br>ファーシェーダーの新登場に加え、影・PBR表面・アウトライン・制作ツールまで大幅に強化しました！<br><br>■ ファーシェーダー新登場（シェル＆カード型）<br>・シェルファー：lilToon（MITライセンス）のファーパラメータと互換性を持たせ、既存のlilToon… <a href="https://t.co/4TQ004Cm54">pic.twitter.com/4TQ004Cm54</a></p>&mdash; Raming ( ´∀｀ )b (@kim_raming) <a href="https://x.com/kim_raming/status/2133117329974386781?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">🎉 UnityやBlenderの視点操作を変えるツール<br>【SameView】を公開しました！<br>🎁 プレゼントキャンペーン<br>抽選で5名様にプレゼント！<br><br>【応募方法】<br>① <a href="https://x.com/ryoevo9?ref_src=twsrc%5Etfw">@ryoevo9</a> をフォロー<br>② このポストをリポスト<br>📅 応募締切：2027年1月1日 19:00まで<br><br>▼ 商品ページ<a href="https://t.co/fKXgr3GvNu">https://t.co/fKXgr3GvNu</a>…</p>&mdash; ryo9 (@ryoevo9) <a href="https://x.com/ryoevo9/status/2133113945116565953?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">物理挙動のケーブルシステム作ってる<br>いろんなものに応用できそう<br>Warudo / Unity / VRChat向けでリリース出来たらいいな〜とおもっちょります <a href="https://t.co/S4o4sADQln">pic.twitter.com/S4o4sADQln</a></p>&mdash; 古川ノブ@秋M3 キ-07a (@furukawa_nob) <a href="https://x.com/furukawa_nob/status/2133131027518546352?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<p>モバイルの運営タイトルでは、エンジン更新に伴うメンテナンスの告知がありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">本日のメンテナンスは、予定どおり13:00に終了する見込みです。<br><br>今回のアップデートは、Unityエンジンのアップデートを行っているため、スマートフォン端末での追加ダウンロード容量が約7GB以上発生する見込みです。<br>そのため、端末の空き容量をご確認ください。…</p>&mdash; マビノギモバイル公式 (@MabinogiM_JP) <a href="https://x.com/MabinogiM_JP/status/2133043487830675855?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<h2>バグ・不満・要望の傾向</h2>
+<p>プロジェクトが開けない、データが消えたように見えるといったトラブルが目立ちました。</p>
+<ul>
+<li><strong>更新後にアバターが消えた？</strong>：エディタ更新後に空のシーンが開いているだけで、データ自体は残っている可能性が高いという助言がすぐに寄せられました。</li>
+<li><strong>起動時の不具合</strong>：プロジェクトが開けなくなったという報告と、解決策を求める声。</li>
+<li><strong>配布物の安全性</strong>：VRChat 界隈で悪意あるスクリプトが出回った件を受け、対策ツールとその限界を検証する投稿もありました。</li>
+</ul>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">unity開いたらアップデートしろと言われてアップデートしたらすべてのアバターのデータが飛びました。VRchat引退します。 <a href="https://t.co/153FBGlB3M">pic.twitter.com/153FBGlB3M</a></p>&mdash; ゆあん (@yu4n_XD) <a href="https://x.com/yu4n_XD/status/2133075864309133745?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">通りすがり失礼します！データ飛んでない可能性高いです！！<br>左上の Hierarchy が「Untitled（空のシーン）」になってるだけで、左下の Assets フォルダには衣装やアバターのデータがちゃんと残ってます（赤エラーも 0 件です！）<br>左上の File → Open Recent Scene、もしくは左下の Project…</p>&mdash; sebanne (@sebanne_1225) <a href="https://x.com/sebanne_1225/status/2133102473871323527?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ご報告<br><br>水瀬のUnityが起動中にバグを起こして開か無くなりました。<br><br>解決策を知ってる方教えてください…<br>ここに俺の全てがあるんです… <a href="https://t.co/8v8btTTHVO">pic.twitter.com/8v8btTTHVO</a></p>&mdash; ゆの(雪埜-ゆの-) (@0_0yuno_) <a href="https://x.com/0_0yuno_/status/2132981564271440278?ref_src=twsrc%5Etfw">2026年12月15日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">最近VRCでマルウェアが配られてたらしいですね<br>すると、BOOTHに悪意あるスクリプト対策ツールが無料で公開されていました。<br>どんなものか見てみたら抜け穴5〜6個ある上にそのツール自身がUnityをクラッシュさせる原因持ってて、本末転倒すぎる</p>&mdash; Nickel (@JustHPart) <a href="https://x.com/JustHPart/status/2133165301156151372?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<h2>学習・チュートリアル・コミュニティ活動</h2>
+<p>企業主催の勉強会 CA.unity が Unity Japan とのコラボで開催間近となり、パーティクルや VFX Graph がテーマとして告知されました。公式チュートリアルに改めて取り組もうという声や、英語の教材に戸惑う声も見られます。</p>
+<p>勉強会の告知と、学び直しの声。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">弊社主催のUnity勉強会 CA.unity がいよいよ明後日開催！<br>今回はUnity Japan様コラボ！Particle SystemとVFX Graphの使い分けセッションがおすすめです。<br>それぞれ使いどころが違うので、この機に押さえておきましょう！エンジニア以外の方もぜひ🙌<br>現地参加枠もまだ少し空いてます！ <a href="https://t.co/AOUhxolvWE">https://t.co/AOUhxolvWE</a></p>&mdash; Haruki Yano / Haruma-K (@harumak_11) <a href="https://x.com/harumak_11/status/2133016129836831074?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">つうかどっから手つけるかな…unity公式産のチュートリアルは全部Englishの記憶があるんだが</p>&mdash; soraneko_ (@blackcat_2304) <a href="https://x.com/blackcat_2304/status/2133135245478334516?ref_src=twsrc%5Etfw">2026年12月16日</a></blockquote>
+<h2>商用/インディー/VRChat 別の動き</h2>
+<p><strong>商用</strong>：運営中のモバイルタイトルのエンジン更新、Unite Tokyo の講演公開、XR グラス向けの開発解説など、商用寄りの情報が並びました。新しいゲームエンジンの登場も話題になっています。</p>
+<p><strong>インディー</strong>：個人開発者の進捗共有が中心で、AIエージェントを相棒にした制作の報告が一段と増えています。unityroom でのゲーム公開や、ツール・シェーダーの配布も活発です。</p>
+<p><strong>VRChat</strong>：アバター生成ツールの公開と、改変まわりのツール紹介が大きな話題でした。Unity 上での撮影や、ワールド制作の準備を見せる投稿も多く、更新トラブルへの助け合いも見られました。</p>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
