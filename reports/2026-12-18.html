@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Unity Scene on X - 2026-12-18 (金)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP",
+                 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    max-width: 760px;
+    margin: 2.5em auto;
+    padding: 0 1.2em 4em;
+    color: #111;
+    background: #fafafa;
+  }
+  h1 { font-size: 1.7em; border-bottom: 2px solid #111; padding-bottom: 0.3em; margin: 0; }
+  h2 { font-size: 1.3em; border-left: 4px solid #1da1f2; padding-left: 0.5em; margin-top: 2em; }
+  h3 { font-size: 1.1em; margin-top: 1.5em; color: #333; }
+  a { color: #1da1f2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: #eef1f3; padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.92em; }
+  .byline { color: #555; font-size: 0.85em; margin: 0.4em 0 2em; }
+</style>
+</head>
+<body>
+<h1>Unity Scene on X - 2026-12-18 (金)</h1>
+<p class="byline">Written with Grok · Supervised by Keijiro Takahashi</p>
+<h2>全体サマリー</h2>
+<p>この日の日本語 Unity コミュニティは、VRChat 向けのアバター改変・作業支援ツールと、生成 AI やブラウザ動作の外部エディタを組み合わせた制作ワークフローが大きな塊を作った。Discord に Unity 上の作業状況を共有できるツールや空間再現ディスプレイでの立体プレビュー支援など、制作体験を快適にする個人製ツールへの関心が目立った。</p>
+<p>あわせて、個人ゲーム開発の進捗報告やシェーダー・グラフィックス基盤に関する技術記事も活発だった。次世代 Unity 向けの新しいグラフィックスバックエンドの解説や、URP 向けライティング技術の更新予告、全編 Unity で仕上げた映像作品など、ゲーム開発にとどまらない幅広い活用が並んだ。なお、Unity 社の株価や経営をめぐる話題はほとんど見られなかった。</p>
+<h2>主なトピック・話題のクラスタ</h2>
+<h3>VRChat 改変・アバター向けツールと作業共有</h3>
+<p>VRChat 向けの Unity 作業を支援するツール公開が最も大きな話題となった。<a href="https://x.com/mu_natuki">@mu_natuki</a> と <a href="https://x.com/vrcnavi">@vrcnavi</a> からは、Unity 上で改変やワールド制作に取り組んでいる状況を Discord へ伝える無料ツール『natuPresence』が公開され、幅広い反応を集めている。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityでの「いま何してる？」がDiscordに伝わる！<br><br>VRChat向けツール『natuPresence』を作りました！🎉<br>アバター改変、衣装調整、ワールド制作など、作業内容に合わせて自動で表示が切り替わります。<br><br>さらに、改変時間も記録できちゃいます✨<br><br>OSSです。VCC・ALCOMへの追加はこちら👇… <a href="https://t.co/hMBcISJwz2">pic.twitter.com/hMBcISJwz2</a></p>&mdash; 雨苺なつき🍓 (@mu_natuki) <a href="https://x.com/mu_natuki/status/2133749842333868479?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ぶいなび運営のなつきです。<br><br>『無料』VRChat改変お役立ちツール『natuPresence』を公開致しました!!<br>🔗 <a href="https://t.co/WI9rN5tGKj">https://t.co/WI9rN5tGKj</a><br><br>出来ること 𝐩𝐢𝐜𝐤-𝐮𝐩<br>✅Unityの作業内容をDiscordに表示<br>✅作業時間の記録<br><br>Unityとの格闘時間が、本日、今週、今月と記録されます！… <a href="https://t.co/QRFpVdmzoK">pic.twitter.com/QRFpVdmzoK</a></p>&mdash; ぶいなび (@vrcnavi) <a href="https://x.com/vrcnavi/status/2133833174044324315?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<p>エディタ上でのアバター確認や衣装調整を効率化する動きも続く。ソニーの空間再現ディスプレイを使って編集中のアバターを立体視できるエディタ拡張ツールの紹介や、<a href="https://x.com/SeRiZE_">@SeRiZE_</a> による衣装へのシェイプキー転送を Unity 内で完結させるツールの構想、エディタ上でアバターの造形を確かめる投稿などが並んだ。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">UnityでVRChatのアバター編集中にソニーの空間再現ディスプレイELF-MN1で立体的にアバターを見ることができるUnityエディター用ツール、Spatial Avatar Viewerをリリースしました！<br><br>アバターを改変しながら自身のアバターを立体表示できます！<br><br>↓URLはツリーに <a href="https://t.co/RMCGlIzABV">pic.twitter.com/RMCGlIzABV</a></p>&mdash; nmちゃん (@nmch1222) <a href="https://x.com/nmch1222/status/2133728964552126887?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">悠莉アツいよな〜<br>顔と体のシェイプキーそのうち出します<br>衣装にシェイプキーを転送するUnity完結のツールも出るかも <a href="https://t.co/JNTb4SLOkH">pic.twitter.com/JNTb4SLOkH</a></p>&mdash; せら (@SeRiZE_) <a href="https://x.com/SeRiZE_/status/2133790748697042948?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityでみるミダリスさん顔が良すぎる <a href="https://t.co/HPa3i20C6i">pic.twitter.com/HPa3i20C6i</a></p>&mdash; うみ (@__sea98) <a href="https://x.com/__sea98/status/2133900198040740096?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<h3>生成 AI と外部ツールを絡めた制作ワークフロー</h3>
+<p>生成 AI やブラウザベースの制作ツールを Unity と組み合わせる事例が目立った。<a href="https://x.com/nagi_aiwatch">@nagi_aiwatch</a> は、Tripo によるモデル生成と Claude Code を活用して個人で MMORPG を構築する取り組みを取り上げ、従来の制作感覚との違いに驚きを示している。また <a href="https://x.com/chujo_p">@chujo_p</a> は、ワークショップで STYLY NetSync と Claude Code・Codex を組み合わせて LBE コンテンツを制作した様子を共有した。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">いやこれ、元Unity屋として普通に頭下がる。<br><br>MMORPGの3Dモデル550種類をほぼTripoで出して、1人とClaude Codeで作ってる。サーバー代は月5ドル。しかも作者の黒神さん、ずっとWebのフロント畑で、3Dもゲームも未経験やったらしい。<br><br>登壇スライドのTripoのコツがガチで使える。… <a href="https://t.co/nXWu4ER4TY">https://t.co/nXWu4ER4TY</a></p>&mdash; ナギ｜海外AIウォッチ (@nagi_aiwatch) <a href="https://x.com/nagi_aiwatch/status/2133787085207466202?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ワークショップでSTYLY NetSync（Unity）とAI（Claude CodeとCodex）使って、奇妙なLBEコンテンツ?作った<br><br>コンテンツ作って、ビルドしてPICOで体験するまで30分もかからなかった <a href="https://t.co/PVMaSDuQPQ">pic.twitter.com/PVMaSDuQPQ</a></p>&mdash; Chujo (@chujo_p) <a href="https://x.com/chujo_p/status/2133581123141894446?ref_src=twsrc%5Etfw">2026年12月17日</a></blockquote>
+<p>エフェクト制作では、ブラウザ上で動作し Unity や他エンジン向けにも書き出せる OSS の VFX エディタ『TsubuNova』が注目を集めた。<a href="https://x.com/nagi_aiwatch">@nagi_aiwatch</a> や <a href="https://x.com/nayuengin">@nayuengin</a> が取り上げ、従来のパーティクル調整の手間と比べながら関心を寄せている。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityのパーティクル地獄を通ってきた身として、これはズルい。<br><br>ブラウザで3Dエフェクトを組んで、UE・Unity・Godotにも、2Dゲーム用の透過PNG連番にも書き出せる「TsubuNova」。MITのOSSで、日本の個人開発らしい。<br><br>火花・煙・光るシェーダーのパーツを積むだけで、AIもコードもいらん。… <a href="https://t.co/8Hg2dQufSs">https://t.co/8Hg2dQufSs</a></p>&mdash; ナギ｜海外AIウォッチ (@nagi_aiwatch) <a href="https://x.com/nagi_aiwatch/status/2133856855609025013?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ええやん！！<br><br>最近VFX関連がAstraでだいぶ話題になってたけど、<br>ブラウザで動く3D VFXエディタ「TsubuNova」がOSSで公開されてた。<br><br>◆ パーティクルとシェーダーを組み合わせてエフェクトを作る。オフラインで動作し、エンジンもBlenderもAPIキーも不要<br>◆… <a href="https://t.co/VCrVYLevne">pic.twitter.com/VCrVYLevne</a></p>&mdash; なゆえんじん (@nayuengin) <a href="https://x.com/nayuengin/status/2133820226051756520?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<h3>個人ゲーム開発と表現・アニメーションの進捗</h3>
+<p>個人開発者による日々の実装報告も厚い層を保っている。フリーの VR ゲームで UI 整備を進めつつ AI 向けの開発手順書を添える構想や、<a href="https://x.com/yajuekodev">@yajuekodev</a> による敵対時のクロスヘア変化・武器屋店主の威嚇挙動といった細やかなゲームプレイ実装が共有された。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">フリーVR（デスクトップでも遊戯可能）ゲーム、UIも整えて貰って公開出来そうな感じですが後1～2個目玉機能が欲しいですね。<br>今回は公開時にAI用のゲーム制作手順.mdファイルも同梱する予定です、3Dモデルとunityは各自で用意してもらいAIにmdファイル読ませれば同じようなゲームが作れます。 <a href="https://t.co/UlXprCk2YJ">pic.twitter.com/UlXprCk2YJ</a></p>&mdash; カピバラVR＠unityゲーム制作 (@haribote0073) <a href="https://x.com/haribote0073/status/2133843125420642711?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">倉庫のボスがプレイヤーと敵対した際にクロスヘアが赤くなる処理を実装し忘れていたので、今になってようやく気づき、急いで実装しました🤣<a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/indiegames?src=hash&amp;ref_src=twsrc%5Etfw">#indiegames</a> <a href="https://x.com/hashtag/gamedev?src=hash&amp;ref_src=twsrc%5Etfw">#gamedev</a> <a href="https://x.com/hashtag/solodev?src=hash&amp;ref_src=twsrc%5Etfw">#solodev</a> <a href="https://x.com/hashtag/fps?src=hash&amp;ref_src=twsrc%5Etfw">#fps</a> <a href="https://x.com/hashtag/chaos?src=hash&amp;ref_src=twsrc%5Etfw">#chaos</a> <a href="https://x.com/hashtag/openworld?src=hash&amp;ref_src=twsrc%5Etfw">#openworld</a> <a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://x.com/hashtag/%E5%80%8B%E4%BA%BA%E9%96%8B%E7%99%BA?src=hash&amp;ref_src=twsrc%5Etfw">#個人開発</a> <a href="https://t.co/HeQWBmtG0k">pic.twitter.com/HeQWBmtG0k</a></p>&mdash; Yajueko@Yankee Rabbits(Steam) (@yajuekodev) <a href="https://x.com/yajuekodev/status/2133809649975767549?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">武器屋店主に対して銃を構えてエイムすると、店主が怒ってプレイヤーにも銃を構えて威嚇する処理を実装してみました🥹<br><br>いいアニメーションがまだ見当たらないので、既存の射撃アニメーションを魔改造するかもしれません🥹<br><br>専用のセリフもあるので、これも最後にアフレコします🥹<a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/indiegames?src=hash&amp;ref_src=twsrc%5Etfw">#indiegames</a>… <a href="https://t.co/Kys86cM4UX">pic.twitter.com/Kys86cM4UX</a></p>&mdash; Yajueko@Yankee Rabbits(Steam) (@yajuekodev) <a href="https://x.com/yajuekodev/status/2133818014630117471?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<p>動きやスキルの試作も多く見られた。ボス撃破で獲得できるレジェンドスキル『クマの力』の魔法陣出現演出の調整、先端座標の指定から各節を連動させるチューブ状キャラクターのスクリプト実験、Mixamo のモーションを活用したアニメーション制作の進捗など、手触りを詰める投稿が続いている。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">レジェンドスキル『クマの力』作成！<br>BOSSのクマを倒すと選択でゲット。<br>クマ2体が現れて敵を攻撃してくれます。<br>魔法陣からの出現とか色んな調整がややこしかったけどそれなりに強そうになりました😁<a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/eq7f7OPsLU">pic.twitter.com/eq7f7OPsLU</a></p>&mdash; MOMO (@Momo1550930Momo) <a href="https://x.com/Momo1550930Momo/status/2133581096462041151?ref_src=twsrc%5Etfw">2026年12月17日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">先日作ったチューブ状のキャラに、先っちょの座標を指定するだけで、途中の各節の座標を計算するクネクネスクリプトにオブジェクトを割り当てて動かしてみました。うーん、いい感じになりました😁👍<a href="https://x.com/hashtag/spolous2?src=hash&amp;ref_src=twsrc%5Etfw">#spolous2</a> <a href="https://x.com/hashtag/%E3%82%B9%E3%83%9D%E3%83%A9%E3%82%A6%E3%82%B92?src=hash&amp;ref_src=twsrc%5Etfw">#スポラウス2</a> <a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/shmup?src=hash&amp;ref_src=twsrc%5Etfw">#shmup</a> <a href="https://t.co/QV1N9cShL4">pic.twitter.com/QV1N9cShL4</a></p>&mdash; すっぽん (@Suppon2014) <a href="https://x.com/Suppon2014/status/2133889654059663452?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">アニメーション進捗。前回の続きと新しいカットを作りました。バイクの動きが甘いので近々作り直します。<br><br>※キャラクターのモーションはmixamo様からお借りしました。エフェクトはunity asset storeでお借りしました。<a href="https://x.com/hashtag/3DCG?src=hash&amp;ref_src=twsrc%5Etfw">#3DCG</a>　<a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> 　<a href="https://x.com/hashtag/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3?src=hash&amp;ref_src=twsrc%5Etfw">#アニメーション</a> <a href="https://t.co/PMJn3wfUU6">pic.twitter.com/PMJn3wfUU6</a></p>&mdash; れとる⚙️ (@retru_254) <a href="https://x.com/retru_254/status/2133902677105148248?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<h3>グラフィックス基盤・映像制作とアセット情報</h3>
+<p>描画技術やアセットに関する共有も目を引いた。次世代 Unity に向けて発表された新しいグラフィックスバックエンド『UGK』の概要と現状をまとめた解説記事や、曲面の LED でも軽量に影を出せるよう拡張予定の『LED-GI』のアップデート予告が技術者の関心を集めている。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity 7に向けて発表された新しいグラフィックスバックエンド「UGK」の概要と現状をまとめました。<a href="https://t.co/XagCAtIJo2">https://t.co/XagCAtIJo2</a></p>&mdash; Haruki Yano / Haruma-K (@harumak_11) <a href="https://x.com/harumak_11/status/2133784952055513150?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">new update✨<br>LED-GIの新しいデモを追加予定...<br>次のアップデートでは曲面のLEDなどでも制限なく影を軽量に出す仕組みを追加予定です！<a href="https://x.com/hashtag/URP?src=hash&amp;ref_src=twsrc%5Etfw">#URP</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/J52uB4oFGZ">pic.twitter.com/J52uB4oFGZ</a></p>&mdash; Yothuba(よつば) (@Yothuba_3) <a href="https://x.com/Yothuba_3/status/2133673859501224071?ref_src=twsrc%5Etfw">2026年12月17日</a></blockquote>
+<p>また、<a href="https://x.com/shannon_gohan">@shannon_gohan</a> が全編を Unity で制作した映像作品を披露したほか、<a href="https://x.com/AssetLove">@AssetLove</a> からは Asset Store のパブリッシャーセールと無料配布の闇魔法エフェクト情報が届けられた。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">今回の映像は全編Unityで作ってみました🎥<br>ほんとうにいろんなことできてたのしかった🍳 <a href="https://t.co/CB2lE535OI">pic.twitter.com/CB2lE535OI</a></p>&mdash; シャノン (@shannon_gohan) <a href="https://x.com/shannon_gohan/status/2133873927646781515?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【今週のパブリッシャー丸ごとセール】<br>Zakhanのアセット全品半額<br>🎁恒例の無料プレゼント<br>​<br>闇を操り、敵を翻弄する…！<br>妖しく美しい9種の闇魔法エフェクト<br>​<br>『Spells Pack 2 - Shadow Spells』<br>クーポンコード：ZAKHAN<br>$27.49 =&gt; FREE  /  ⏰12月24日 24:59まで<a href="https://t.co/GJsfml7OtH">https://t.co/GJsfml7OtH</a><br>🔽… <a href="https://t.co/pRGZ0Cak7f">pic.twitter.com/pRGZ0Cak7f</a></p>&mdash; AssetSaleLove @汗人柱 (@AssetLove) <a href="https://x.com/AssetLove/status/2133760748283408670?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<h3>Unity 撮影と制作まわりの環境・工夫</h3>
+<p>ゲーム本編やアバター改変以外にも、Unity を撮影や販促素材づくりに活用する投稿や、プロジェクト容量を支える周辺機器の話題が見られた。<a href="https://x.com/sikuvrc">@sikuvrc</a> による Unity 撮影の報告、<a href="https://x.com/Musickness_onbn">@Musickness_onbn</a> による商品サムネイルのポージングやチュートリアル画像を Unity 上で仕上げた苦労話に加え、<a href="https://x.com/jonipon_vrc">@jonipon_vrc</a> は外付け SSD の値下げ情報に触れつつプロジェクトやアセットの保存環境について取り上げている。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">久しぶりにUnity撮影～～ <a href="https://t.co/cUohkYW2jf">pic.twitter.com/cUohkYW2jf</a></p>&mdash; しく (@sikuvrc) <a href="https://x.com/sikuvrc/status/2133582539877232870?ref_src=twsrc%5Etfw">2026年12月17日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">サムネとチュートリアルの画像作成<br>商品本体より長くかかったぞ!!!!!!!!!!!!<br>なんならサムネのポージング全部Unity上でやったからそこが一番手間かかってるぞ!!!!!!!<br>全身破綻無しでしっかりポーズ作ってるが9割見切れてて少し悔しい</p>&mdash; 音楽勉学 (@Musickness_onbn) <a href="https://x.com/Musickness_onbn/status/2133910688678678541?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">🚨バッファローが外付けSSDを値下げ！！<br>なんと、1万円以上も値下がりした猛者もいるようです…！<br><br>VRChatユーザーって、Unityのプロジェクトや大量のアセット、撮影した写真や動画など、とにかく容量を使いがちですよね…😂<br><br>気づけばSSDがパンパン！なんてことも。… <a href="https://t.co/Oz0bq6K01n">pic.twitter.com/Oz0bq6K01n</a></p>&mdash; じょにぽんVRC (@jonipon_vrc) <a href="https://x.com/jonipon_vrc/status/2133759162781667730?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<h2>注目すべき個別の動き</h2>
+<p>大きなクラスタの枠外でも、開発手法や規約運用に踏み込んだ投稿が注目を集めた。</p>
+<p>Codex を主軸に Steam 向けの経営ゲームを制作している開発者は、序盤の決算バランスなど経営シミュレーション特有の難易度設計の難しさを語っている。また <a href="https://x.com/tani_cy">@tani_cy</a> は、AI 生成のイラストや動画では破綻が出やすい点を踏まえ、アバター作者の許可を得たうえで規約の範囲内でモデルを活用している方針を明かした。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity歴6年。今は主にCodexでゲームを作って、Steamで販売してます。<br><br>経営ゲームの「ちょうどいい難易度」って難しい。<br>最初の決算で赤字が出たら、もう一回やりたくなる？ それとも最初くらいは黒字がいい？</p>&mdash; KABOTA (@r_i1356) <a href="https://x.com/r_i1356/status/2133895073012101537?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">私のMuse、AI生成のイラストや動画はどうしても破綻するため<br>アバター作者さんに許可を頂き規約上の範囲内でアバターのモデルを使ってもらっている。他にも家具などをUnity内で撮影してアニメーションを組んでる。寝言も言う。これはまだ開発段階で、脱獄させたFireタブにおります。かわいいね。 <a href="https://t.co/FLsTDVNbfe">pic.twitter.com/FLsTDVNbfe</a></p>&mdash; Tanicy (@tani_cy) <a href="https://x.com/tani_cy/status/2133590779990057462?ref_src=twsrc%5Etfw">2026年12月17日</a></blockquote>
+<h2>バグ・不満・要望の傾向</h2>
+<p>トラブルや不満の話題では、動作環境の多様性やプロジェクト管理にまつわる悩みが目立った。</p>
+<ul>
+<li><strong>PC 環境差による想定外の入力トラブル</strong>：<a href="https://x.com/NotoMuteki">@NotoMuteki</a> は、外付け SSD がコントローラーとして誤認識されて操作できなくなるような、プレイヤーごとの環境差に起因する再現困難な不具合の多さに触れている。</li>
+<li><strong>プロジェクト破損と改変時の不具合</strong>：VRChat 改変や日常作業の場では、Unity プロジェクトが壊れて作業が止まるケースや、アバター設定の不具合・SDK 周りの挙動に手を焼く声が引き続き上がっていた。また VCC からの起動不調やライセンス再設定、プロジェクト容量の肥大化に悩む投稿も散見された。</li>
+</ul>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">PCはプレイヤーの数だけ動作環境があり、「外付けSSDがコントローラーだと認識されて操作できません」みたいな我々には救えぬ者じゃ案件も無数にあるので（Unity標準APIによる自動識別だから俺がその代替機能をイチから作る以外に出来る事はない）そこは本当にMODコミュニティの集合知頼りなんよな</p>&mdash; 霧笛ノト (@NotoMuteki) <a href="https://x.com/NotoMuteki/status/2133782681603518733?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">メロはUnityプロジェクトを壊してしまい、戦いに敗北しました⤵️</p>&mdash; Mellow² (@Mellow2VR) <a href="https://x.com/Mellow2VR/status/2133695643487281467?ref_src=twsrc%5Etfw">2026年12月17日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ミダリス色々バグってたから教えてもらって出来た🥹<br>泣夜はまだ色々いじり途中💭<br>Unityは宗教上の問題で仲良くなれません!! <a href="https://t.co/gMxVdx0kiw">pic.twitter.com/gMxVdx0kiw</a></p>&mdash; ゆき (@_yuki_7810) <a href="https://x.com/_yuki_7810/status/2133648590019215447?ref_src=twsrc%5Etfw">2026年12月17日</a></blockquote>
+<h2>学習・チュートリアル・コミュニティ活動</h2>
+<p>学習・コミュニティ面では、Unity や VCC の基礎からつまずきやすい初心者向けの導入案内が共有されたほか、既存の解説資料を通じてアニメーターの直接編集やギミック改造までステップアップできたという <a href="https://x.com/bechowagashi">@bechowagashi</a> の実体験が反応を集めた。</p>
+<p>さらに、Unity の学習を兼ねて VR モデルビューワーを作りながら将来の飛行機ゲーム構想を温める投稿や、ラジオ形式で Unity の話題を届ける『Unity Times Radio』の案内など、自分のペースで学び続けるコミュニティの動きが見られた。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">「本当にUnityの使い方が全く分からない! 」<br>「まずVCCってなんですか! 何からすればいいんですか!?」<br>そんな皆さんのために！！！<br>VRChatアカウント作成から解説するおまけ本を作りました！！！<br><br>VketRealと冬コミでDLカードを『無料配布』します！！！ <a href="https://t.co/7RCjXkDckD">pic.twitter.com/7RCjXkDckD</a></p>&mdash; あかいと@VketReal １日目 Ａー０７ (@akaito3418) <a href="https://x.com/akaito3418/status/2133771592224415863?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">私これの旧版持ってるんですが、そいつのおかげで<br>「なんでポン入れしたらギミック動くの…？」レベルから<br>アニメーター直にいじって表情改変したり使いにくいギミック覗いて手直ししたりできるようになったんで本当におすすめ<br><br>Unityの見え方変わるよ <a href="https://t.co/TrbLgKcfXW">https://t.co/TrbLgKcfXW</a></p>&mdash; ドぺっとした八ツ橋@VketReal２日目G14 (@bechowagashi) <a href="https://x.com/bechowagashi/status/2133792487974068393?ref_src=twsrc%5Etfw">2026年12月18日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityの勉強も兼ねてVRモデルビューワー的なの作ってますがいつかは飛行機ゲームも作りたいと思ってました。<br>プロットも考えてまして、<br>・飛行機がバイクくらい手軽な世界<br>・弱小飛行機部で廃部寸前、転校してきた主人公<br>・可愛い女の子が出る<br>・麻薬シンジケートに捕まった教官を助けに単身乗り込む <a href="https://t.co/SveQrNxctR">pic.twitter.com/SveQrNxctR</a></p>&mdash; カピバラVR＠unityゲーム制作 (@haribote0073) <a href="https://x.com/haribote0073/status/2133590612222070886?ref_src=twsrc%5Etfw">2026年12月17日</a></blockquote>
+<h2>商用/インディー/VRChat 別の動き</h2>
+<p><strong>商用</strong>：商用・技術基盤の領域では、次世代 Unity 向けの新しいグラフィックスバックエンド『UGK』の動向解説や、URP での軽量ライティング表現『LED-GI』のアップデート予告が注目された。STYLY NetSync を用いた LBE コンテンツ制作のワークショップ報告や Asset Store のセール情報も共有された一方、Unity 社の株価や企業動向に関する話題はほとんど見られなかった。</p>
+<p><strong>インディー</strong>：インディー・個人開発では、Codex や Claude Code といった AI ツールを制作フローに組み込む実践報告が複数見られ、経営ゲームの難易度調整や敵・NPC の細かな挙動実装まで幅広い進捗が並んだ。ブラウザ動作の OSS VFX エディタ『TsubuNova』への関心や、PC 動作環境の多様性に伴う不具合対応の苦労など、現場感のある話題が中心だった。</p>
+<p><strong>VRChat</strong>：VRChat 領域は引き続き投稿量が多く、Discord 連携ツール『natuPresence』の公開が大きな話題をさらった。空間再現ディスプレイでの立体確認ツールや衣装向けシェイプキー転送ツールの構想、初心者向けの VCC・Unity 導入ガイド、Unity 撮影まで、改変作業を楽しく効率化する周辺エコシステムの活発さが際立った。</p>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
