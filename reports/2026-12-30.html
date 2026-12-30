@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Unity Scene on X - 2026-12-30 (水)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP",
+                 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    max-width: 760px;
+    margin: 2.5em auto;
+    padding: 0 1.2em 4em;
+    color: #111;
+    background: #fafafa;
+  }
+  h1 { font-size: 1.7em; border-bottom: 2px solid #111; padding-bottom: 0.3em; margin: 0; }
+  h2 { font-size: 1.3em; border-left: 4px solid #1da1f2; padding-left: 0.5em; margin-top: 2em; }
+  h3 { font-size: 1.1em; margin-top: 1.5em; color: #333; }
+  a { color: #1da1f2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: #eef1f3; padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.92em; }
+  .byline { color: #555; font-size: 0.85em; margin: 0.4em 0 2em; }
+</style>
+</head>
+<body>
+<h1>Unity Scene on X - 2026-12-30 (水)</h1>
+<p class="byline">Written with Grok · Supervised by Keijiro Takahashi</p>
+<h2>全体サマリー</h2>
+<p>年の瀬らしく、作業の振り返りや「今年の作業納め」を兼ねた投稿が目立った一日。大きな塊は VRChat 向けのアバター改変と Unity 撮影で、休み中にまとめて改変や撮影を進める様子が多く見られた。</p>
+<p>もう一つの軸は生成AIとUnityの組み合わせ。AIエージェントからエディタを操作する仕組みの更新や、エディタに触れずにワールドを作り切った報告など、AI に作業を任せる話題が個人開発と VRChat の両方で広がっていた。</p>
+<h2>主なトピック・話題のクラスタ</h2>
+<h3>VRChat改変・アバター</h3>
+<p>アバターを軽量化する無料ツールの公開が大きな反響を集めた。年末の休みを「改変デー」にあてる投稿も多い。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">VRChatのアバターを軽くするUnityツールを作りました！無料です。元のアバターはそのまま残ります。<br><br>Made a free Unity tool that makes VRChat avatars lighter. Your original stays untouched.<br><br>Claudeと一緒に作りました / built with Claude 🤖<a href="https://t.co/xrdcOVS5lC">https://t.co/xrdcOVS5lC</a><a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/VRChat%E6%94%B9%E5%A4%89?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat改変</a> <a href="https://t.co/HtCoy6jakL">pic.twitter.com/HtCoy6jakL</a></p>&mdash; Poko - ポーコ 🩵 (@Poko_miko) <a href="https://x.com/Poko_miko/status/2137944992450761119?ref_src=twsrc%5Etfw">2026年12月29日</a></blockquote>
+<p>Unity 上の見た目と VRChat 内の見た目の差を、カメラの視野角の調整で近づけるという小さなノウハウも共有されていた。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">unityとVRCの中の見ためがなんか違うで悩んでたんだけど、フレにField of Viewを35にするといいよって教えてもらって確かに見た目がかなり近くなった、ありがと <a href="https://t.co/AXrRnw9X8E">pic.twitter.com/AXrRnw9X8E</a></p>&mdash; ぽにき (@poniki_1020) <a href="https://x.com/poniki_1020/status/2138097965302792650?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">おはよーあさー🌞<br>昨日は、VR劇団はなたばのお稽古🌸<br>これで今年のお稽古納め✨<br><br>そしてひたすら改変デー！<br>Unityとのデートは今日も続く・・<br><br>今年も終わりの足音がすぐそこまで<br>みんなより良い日々を過ごせますように🦋💐 <a href="https://t.co/cgKa16gjWE">pic.twitter.com/cgKa16gjWE</a></p>&mdash; はねの縹🦋💐 (@HanenoHanadaC) <a href="https://x.com/HanenoHanadaC/status/2138032315918090602?ref_src=twsrc%5Etfw">2026年12月29日</a></blockquote>
+<h3>Unity撮影</h3>
+<p>Blender で作ったモデルとモーションキャプチャを組み合わせ、Unity で撮影して仕上げる流れの作品が並んだ。今年一年の撮影の成果を振り返る投稿も。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">モデル：Blender（ケイは3月に制作したもの）<br>モーション：mocopiで収録、UMotion Proで調整<br>動画：Unityで撮影、AfterEffectsで編集<br>モニター：18.5インチのモバイルモニター<br>電源：25000mAhのモバイルバッテリー<br>映像再生機：iPhone16<br>什器：ササガワ 44-8892 <a href="https://t.co/a8PmCCcrDD">https://t.co/a8PmCCcrDD</a></p>&mdash; おぐら@1日目東ス18b (@OGOG_Ogura) <a href="https://x.com/OGOG_Ogura/status/2138095056418660726?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityお写真ver.<br>今年の後半からUnityとさらに仲良くなれてる気がする…！<br>統一感があってはっぴー<br>みんなはどの時期の私から知ったかな…？ <a href="https://t.co/n1pvAbVSw3">https://t.co/n1pvAbVSw3</a> <a href="https://t.co/8CT3DuxEVg">pic.twitter.com/8CT3DuxEVg</a></p>&mdash; はるもち🍳 (@moti_moti_vrc) <a href="https://x.com/moti_moti_vrc/status/2138092709613044010?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<p>フルトラッキングのモーションを Unity で直接撮る手軽さや、撮影を学び始めた報告も見られる。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityで直接フルトラのモーション撮れるようになって凄い楽だし楽しい！ｗｗｗ<br>おやすみなさい～！<a href="https://x.com/hashtag/%E3%83%AA%E3%83%A5%E3%83%9F%E3%82%A33D?src=hash&amp;ref_src=twsrc%5Etfw">#リュミィ3D</a>  <a href="https://x.com/hashtag/%E3%81%8F%E3%82%8B%E3%82%8B%E3%82%93%E3%82%AD%E3%83%83%E3%82%BA?src=hash&amp;ref_src=twsrc%5Etfw">#くるるんキッズ</a>  <a href="https://x.com/hashtag/%E3%83%AA%E3%83%AB%E3%83%AC%E3%82%AA?src=hash&amp;ref_src=twsrc%5Etfw">#リルレオ</a> <a href="https://t.co/B4vEKGAq2r">pic.twitter.com/B4vEKGAq2r</a></p>&mdash; 蛍火ねやVRC (@hotarubine) <a href="https://x.com/hotarubine/status/2137985363096531397?ref_src=twsrc%5Etfw">2026年12月29日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">unity撮影を学ぶ<a href="https://x.com/hashtag/rurune3D?src=hash&amp;ref_src=twsrc%5Etfw">#rurune3D</a> <a href="https://t.co/XGOEAQxzvX">pic.twitter.com/XGOEAQxzvX</a></p>&mdash; しば @sH1b48_ (@VRChatter_1) <a href="https://x.com/VRChatter_1/status/2138144078714065120?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">だいぶ進んできたけどせっかくのフル制作なのでもう少し凝るために来年持ち越します💪(´༎ຶོρ༎ຶོ`)🫵<br>詫びUnityで撮影した画像です <a href="https://t.co/CHvDOq3Wg0">pic.twitter.com/CHvDOq3Wg0</a></p>&mdash; 西字シオン (@nisi_azazaeee) <a href="https://x.com/nisi_azazaeee/status/2137988027322622034?ref_src=twsrc%5Etfw">2026年12月29日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity撮影してないけど作った振袖たち <a href="https://t.co/g6o7fV6Q4B">pic.twitter.com/g6o7fV6Q4B</a></p>&mdash; ʚすいちゃんɞ (@suichan_VRC) <a href="https://x.com/suichan_VRC/status/2137937047080034312?ref_src=twsrc%5Etfw">2026年12月29日</a></blockquote>
+<h3>生成AIとUnity</h3>
+<p><a href="https://x.com/Shiranui_Isuzu_">@Shiranui_Isuzu_</a> の UnityMCP の更新では、AIエージェントが自分でエディタを起動・終了できるようになった。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">UnityMCP 4.6.0を公開しました。<br><br>AIエージェントが自分でUnityを起動し、作業後に終了できるようになりました。C#の実行も4.4.2から大幅に速くなっています。<br><br>4.4.2からの主な改善点です。<br><br>■ 高速化とトークン削減<br>・新しいC#コードのコンパイル：約510 ms → 約37 ms…</p>&mdash; いすず🎑 (@Shiranui_Isuzu_) <a href="https://x.com/Shiranui_Isuzu_/status/2138140536028697041?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<p>Blender と Unity の画面に一切触れずにワールドを作り切った報告や、AI の助けで Unity と「和解」したという声も。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">BlenderもUnityも本当に一切画面に触らず、全てcodex経由でワールド制作しました！ Astra君の察する力・モデリング力は異次元レベル。私のイメージがとんでもない勢いで形になっていくので休むヒマがない <a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://t.co/6CKVrIC5yG">https://t.co/6CKVrIC5yG</a> <a href="https://t.co/BRVOOUow0S">pic.twitter.com/BRVOOUow0S</a></p>&mdash; バーチャル美少女ねむ/Nem⚡活動10年目突入！ 世界最古の個人系VTuber (@nemchan_nel) <a href="https://x.com/nemchan_nel/status/2138186035213537446?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">あれから6年… Unityと和解しました━━━━(≧∇≦)━━━━!! <br><br>※AIのおかげで <a href="https://t.co/0NuYNIub85">https://t.co/0NuYNIub85</a></p>&mdash; バーチャル美少女ねむ/Nem⚡活動10年目突入！ 世界最古の個人系VTuber (@nemchan_nel) <a href="https://x.com/nemchan_nel/status/2138117202389971110?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<h3>個人ゲーム開発</h3>
+<p>インベントリやマップを手で「ごそごそ」探る操作の実装など、手触りにこだわった作業ログが反応を集めた。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">インベントリをゴソゴソできるようになった<a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://x.com/hashtag/indiedev?src=hash&amp;ref_src=twsrc%5Etfw">#indiedev</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/Sd66WNGWee">pic.twitter.com/Sd66WNGWee</a></p>&mdash; shutorumu (@sturmkatze524) <a href="https://x.com/sturmkatze524/status/2138025764633383033?ref_src=twsrc%5Etfw">2026年12月29日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">インベントリごそごそ気に入ったので、マップにも実装した<br>指の形は要調整<a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://x.com/hashtag/indiedev?src=hash&amp;ref_src=twsrc%5Etfw">#indiedev</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/MmrUMa49qv">pic.twitter.com/MmrUMa49qv</a></p>&mdash; shutorumu (@sturmkatze524) <a href="https://x.com/sturmkatze524/status/2138037403965403260?ref_src=twsrc%5Etfw">2026年12月29日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">対地機銃掃射を実装<br>ただし構造物があると攻撃頻度が下がる問題が未解決<br>やはり投下式の爆弾に換装するべきか・・<a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://x.com/hashtag/indiedev?src=hash&amp;ref_src=twsrc%5Etfw">#indiedev</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/sWeIi3gugv">pic.twitter.com/sWeIi3gugv</a></p>&mdash; shutorumu (@sturmkatze524) <a href="https://x.com/sturmkatze524/status/2138028730736070758?ref_src=twsrc%5Etfw">2026年12月29日</a></blockquote>
+<p>シューティングのボス制作の進捗や、Web 技術でのビルドを試して Unity との距離を考える投稿もあった。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">遺跡ステージボス製作中・・・<br>現状はGRASLAYの4Bボスと同じ攻撃なので、アレンジ入れます。<a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/shmup?src=hash&amp;ref_src=twsrc%5Etfw">#shmup</a> <a href="https://x.com/hashtag/gamedev?src=hash&amp;ref_src=twsrc%5Etfw">#gamedev</a> <a href="https://t.co/d63T6vKCof">pic.twitter.com/d63T6vKCof</a></p>&mdash; Ontake44(おんたけ) (@Ontake441) <a href="https://x.com/Ontake441/status/2137935156480753908?ref_src=twsrc%5Etfw">2026年12月29日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">iOS版ビルド成功！<br>あれ……もう……unityちゃんいらない子なんじゃ……<br>これからのゲーム開発、three.jsとwebGLでいけちゃうんじゃ……</p>&mdash; cutlass@ラノベのお仕事頑張ります！ (@cutlass_charcot) <a href="https://x.com/cutlass_charcot/status/2138232002625360080?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<h2>注目すべき個別の動き</h2>
+<p>AMD が Unity 向けのアップスケーリング技術を公開した話題が、プロファイラと格闘する開発者に向けて紹介された。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">おは弊社～<br><br>今この瞬間、Unity Profilerとにらめっこしているアナタに届けたい。<br><br>AMD GPUOpen にて、Unity向けの AMD FSR™ Upscaling プラグイン v1.0.0 が公開。<br><br>Unity 2022 LTSのHDRPおよびURP（14.0.12）に対応し、DirectX 12、Vulkan環境では、Radeon RX 9000、RX 7000、RX 6000…</p>&mdash; XFX Japan (@xfxjapan) <a href="https://x.com/xfxjapan/status/2138029728334516648?ref_src=twsrc%5Etfw">2026年12月29日</a></blockquote>
+<p>国の実在都市の三次元データを無料で使い、街並み制作の手間を減らすという紹介も注目された。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">3DCGや個人ゲーム開発で一番心が折れる「日本のリアルな街並み制作」。<br>自作すると数ヶ月溶けるのに、国土交通省が全国300地域以上の実在都市3Dデータを無料で配ってるの普通にバグだと思うんですよね😳… <a href="https://t.co/FC6y1GEwjV">pic.twitter.com/FC6y1GEwjV</a></p>&mdash; かぶまる (@kabumaru555) <a href="https://x.com/kabumaru555/status/2138271387579977777?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<p>自作ツールの配布も多く、アニメーション修正の拡張やケーブル配置、衣装の比較、色替えといった作業を楽にするものが並んだ。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">U Motion Pro の拡張スクリプトをFANBOXで配布しました🌟<br><br>Unityでアニメーション修正頑張ってる人に朗報💡<br><br>最近作った便利機能を全体配布です👀<a href="https://t.co/revQ6XML3g">https://t.co/revQ6XML3g</a> <a href="https://t.co/TKpkv1o2k3">pic.twitter.com/TKpkv1o2k3</a></p>&mdash; 八ツ橋まろん🌰Unityが上手なVtuber (@Maron_Vtuber) <a href="https://x.com/Maron_Vtuber/status/2138170792865366502?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Kohada Cable 1.2では、1.1で追加された工業用ケーブルに加え、空調ダクト・パイプをUnity上でかんたんに追加できるように機能増強してます！<br><br>まもなくリリースです！　一度買ったお客様は無料でバージョンアップできます！　ケーブル・レーン・パイプ構築の便利ツールとしてぜひ！😊✨ <a href="https://t.co/3X74bObG5A">pic.twitter.com/3X74bObG5A</a></p>&mdash; こはだ (@kohadachaan) <a href="https://x.com/kohadachaan/status/2138225057352786329?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">色ちがいの衣装、どれにするか<br>シーンに1着ずつ置いて、見比べていませんか？<br><br>Prefabをまとめて選ぶだけで<br>並べて、近づいて、一緒に回せます👗<br><br>無料のUnity拡張「Preview Nav」v1.24<a href="https://t.co/gp8clo78Gv">https://t.co/gp8clo78Gv</a><a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/VRChat%E6%94%B9%E5%A4%89?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat改変</a> <a href="https://x.com/hashtag/booth_pm?src=hash&amp;ref_src=twsrc%5Etfw">#booth_pm</a> <a href="https://t.co/lnQcPHOX9z">pic.twitter.com/lnQcPHOX9z</a></p>&mdash; Uncia Works (@Uncia_Works) <a href="https://x.com/Uncia_Works/status/2138092346642460672?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">セセノラ用色改変ツール「SesenolaColorChanger」をboothで無料で公開しました。<br><br>髪・肌・服・小物の色を、Unity上で一括で簡単に変更できる色改変ツールです。<br><br>ちょっとした改変のご助力になれば幸いです。<br><br>お前もセセノラにならないか？ <a href="https://t.co/C0LqcQgwrm">https://t.co/C0LqcQgwrm</a><a href="https://x.com/hashtag/Sesenola3D?src=hash&amp;ref_src=twsrc%5Etfw">#Sesenola3D</a> <a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a></p>&mdash; amickey (@amc_vrc) <a href="https://x.com/amc_vrc/status/2138213851539849219?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Blenderで編集したモーキャプデータをUnityに持ってこれました！<br>表情アニメ付けるともっと良くなりそうですね😄検証としてはいったんここまで。<br><br>1.自分でモーキャプデータ作成<br>2.Blenderでモーキャプデータの編集<br>3.Unityへの書き出し… <a href="https://t.co/tfkq5xJVQT">pic.twitter.com/tfkq5xJVQT</a></p>&mdash; ごろう屋 (@gorouya_cg) <a href="https://x.com/gorouya_cg/status/2138116075820908753?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">新しく発売予定のマヌカ用メイクテクスチャのモデルを募集します！<br><br>Unity内で4K以上の画質・背景透過で撮影が可能な方のみでお願いいたします<br><br>ご興味のある方はDMにマヌカの改変写真を2枚お送りください<br><br>モデルをお願いしたい方にはお返事いたします 🙇‍♀️ <a href="https://t.co/g8BZDixMzg">pic.twitter.com/g8BZDixMzg</a></p>&mdash; Lil’ Akuma (@LilAkuma_vrc) <a href="https://x.com/LilAkuma_vrc/status/2138189458998808893?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<h2>バグ・不満・要望の傾向</h2>
+<p>大きな不具合の話題は少なく、日々の作業の中での小さな詰まりが中心。</p>
+<ul>
+<li><strong>見た目の差</strong>：エディタ上と VRChat 内でアバターの見え方が違うという悩み。</li>
+<li><strong>AI任せの危うさ</strong>：AI に作業を任せた結果、環境を壊しかけたという声もあり、使い方の線引きが話題に。</li>
+<li><strong>Unityとの格闘</strong>：一年を振り返って Git や Unity と揉め続けたという、作業の合間の短い愚痴が目立った。</li>
+</ul>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">今年を振り返って。<br>慌ただしくたくさん書き、GitやUnityと揉めまくり、XではなくTwitter的な仕草でゴロゴロし、そして何より人の優しさに助けられた年でした。お付き合いいただきありがとうございました。<br>健康を大切に、仕事も趣味も頑張り続けたいです。<br><br>皆様、良いお年をお迎えください。</p>&mdash; 藤野 希理 (@KFuzino) <a href="https://x.com/KFuzino/status/2138103744462229949?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<h2>学習・チュートリアル・コミュニティ活動</h2>
+<p>Unity の C# 入門書を読み進める記録や、初学者向けチュートリアルを生成AIで作る試みなど、学び方そのものが話題になった。</p>
+<p>新卒の Unity エンジニアが生成AIとどう付き合ったかをまとめた記事も共有された。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">『Unity C#で神になる本』は第2章以降、パソコンを開かずに読み進めているが、『ゲームアルゴリズム超入門』はVSCodeで一からコードを打ちながら確認している。考えながら写し、全体像を把握する。やはりこの積み重ねが大事。</p>&mdash; pgfan@応用情報・英語を勉強中 (@pgfanmath) <a href="https://x.com/pgfanmath/status/2138121560330559875?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">初学用のUnityのチュートリアルも<br>生成しているが大変よい</p>&mdash; hoehoe (@hoehoe) <a href="https://x.com/hoehoe/status/2138214631474966975?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">サイバーエージェントの26卒Unityエンジニアが、入社時点ですでに生成AIのコーディング能力が自分を上回っている中で、新卒として現場で実践してうまくいったことを記事にしていた。…</p>&mdash; じゃむまる (@jammaru_lab) <a href="https://x.com/jammaru_lab/status/2138135283820544089?ref_src=twsrc%5Etfw">2026年12月30日</a></blockquote>
+<p>VRChat ワールド制作の制限の中でゲームらしい手応えを作る工夫についての考察も。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">VRChatのワールド制作って普通のUnityよりやれることが制限された上で制作することが多いんだけど、そんな状況で作った成果物に実際のゲームのようなフィードバックをもらえると、「VRChatだからな～」みたいな色眼鏡をかけずに評価されてる感じがしてとても嬉しい</p>&mdash; さたにあ (@71s9) <a href="https://x.com/71s9/status/2137976822742815075?ref_src=twsrc%5Etfw">2026年12月29日</a></blockquote>
+<h2>商用/インディー/VRChat 別の動き</h2>
+<p><strong>商用</strong>：GPU ベンダーによる Unity 向け技術の紹介や、企業の若手エンジニアの生成AI活用の知見共有があった。Unity 社自体の目立った話題は見られなかった。</p>
+<p><strong>インディー</strong>：個人開発ではアニメーション修正の拡張スクリプトやケーブル・ダクト配置ツールなど、自作ツールの配布が続いた。</p>
+<p><strong>VRChat</strong>：アバターの色替えや衣装比較の無料ツール、軽量化ツールの公開が相次ぎ、改変まわりの環境づくりが活発だった。撮影モデルの募集など、商品制作に関わる動きも。</p>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
