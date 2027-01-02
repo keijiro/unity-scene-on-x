@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Unity Scene on X - 2027-01-02 (土)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP",
+                 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    max-width: 760px;
+    margin: 2.5em auto;
+    padding: 0 1.2em 4em;
+    color: #111;
+    background: #fafafa;
+  }
+  h1 { font-size: 1.7em; border-bottom: 2px solid #111; padding-bottom: 0.3em; margin: 0; }
+  h2 { font-size: 1.3em; border-left: 4px solid #1da1f2; padding-left: 0.5em; margin-top: 2em; }
+  h3 { font-size: 1.1em; margin-top: 1.5em; color: #333; }
+  a { color: #1da1f2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: #eef1f3; padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.92em; }
+  .byline { color: #555; font-size: 0.85em; margin: 0.4em 0 2em; }
+</style>
+</head>
+<body>
+<h1>Unity Scene on X - 2027-01-02 (土)</h1>
+<p class="byline">Written with Grok · Supervised by Keijiro Takahashi</p>
+<h2>全体サマリー</h2>
+<p>正月休みの後半らしく、まとまった時間を使ってUnityに向き合う投稿が目立った一日でした。いちばん大きな塊はVRChat向けのアバター改変と撮影で、顔の調整やポーズ付けをUnity上で行うツールの公開・テスター募集が相次ぎました。</p>
+<p>個人ゲーム開発の進捗報告も厚く、久しぶりにゲームを公開できたという声や、タイトル未定の作品が一通り遊べるようになったという報告が並びました。教材サイトの公開やデータ圧縮ライブラリのオープンソース化など、学ぶ人・作る人を支える公開物も目を引きました。</p>
+<h2>主なトピック・話題のクラスタ</h2>
+<h3>VRChat改変・アバター撮影</h3>
+<p>元のモデルを壊さずに顔を調整できる非破壊ツールの公開が大きな反響を集めました。Unity上でポーズを付けるとVRChat内のアバターにそのまま反映させる撮影手法の紹介も、撮影好きの間で広く共有されています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">元のFBXを壊さずUnity上で顔を調整できる非破壊ツール「VRC Face Sculptor」公開！<br><br>・スライダー/ベジェ微調整<br>・参考画像フィット＆JSON入出力<br>・NDMF/VRCFT補正・4言語UI<br><br>🎉3日間限定300円(通常500円)<br>〜1/5 19:00 JST<a href="https://t.co/sixmNV6PBH">https://t.co/sixmNV6PBH</a><a href="https://x.com/hashtag/VRChat?src=hash&amp;ref_src=twsrc%5Etfw">#VRChat</a> <a href="https://x.com/hashtag/NDMF?src=hash&amp;ref_src=twsrc%5Etfw">#NDMF</a> <a href="https://x.com/hashtag/VRCFT?src=hash&amp;ref_src=twsrc%5Etfw">#VRCFT</a> <a href="https://t.co/CAL60vQQWn">pic.twitter.com/CAL60vQQWn</a></p>&mdash; 焦糖可可 (@sakana62813303) <a href="https://x.com/sakana62813303/status/2139242517308883022?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">自撮りはこんな感じで撮ってます。  <br>Unity上でポーズを調整すると、VRChat内のアバターにもリアルタイムで反映されるので、ワールドや照明をそのまま活かして撮影できます。  <br>ツールは来週中にBOOTHで公開できそうです。<br>需要ありますか...?<a href="https://x.com/hashtag/Snori3D?src=hash&amp;ref_src=twsrc%5Etfw">#Snori3D</a> <a href="https://t.co/81iEGJLLjI">pic.twitter.com/81iEGJLLjI</a></p>&mdash; Snori (@Snori2074) <a href="https://x.com/Snori2074/status/2139280426145628177?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<p>メッシュ調整系ツールのセール延長や、GoGoLoco向けAFK切り替えの無料公開など、改変を手軽にする小さな道具の公開も続きました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">たくさんの応援ありがとうございます！ 感謝の気持ちを込めて、NewFitのセールをもう1日延長します！<br>さらに、私のもう一つのツール「VRC Mesh Highlighter」も完全無料にします！🎁<br>正直、これなしでどうやってUnityで作業してるのか分からないくらい便利なので、みんなに使ってほしいです！… <a href="https://t.co/KBENuGNfwJ">pic.twitter.com/KBENuGNfwJ</a></p>&mdash; kumeku (@KumekuMods) <a href="https://x.com/KumekuMods/status/2139156173656080830?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">🎉0101屋 New<br><br>GoGoLocoでも、いつものAFK。<br><br>【GoGoLoco AFK Override Switch】を無料公開しました✨<br><br>Unityのメニューから設定するだけで、GoGoLoco導入後もアバター本来のAFKが使えます！<br>※Modular Avatar版専用<a href="https://t.co/ZgbxQSDiFg">https://t.co/ZgbxQSDiFg</a></p>&mdash; 0101屋 (@0101shop) <a href="https://x.com/0101shop/status/2139324316886208774?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<p><a href="https://x.com/mimyquality">@mimyquality</a> はワールド制作がアクションゲームのステージ作りに近いという視点を語り、恐竜から逃げるライド型ワールドの公開もありました。制作途中のモデルを見せる投稿も。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">元々VRChatのワールド制作って、アクションゲームの1ステージ作るようなもんだから、モデル作って焼けるだけじゃ足りなくて、コリジョン設定とかアバター(キャラクター)との描画の親和性とかインタラクションとか、更にそれをUnityの上に乗っけるって知見が要求されるのよね</p>&mdash; みみー (@mimyquality) <a href="https://x.com/mimyquality/status/2139216637962367011?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">大恐竜から、全力バックで逃げる。🦖<br><br>VRChatに6分の恐竜ライドを作りました。<br>ジープに乗って、撃って、追われて、最後は大恐竜と対決です。<br>1〜8人で遊べます。<br><br>ワールド検索「トロピカ・アイランド」<br>PC／Quest／スマホ対応<br><br>▼ワールドはこちら（無料）<a href="https://t.co/rhcgJCatnB">https://t.co/rhcgJCatnB</a><br>▼遊び方… <a href="https://t.co/I93WYsc7dS">pic.twitter.com/I93WYsc7dS</a></p>&mdash; クルル・クルール (@gtapdmmw) <a href="https://x.com/gtapdmmw/status/2139326458753634434?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">wip <br><br>in Unity（ボーンとウェイトがまだ）<br><br>明日くらいに出せる状態にしたい <a href="https://t.co/F2SSrfLmCG">pic.twitter.com/F2SSrfLmCG</a></p>&mdash; でんのこ (@dennoko_vrc) <a href="https://x.com/dennoko_vrc/status/2139298670038446397?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<p>VRChatとUnityを両方快適に動かすためのPC選びの相談も見られ、休み中に環境を整える人が多いようです。</p>
+<h3>個人ゲーム開発の進捗</h3>
+<p>久しぶりにUnityでゲームを公開できた喜びや、家庭用ゲーム機への展開を目標に掲げる声がありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">7年ぶりにUnityでゲーム公開出来たからヤッターこれからUnityで作っていつかSwitchとプレステにゲーム出すぞい</p>&mdash; びぶ/viv👾※ノベライズ1/21発売 (@ruuya1124) <a href="https://x.com/ruuya1124/status/2139188743093526881?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<p>シューティングの攻撃パターン、ボス戦のカメラワークなど、動くものを見せる進捗が並びました。長く続けている週次の開発日記も更新されています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">せっかくの3Dだし、こういうくるくる攻撃したいよね。<br>どっかで見たような気もするけど・・・<a href="https://x.com/hashtag/unity?src=hash&amp;ref_src=twsrc%5Etfw">#unity</a> <a href="https://x.com/hashtag/gamedev?src=hash&amp;ref_src=twsrc%5Etfw">#gamedev</a> <a href="https://x.com/hashtag/shmup?src=hash&amp;ref_src=twsrc%5Etfw">#shmup</a> <a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E9%96%8B%E7%99%BA?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム開発</a> <a href="https://t.co/DScBj7VWV3">pic.twitter.com/DScBj7VWV3</a></p>&mdash; Ontake44(おんたけ) (@Ontake441) <a href="https://x.com/Ontake441/status/2139016085047546233?ref_src=twsrc%5Etfw">2027年1月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">今のゲームのイメージが一通り遊べるようになった<br>そろそろ仮タイトルを考えねば・・<a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://x.com/hashtag/indiedev?src=hash&amp;ref_src=twsrc%5Etfw">#indiedev</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/IB5fvUYHxA">pic.twitter.com/IB5fvUYHxA</a></p>&mdash; shutorumu (@sturmkatze524) <a href="https://x.com/sturmkatze524/status/2139354960437616718?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">3DアクションRPG開発中です。<br>ボス戦のカメラ調整をしています。前よりもボスを見上げるカメラワークになってるかと思われます。攻撃時のカメラなど、これから調整する予定です。<a href="https://x.com/hashtag/gamedev?src=hash&amp;ref_src=twsrc%5Etfw">#gamedev</a> <a href="https://x.com/hashtag/SuperDevDay?src=hash&amp;ref_src=twsrc%5Etfw">#SuperDevDay</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/0QJw5aBx9I">pic.twitter.com/0QJw5aBx9I</a></p>&mdash; OnonoN@ゲーム制作 (@OnonoN_Ch) <a href="https://x.com/OnonoN_Ch/status/2139243839823245528?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">戦略アクションゲーム作成（165週目)<br><br>昨日は、実家に帰省し一日ゆっくり過ごしました。<br><br>今週はゲームマップの新規作成に取り掛かり、新しい地形(川、橋)を作成。<br><br>部隊が橋を渡るように調整しました。動画の後半はNGシーンです。<a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/KP3LKQOH7K">pic.twitter.com/KP3LKQOH7K</a></p>&mdash; れれれ (@sakira60734676) <a href="https://x.com/sakira60734676/status/2139126260802691084?ref_src=twsrc%5Etfw">2027年1月1日</a></blockquote>
+<p><a href="https://x.com/yaboshi_Lab">@yaboshi_Lab</a> が呼びかけた非公式の「MadeWithUnityDay」では、Unity製の作品を投稿し合う流れが生まれました。カードゲームとレースゲームを組み合わせた作品の自己紹介も。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">「 <a href="https://x.com/hashtag/MadeWithUnityDay?src=hash&amp;ref_src=twsrc%5Etfw">#MadeWithUnityDay</a> 」が始まりました！！（非公式）<br><br>ゲームエンジンのUnityを使った作品をジャンジャン投稿する日です。<br><br>ゲーム、XR、動画など、Unityを使っていればなんでもOK！！<br><br>進捗の報告、宣伝など、このタグを使って皆にシェアしよう！！<a href="https://t.co/oBWIhj7jnf">https://t.co/oBWIhj7jnf</a></p>&mdash; 夜星Lab (@yaboshi_Lab) <a href="https://x.com/yaboshi_Lab/status/2139013797570298194?ref_src=twsrc%5Etfw">2027年1月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">初めまして。<br>聖恩奇宝バキューンです。<br>現在Unityでカードゲームとレースゲームを合体させたゲームである「ロジェレク（SE generated by <a href="https://t.co/TpZ4QjnfWl">https://t.co/TpZ4QjnfWl</a>）」を作成しております。<br>＜β版リンク＞<a href="https://t.co/fIXDNDCeOI">https://t.co/fIXDNDCeOI</a><a href="https://x.com/hashtag/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%B2%E5%88%B6%E3%83%87%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw">#スーパーゲ制デー</a> <a href="https://x.com/hashtag/SuperDevDay?src=hash&amp;ref_src=twsrc%5Etfw">#SuperDevDay</a> <a href="https://t.co/dkadDEmvLh">pic.twitter.com/dkadDEmvLh</a></p>&mdash; 聖恩奇宝バキューン (@KihouZundoko) <a href="https://x.com/KihouZundoko/status/2139316085572997279?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<h3>生成AIとUnity</h3>
+<p>AIエージェントに企画から開発、テストまで分担させる構成の紹介や、初心者がAIにゲーム制作の手順を説明させるためのプロンプト共有がありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">16個のGitHubリポジトリで、Museがそのままゲームスタジオになる。<br><br>企画から開発、シーン、キャラクター、音楽、テストまで。<br><br>分業の形で、全部そろっている。<br><br>企画と制作<br><br>GameDev Skills｜ゲームプランナー<br>82のゲーム開発スキル、12種類のゲームエンジンに対応。<a href="https://t.co/dNlT73IxIA">https://t.co/dNlT73IxIA</a>…</p>&mdash; スキル図書館 (@Jayx0086) <a href="https://x.com/Jayx0086/status/2139027367884722484?ref_src=twsrc%5Etfw">2027年1月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">簡単プロンプト（AIに説明させる用）<br>「AIでゲームを作る基本的なやり方を、初心者向けに200字以内で簡潔に説明してください。ClaudeやGPTでコード生成、Unity/Web実装、プロンプトのコツ（具体的仕様＋小さく反復）を含めて。」…</p>&mdash; ディスネル🇯🇵🌼🤖⚒️ (@basuta007) <a href="https://x.com/basuta007/status/2139142926055928319?ref_src=twsrc%5Etfw">2027年1月1日</a></blockquote>
+<h2>注目すべき個別の動き</h2>
+<p>ツールやデータの公開が多い日でした。</p>
+<p>ニューラルネットワークを活用した人型モーションの圧縮に強いデータ圧縮ライブラリがオープンソースで公開されました。デバッグ用メニューを手軽に組めるライブラリの更新も届いています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity向けのデータ圧縮ライブラリ「ANDC」をOSSとして公開しました！<br><br>様々なデータに対応しているなかで、特にニューラルネットワークを活用したヒューマノイドモーションの圧縮が得意です！<br><br>データ量を約86%削減できました！<a href="https://t.co/qRqKO2d9Lw">https://t.co/qRqKO2d9Lw</a><a href="https://x.com/hashtag/ANDC?src=hash&amp;ref_src=twsrc%5Etfw">#ANDC</a> <a href="https://x.com/hashtag/Unity?src=hash&amp;ref_src=twsrc%5Etfw">#Unity</a> <a href="https://t.co/bWSs6CW6yr">pic.twitter.com/bWSs6CW6yr</a></p>&mdash; KIBA (@kjh030529) <a href="https://x.com/kjh030529/status/2139156998923104724?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity Debug Sheet 2.1.0 をリリースしました🎉<br><br>・フォントを一括でオーバーライドする機能を追加（フォントによりサイズは自動調整）<br>・キーボードショートカットのプラットフォーム依存の不具合を修正<br>Special Thanks: <a href="https://x.com/nowsprinting?ref_src=twsrc%5Etfw">@nowsprinting</a> <a href="https://t.co/Z42ORinRgT">https://t.co/Z42ORinRgT</a></p>&mdash; Haruki Yano / Haruma-K (@harumak_11) <a href="https://x.com/harumak_11/status/2139192796884205703?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<p><a href="https://x.com/akatsuki_soft">@akatsuki_soft</a> は江戸時代の城下町を歩ける内装つきの建物モデル集を公開。<a href="https://x.com/yuipxq">@yuipxq</a> はUnity上での撮影向けの顔調整・ポーズツールのテスターを募集しています。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">江戸時代の城下町を歩ける3Dモデル集「江戸の町」を公開しました。<br><br>・町屋、旅籠、天守など建物10種類（内装つき）<br>・橋、鳥居、店先、樹木など89点<br>・一人称で歩ける町（Godot / Unity）<br><br>商用利用OK。制作の一部に生成AIを使用しています。<br><br>BOOTH 3,980円<a href="https://t.co/Z7qoFTmUnX">https://t.co/Z7qoFTmUnX</a><a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://t.co/NQIUlZLCX8">pic.twitter.com/NQIUlZLCX8</a></p>&mdash; 暁ソフトウェア (@akatsuki_soft) <a href="https://x.com/akatsuki_soft/status/2139116408097448423?ref_src=twsrc%5Etfw">2027年1月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unity便利撮影ツールのテスター募集します！<br><br>Unity上での撮影用の簡易顔いじりツールと<br>撮影用の簡易画像からポーズツールを販売したいので<br>Unityでよく撮影をする方、5名ほど探しています！<br><br>◆条件◆<br>・使用上不便な点などのフィードバッグが出来る人<br>・AIを使ったツール制作に理解がある人… <a href="https://t.co/nppDN1iXzA">https://t.co/nppDN1iXzA</a></p>&mdash; ゆいぴちゃんちーむ🌹 (@yuipxq) <a href="https://x.com/yuipxq/status/2139196382980550916?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<h2>バグ・不満・要望の傾向</h2>
+<p>大きな障害の話題はなく、日々の作業の中での小さなつまずきが中心でした。</p>
+<ul>
+<li><strong>原因不明のエラー</strong>：長く悩んだエラーが時間をおいたら直っていた、急にセーフモードのエラーが出た、といった理由の分からない不具合の報告が見られました。</li>
+<li><strong>パッケージのインポート</strong>：初心者の環境でunitypackageが読み込めないという相談に、有識者の助けを求める声が上がりました。</li>
+<li><strong>重い制作環境</strong>：UnityとBlender、VRChatを同時に動かすとメモリが足りなくなるという実感が語られました。</li>
+</ul>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">2時間調べても直せなかったUnityのエラーを1週間ぶりに直してみようとしたらなぜか直っている！！<br>何もしていないのに！！！！</p>&mdash; 零冥（れいめい） (@reimei0227) <a href="https://x.com/reimei0227/status/2139263128806551700?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">あれ…なんか急にUnityセーフモードエラー…</p>&mdash; ゅぃ (@imoccoo) <a href="https://x.com/imoccoo/status/2139298520930926842?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">有識者たすけてー<br><br>初心者の友達のUnityがおかしくて、Unitypackageがインポートできない<br><br>①本来Unitypackageであるはずのファイル自体がunitypackageautofileとなっている(いつもの黒いアイコンじゃない)(俺のpcでは同じファイルがUnitypackageとして読み込めてる)↓</p>&mdash; ン (@Da3Npst) <a href="https://x.com/Da3Npst/status/2139030723885777049?ref_src=twsrc%5Etfw">2027年1月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">UnityとBlenderとVRCを同時起動して遊ぶにはメモリ64GB必須なの怖すぎ<br>積んでて良かったやーつ</p>&mdash; RinK-りんく (@RinKuour) <a href="https://x.com/RinKuour/status/2139174316117991490?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">たのしくないUnityおわり！ <a href="https://t.co/Mm6prpx5dF">pic.twitter.com/Mm6prpx5dF</a></p>&mdash; sunaebi🦐 (@sunaebi2) <a href="https://x.com/sunaebi2/status/2139302259343434025?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityって大体こんな感じでしょ <a href="https://t.co/yTwR8Xq0Br">pic.twitter.com/yTwR8Xq0Br</a></p>&mdash; レウス/Leus (@Reus_virtual) <a href="https://x.com/Reus_virtual/status/2139290503623684430?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<h2>学習・チュートリアル・コミュニティ活動</h2>
+<p>ブロック崩しや玉転がしを題材に、Unityのインストールから完成まで無料で学べる教材サイトが公開されました。</p>
+<p>ノベルゲーム用のツールと並べてUnityのチュートリアルを試す人や、UI組み込みの求人を探しながらスキルの棚卸しをする人の声もありました。</p>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">Unityでゲームを作りたい人のための教材サイト「ゲームづくり はじめ塾」を作りました！<br><br>ブロック崩しや玉転がしなど、ゲームを作る教材9本は全レッスン無料、登録もいりません。<br><br>まわりに「ゲームを作ってみたい」という人がいたら、教えてもらえるとうれしいです！<a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E5%88%B6%E4%BD%9C?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム制作</a> <a href="https://x.com/hashtag/%E3%82%B2%E3%83%BC%E3%83%A0%E9%96%8B%E7%99%BA?src=hash&amp;ref_src=twsrc%5Etfw">#ゲーム開発</a> <a href="https://t.co/5st1inMCjv">https://t.co/5st1inMCjv</a></p>&mdash; くろかわ (@rk_2348) <a href="https://x.com/rk_2348/status/2139127363732648261?ref_src=twsrc%5Etfw">2027年1月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">確かに…！unityとティラノスクリプトっていうノベルゲームのソフトは入れてるんですよね…！ ！<br>どっちもチュートリアルでお試しゲーム作って完成はして時間をかけたら簡単なものなら自力作成不可能そうではないの実感したので、割といけそうなものから作ってみようかな…</p>&mdash; 紀奈 (@kinona_omochi) <a href="https://x.com/kinona_omochi/status/2139268783797948702?ref_src=twsrc%5Etfw">2027年1月2日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">やっぱUnityへの UI組み込みだけの求人はなかなかないよなぁ…と求人サイト見ながら沈んでる<br><br>UnityのuGUIの理解があって、Photoshopからの書き出しもできて、簡単なUI演出ができて、リード経験ありの人材を探してるとこあったら拾ってください🙏</p>&mdash; ミア｜転職活動中 (@mia_missun) <a href="https://x.com/mia_missun/status/2139046568296890550?ref_src=twsrc%5Etfw">2027年1月1日</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">ゲームを作ってみたいけど、何から始めればいいか分からない人へ。<br><br>Unityのインストールから玉転がしゲームの完成まで、画面つきの手順で進める教材を公開しています。コードは1行ずつ説明。<br><br>全9レッスン、無料・登録不要です。リンクは返信に。 <a href="https://t.co/ZpFyJAqnvn">pic.twitter.com/ZpFyJAqnvn</a></p>&mdash; ゲームづくり はじめ塾 (@hajimejuku_game) <a href="https://x.com/hajimejuku_game/status/2139123036557353381?ref_src=twsrc%5Etfw">2027年1月1日</a></blockquote>
+<h2>商用/インディー/VRChat 別の動き</h2>
+<p><strong>商用</strong>：休暇中のため企業発の大きな発表は少なめでした。Unity社の株価の持ち直しをコーディングエージェントの普及と結びつける見方が少数見られました。</p>
+<p><strong>インディー</strong>：個人開発者による進捗共有、ライブラリやアセットの公開、教材づくりが活発で、休み中のまとまった時間が制作に向けられています。</p>
+<p><strong>VRChat</strong>：非破壊の顔調整ツールや撮影手法の共有、改変補助ツールの公開が中心で、ライド型ワールドのような遊べる作品も登場しました。</p>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
